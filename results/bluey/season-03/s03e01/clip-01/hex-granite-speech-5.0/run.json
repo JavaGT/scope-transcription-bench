@@ -1,0 +1,62 @@
+{
+  "tool": "hex-granite-speech-5.0",
+  "episode": "bluey/season-03/s03e01/clip-01",
+  "audio": "work/bluey/season-03/s03e01/clip-01.wav",
+  "audio_sha256": "1ed338402a0823f841892ac934c1830bc87fe1a5d19b08c20203d5d7ec9f8c84",
+  "status": "done",
+  "started_at": "2026-12-10T14:02:03.263901+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        19.6,
+        18.94,
+        14.81
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 42.7,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "bash",
+    "-c",
+    "hex transcribe --model granite_speech_5 --json work/bluey/season-03/s03e01/clip-01.wav > /Users/server/Development/scope-transcription-bench/results/bluey/season-03/s03e01/clip-01/hex-granite-speech-5.0/clip-01.hex.json"
+  ],
+  "finished_at": "2026-12-10T14:02:21.338434+00:00",
+  "elapsed_seconds": 17.99,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      17.28369140625,
+      18.4248046875,
+      14.73681640625
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 31408128,
+    "peak_rss_mb": 30.0,
+    "peak_memory_footprint_bytes": 1196344,
+    "peak_memory_footprint_mb": 1.1,
+    "time_l_real_seconds": 0.08
+  },
+  "raw_output": "results/bluey/season-03/s03e01/clip-01/hex-granite-speech-5.0/clip-01.hex.json",
+  "log": "results/bluey/season-03/s03e01/clip-01/hex-granite-speech-5.0/run.log",
+  "normalized_output": "results/bluey/season-03/s03e01/clip-01/hex-granite-speech-5.0/transcript.normalized.json",
+  "segments": 1
+}
