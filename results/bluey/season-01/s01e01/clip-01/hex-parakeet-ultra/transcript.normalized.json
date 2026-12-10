@@ -1,0 +1,715 @@
+{
+  "tool": "hex-parakeet-ultra",
+  "model": "hex: parakeet_ultra (verify via hex model list)",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": null,
+      "end": null,
+      "speaker": null,
+      "text": "Hey, piano! Ladies and gentlemen, I'm terribly sorry. I seem to be having a little bit of trouble with my piano. I want to be the piano. No, it's still my turn. Taking turns can be difficult. That she's had this many turns. You can be the bum bongos. Bum b-doom-bum dum bum bongos. Bum doom dum bum bongos. Bum b-doom-bum dum bum bongos. Bum b-dum-badoom bum bungos. Bum-dumba dum bum bungos. Highland forever. Bum b-dum-bum bum b-dum-bum-bum bungos. This episode of Bluey is cool. The magic garniflone. Yeah. Yeah. But are the real bungles? Bluey! Look! Huh? Oh no!",
+      "words": [
+        {
+          "word": "Hey,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "piano!",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Ladies",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "gentlemen,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I'm",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "terribly",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sorry.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "seem",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "having",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "little",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bit",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "trouble",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "with",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "piano.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "want",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "piano.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "No,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "still",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "turn.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Taking",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "turns",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "difficult.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "That",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "had",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "this",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "many",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "turns.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bongos.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "b-doom-bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bongos.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "doom",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bongos.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "b-doom-bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bongos.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "b-dum-badoom",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bungos.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bum-dumba",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bungos.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Highland",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "forever.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "b-dum-bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "b-dum-bum-bum",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bungos.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "This",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "episode",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "cool.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "The",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "magic",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "garniflone.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yeah.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yeah.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "But",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "are",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "real",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bungles?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey!",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Look!",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Huh?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "no!",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    }
+  ]
+}

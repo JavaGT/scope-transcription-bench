@@ -1,0 +1,62 @@
+{
+  "tool": "hex-parakeet-ultra",
+  "episode": "bluey/season-01/s01e01/clip-01",
+  "audio": "work/bluey/season-01/s01e01/clip-01.wav",
+  "audio_sha256": "7271a615f1627f2603948e0bd2720d1207c64b9e68db5aedb920045572f2b025",
+  "status": "done",
+  "started_at": "2026-12-10T15:12:34.652068+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        2.99,
+        2.99,
+        4.29
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 61.8,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "bash",
+    "-c",
+    "hex transcribe --model parakeet_ultra --json work/bluey/season-01/s01e01/clip-01.wav > /Users/server/Development/scope-transcription-bench/results/bluey/season-01/s01e01/clip-01/hex-parakeet-ultra/clip-01.hex.json"
+  ],
+  "finished_at": "2026-12-10T15:12:39.493709+00:00",
+  "elapsed_seconds": 4.8,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      3.3818359375,
+      3.0703125,
+      4.306640625
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 32047104,
+    "peak_rss_mb": 30.6,
+    "peak_memory_footprint_bytes": 1196344,
+    "peak_memory_footprint_mb": 1.1,
+    "time_l_real_seconds": 0.08
+  },
+  "raw_output": "results/bluey/season-01/s01e01/clip-01/hex-parakeet-ultra/clip-01.hex.json",
+  "log": "results/bluey/season-01/s01e01/clip-01/hex-parakeet-ultra/run.log",
+  "normalized_output": "results/bluey/season-01/s01e01/clip-01/hex-parakeet-ultra/transcript.normalized.json",
+  "segments": 1
+}
