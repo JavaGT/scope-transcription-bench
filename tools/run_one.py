@@ -94,6 +94,10 @@ def build_command(tool, audio, out_dir):
             "hex-whisper-large-v3-turbo": "whisper_large_v3_turbo",
             "hex-nemotron-3-5": "nemotron_3_5_asr",
             "hex-qwen3-asr-1-7b": "qwen3_asr_1_7b",
+            "hex-orukeet": "orukeet",
+            "hex-fluid-speech-pro": "fluid_speech_pro",
+            "hex-parakeet-ultra": "parakeet_ultra",
+            "hex-underdog-bark-3-pro": "underdog_bark_3_pro",
         }
         if tool not in hex_models:
             raise ValueError(f"unknown hex tool {tool!r} (see HEX_MODELS in run_one.py)")
