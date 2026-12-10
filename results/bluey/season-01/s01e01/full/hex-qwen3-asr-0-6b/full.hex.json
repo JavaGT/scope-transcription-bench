@@ -1,0 +1,6 @@
+{
+  "version": 6,
+  "status": "error",
+  "code": "failed",
+  "message": "Hex timed out reading the audio; try again"
+}
