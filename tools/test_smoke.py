@@ -117,10 +117,31 @@ def test_whispercpp_and_hex_normalizers():
     assert out2["segments"][0]["start"] is None, out2
 
 
+def test_sherpa_normalizers():
+    # Observed parakeet token shape: word-start pieces carry a leading
+    # space (" de" + "ad"), continuations have none; the SentencePiece
+    # marker is also a word start. Times come from timestamps+durations.
+    pk = {"text": "Hello there bed's",
+          "tokens": ["\u2581Hello", " there", " bed", "'s"],
+          "timestamps": [0.0, 0.5, 1.0, 1.4],
+          "durations": [0.4, 0.4, 0.3, 0.2]}
+    out = normalize_mod.normalize("sherpa-parakeet-v3-int8", pk)
+    seg = out["segments"][0]
+    assert [w["word"] for w in seg["words"]] == ["Hello", "there", "bed's"], seg
+    assert seg["words"][2]["start"] == 1.0 and abs(seg["words"][2]["end"] - 1.6) < 1e-9, seg
+    assert seg["start"] == 0.0 and abs(seg["end"] - 1.6) < 1e-9, seg
+    ms = {"text": "hello there friend"}
+    out2 = normalize_mod.normalize("sherpa-moonshine-base-int8", ms)
+    assert out2["segments"][0]["text"] == "hello there friend", out2
+    assert out2["segments"][0]["start"] is None, out2
+    assert out2["segments"][0]["words"][0]["start"] is None, out2
+
+
 if __name__ == "__main__":
     test_perfect()
     test_one_wrong_word_and_swapped_speakers()
     test_sung_dialogue_only()
     test_whispercpp_and_hex_normalizers()
+    test_sherpa_normalizers()
     test_embeddings()
     print("SMOKE OK")

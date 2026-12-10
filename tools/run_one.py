@@ -101,6 +101,16 @@ def build_command(tool, audio, out_dir):
                "--model-name", "openai/whisper-large-v3", "--device-id", "mps",
                "--timestamp", "word", "--transcript-path", out]
         return cmd, out
+    if tool in ("sherpa-parakeet-v3-int8", "sherpa-moonshine-base-int8"):
+        sherpa_py = os.path.expanduser(os.environ.get(
+            "SHERPA_PYTHON", "~/Development/bench-venv-sherpa/bin/python"))
+        kind = "parakeet" if "parakeet" in tool else "moonshine"
+        model_dir = os.path.join(REPO, "work", "models", tool)
+        out = os.path.join(out_dir, stem + ".sherpa.json")
+        script = os.path.join(REPO, "tools", "sherpa_transcribe.py")
+        cmd = [sherpa_py, script, "--kind", kind, "--model-dir", model_dir,
+               "--audio", audio, "--out", out]
+        return cmd, out
     if tool == "senko-diarize":
         py = os.path.expanduser(os.environ.get(
             "SENKO_PYTHON", "~/scope-transcription/.venv-senko/bin/python"))

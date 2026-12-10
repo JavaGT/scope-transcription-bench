@@ -174,6 +174,51 @@ def from_hex(data, tool, model):
     return {"tool": tool, "model": model, "kind": "asr", "segments": segments}
 
 
+def from_sherpa(data, tool, model):
+    # Parakeet: {text, tokens, timestamps, durations} aligned by index.
+    # Observed tokens start a word with a literal space (" Okay", " de" +
+    # "ad"); the SentencePiece marker \u2581 is also handled. A token with
+    # no word-start marker continues the previous word. Word end is
+    # start + duration. Moonshine: {text} only, one untimed segment.
+    if "moonshine" in tool:
+        text = str(data.get("text", "")).strip()
+        words = [{"word": w, "start": None, "end": None, "speaker": None,
+                  "score": None} for w in text.split()]
+        return {"tool": tool, "model": model, "kind": "asr",
+                "segments": [{"start": None, "end": None, "speaker": None,
+                              "text": text, "words": words}] if text else []}
+    tokens = [str(t) for t in (data.get("tokens") or [])]
+    stamps = data.get("timestamps") or []
+    durs = data.get("durations") or []
+    words = []
+    cur = None
+    for i, tok in enumerate(tokens):
+        piece = tok.strip()
+        if not piece:
+            continue
+        if piece.startswith("<") and piece.endswith(">"):
+            continue
+        starts_word = tok.startswith(" ") or tok.startswith("\u2581")
+        start = _f(stamps[i]) if i < len(stamps) else None
+        dur = _f(durs[i]) if i < len(durs) else None
+        end = start + dur if start is not None and dur is not None else None
+        clean = piece.lstrip("\u2581")
+        if cur is None or starts_word:
+            cur = {"word": clean, "start": start, "end": end,
+                   "speaker": None, "score": None}
+            words.append(cur)
+        else:
+            cur["word"] += clean
+            if end is not None:
+                cur["end"] = end
+    words = [w for w in words if w["word"]]
+    if not words:
+        return {"tool": tool, "model": model, "kind": "asr", "segments": []}
+    return {"tool": tool, "model": model, "kind": "asr", "segments": [{
+        "start": words[0]["start"], "end": words[-1]["end"], "speaker": None,
+        "text": " ".join(w["word"] for w in words), "words": words}]}
+
+
 NORMALIZERS = {
     "whispermlx-medium-mlx-4bit": from_whispermlx,
     "whispermlx-large-v3-turbo": from_whispermlx,
@@ -186,6 +231,8 @@ NORMALIZERS = {
     "hex-cohere-transcribe": from_hex,
     "insanely-fast-whisper-large-v3": from_insanely_fast,
     "senko-diarize": from_senko,
+    "sherpa-parakeet-v3-int8": from_sherpa,
+    "sherpa-moonshine-base-int8": from_sherpa,
 }
 MODELS = {
     "whispermlx-medium-mlx-4bit": "mlx-community/whisper-medium-mlx-4bit",
@@ -199,6 +246,8 @@ MODELS = {
     "hex-cohere-transcribe": "hex: cohere-transcribe (verify via hex model list)",
     "insanely-fast-whisper-large-v3": "openai/whisper-large-v3",
     "senko-diarize": "senko (CAM++, per-turn embeddings)",
+    "sherpa-parakeet-v3-int8": "csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8 (nemo_transducer, num_threads=4)",
+    "sherpa-moonshine-base-int8": "csukuangfj/sherpa-onnx-moonshine-base-en-int8",
 }
 
 
