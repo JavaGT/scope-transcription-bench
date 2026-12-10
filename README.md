@@ -126,6 +126,24 @@ produced **different audio** (voice timing differs by machine; SHA
 differs), so it runs as its own labelled variant `clip-01-srv` with its
 own generated reference — same script text, machine-specific rendition.
 
+### Wave 7 — synthetic-srv grid + remaining Hex models (Server Mac mini)
+
+Synthetic-srv (known script + known speakers A/B, 75 words):
+whispermlx-turbo and whisper.cpp-seg both **2.7% WER** (same as Admin
+medium); Hex Parakeet Unified and Hex Cohere both 8.0%.
+**Diarization accuracy (scoreable here): Senko 100%** (frame error 2.65%,
+embeddings same-speaker 0.899 vs different 0.448) and
+**sherpa-diarize 100%** (frame error 2.68%, 6.6 s) — both perfect on
+clean two-voice speech, in stark contrast to their messy Bluey counts.
+
+Bluey clips, remaining installed Hex models (dialogue WER; S01 = all-in):
+
+| Episode | Hex Whisper turbo | Hex Nemotron 3.5 | Hex Qwen3-ASR 1.7B |
+| --- | --- | --- | --- |
+| S01E01 | 41.3% all-in | 56.9% all-in | 43.1% all-in |
+| S02E01 | 31.5% | 42.5% | 21.2% |
+| S03E01 | 19.7% | 21.2% | **16.1%** (ties best) |
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
