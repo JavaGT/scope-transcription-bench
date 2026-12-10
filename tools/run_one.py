@@ -120,9 +120,11 @@ def build_command(tool, audio, out_dir):
         if tool == "whisperkit-turbo-diarized":
             cmd += ["--diarization"]
         return cmd, os.path.join(out_dir, stem + ".json")
-    if tool == "whisperkit-diarize":
+    if tool in ("whisperkit-diarize", "whisperkit-diarize3"):
         out = os.path.join(out_dir, stem + ".rttm")
         cmd = ["whisperkit-cli", "diarize", "--audio-path", audio, "--rttm-path", out]
+        if tool == "whisperkit-diarize3":
+            cmd += ["--num-speakers", "3"]  # configured variant: forced speaker count
         return cmd, out
     if tool == "apple-speech-analyzer-en":
         binary = os.environ.get("APPLE_SA_BIN",

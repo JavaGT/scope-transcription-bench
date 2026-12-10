@@ -1,0 +1,78 @@
+{
+  "tool": "whisperkit-diarize",
+  "episode": "bluey/season-03/s03e01/clip-01-admin",
+  "audio": "work/bluey/season-03/s03e01/clip-01.wav",
+  "audio_sha256": "3ade707d2516ca3301b32a94cc004dc1947181e4391bd0b4f8a2ff1b0cbdff6c",
+  "status": "done",
+  "started_at": "2026-12-10T23:47:56.079778+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        2.39,
+        2.1,
+        2.31
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 84.2,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 900,
+  "nice": 10,
+  "command": [
+    "whisperkit-cli",
+    "diarize",
+    "--audio-path",
+    "work/bluey/season-03/s03e01/clip-01.wav",
+    "--rttm-path",
+    "/Users/admin/Development/scope-transcription-bench/results/bluey/season-03/s03e01/clip-01-admin/whisperkit-diarize/clip-01.rttm"
+  ],
+  "finished_at": "2026-12-10T23:47:56.720505+00:00",
+  "elapsed_seconds": 0.63,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      2.38525390625,
+      2.103515625,
+      2.306640625
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 348782592,
+    "peak_rss_mb": 332.6,
+    "peak_memory_footprint_bytes": 274319552,
+    "peak_memory_footprint_mb": 261.6,
+    "elapsed_real_s": 0.6,
+    "time_l_real_seconds": 0.6,
+    "cpu_user_s": 0.96,
+    "cpu_sys_s": 0.05,
+    "cpu_total_s": 1.01,
+    "page_faults": 176,
+    "instructions_retired": 11047328406,
+    "cycles_elapsed": 2940866762
+  },
+  "gpu": {
+    "samples_n": 1,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-03/s03e01/clip-01-admin/whisperkit-diarize/clip-01.rttm",
+  "log": "results/bluey/season-03/s03e01/clip-01-admin/whisperkit-diarize/run.log",
+  "normalized_output": "results/bluey/season-03/s03e01/clip-01-admin/whisperkit-diarize/transcript.normalized.json",
+  "segments": 15
+}
