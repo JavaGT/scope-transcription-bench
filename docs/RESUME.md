@@ -56,15 +56,14 @@ Written in plain words so any future session (human or agent) can pick up.
 
 ## Queued next (in order)
 
-0. **Admin MacBook wave** (see `docs/COVERAGE.md` for the exact command
-   queue): Senko S01/S02 clips (S03 done, 65.4% — identical to Mac mini),
-   whispermlx medium + turbo Bluey clips (turbo = 1.5 GB download once),
-   pyannote `--diarize` probe using the token already in
-   `~/scope-transcription/.env` on Admin (env-only, never committed;
-   gated-agreement 403 = recorded blocker), then whisper.cpp and
-   sherpa-onnx with one-model-at-a-time rotation. Paused 2026-12-11:
-   Admin load was 12+ from other owner work (workbench test + Spotlight);
-   guard correctly refuses heavy runs until idle recovers.
+0. **Admin MacBook wave — DONE 2026-12-11** (details in
+   `docs/COVERAGE.md`): Senko/medium/turbo/whisper.cpp/sherpa/mlx-whisper
+   Bluey clips all run on the M1/8 GB machine; pyannote probe recorded
+   **401 gated** (owner to accept the agreement at
+   huggingface.co/pyannote/speaker-diarization-community-1 with the
+   token's account, then re-probe — one clip command in COVERAGE.md).
+   Machine load from other owner work caused guard pauses; all runs
+   executed only on GO.
 
 1. **Ear-check the three clip references** (owner/listener plays each
    ~55 s clip and corrects the subtitle-derived draft — whisper-vs-subtitle
