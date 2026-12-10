@@ -212,13 +212,25 @@ def score_docs(ref, hyp):
                               if not (s.get("start") is not None and s.get("end") is not None
                                       and in_sung((float(s["start"]) + float(s["end"])) / 2))]}
         rw_d, hw_d = words_of(ref_d), words_of(hyp_d)
-        wer_d, cer_d, _ = wer_cer(rw_d, hw_d) if hw_d else (None, None, None)
-        out["wer_dialogue_only"] = wer_d
-        out["cer_dialogue_only"] = cer_d
-        out["dialogue_only_counts"] = {"reference_words": len(rw_d),
-                                       "hypothesis_words": len(hw_d),
-                                       "sung_reference_segments_excluded": len(sung_segs)}
-        out["dialogue_only_note"] = "hypothesis segments whose midpoint falls inside a sung reference segment are excluded"
+        hyp_timed = any(w.get("start") is not None for w in hw_d)
+        if hw_d and not hyp_timed:
+            # Untimed hypothesis (e.g. Hex plain-text blob): sung passages
+            # cannot be excluded from it, so a dialogue-only number would
+            # be fiction. Report null with the reason instead.
+            out["wer_dialogue_only"] = None
+            out["cer_dialogue_only"] = None
+            out["dialogue_only_counts"] = {"reference_words": len(rw_d),
+                                           "hypothesis_words": len(hw_d),
+                                           "sung_reference_segments_excluded": len(sung_segs)}
+            out["dialogue_only_note"] = "null: hypothesis carries no segment/word times (untimed blob), so sung passages cannot be excluded from it; use all-in WER for this tool"
+        else:
+            wer_d, cer_d, _ = wer_cer(rw_d, hw_d) if hw_d else (None, None, None)
+            out["wer_dialogue_only"] = wer_d
+            out["cer_dialogue_only"] = cer_d
+            out["dialogue_only_counts"] = {"reference_words": len(rw_d),
+                                           "hypothesis_words": len(hw_d),
+                                           "sung_reference_segments_excluded": len(sung_segs)}
+            out["dialogue_only_note"] = "hypothesis segments whose midpoint falls inside a sung reference segment are excluded"
     else:
         out["wer_dialogue_only"] = out["wer"]
         out["cer_dialogue_only"] = out["cer"]

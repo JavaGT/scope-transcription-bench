@@ -3,14 +3,14 @@
   "hypothesis_words": 67,
   "wer": 0.5229,
   "cer": 0.5563,
-  "wer_dialogue_only": 0.4595,
-  "cer_dialogue_only": 0.3653,
+  "wer_dialogue_only": null,
+  "cer_dialogue_only": null,
   "dialogue_only_counts": {
     "reference_words": 74,
     "hypothesis_words": 67,
     "sung_reference_segments_excluded": 8
   },
-  "dialogue_only_note": "hypothesis segments whose midpoint falls inside a sung reference segment are excluded",
+  "dialogue_only_note": "null: hypothesis carries no segment/word times (untimed blob), so sung passages cannot be excluded from it; use all-in WER for this tool",
   "word_start_error": null,
   "word_start_error_reason": "reference or hypothesis has no matched word times",
   "segment_timing": {

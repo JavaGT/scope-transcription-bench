@@ -38,7 +38,24 @@ Server Mac mini results are labelled and must not be silently mixed.
 
 \* Provisional until a human listens and corrects the references:
 subtitles can differ from what is actually said, and sung syllables are
-sliced differently by subtitles vs tools. Who-spoke-when *accuracy* is
+sliced differently by subtitles vs tools. ### Wave 2 — whisper large-v3-turbo + Hex models (Server Mac mini)
+
+Dialogue words wrong (draft references, same caveats as above):
+
+| Episode | whispermlx large-v3-turbo | Hex Parakeet Unified EN | Hex Granite Speech 5.0 |
+| --- | --- | --- | --- |
+| S01E01 (sung-heavy clip) | **27.0%** dialogue (50.5% all-in) | 52.3% all-in (dialogue-only **not computable**: Hex CLI gives one untimed text blob) | 52.3% all-in (same caveat) |
+| S02E01 (fast overlapping talk) | 33.6% | **20.6% — best on this clip** | 43.2% |
+| S03E01 (calm clip) | **15.3%** | 17.5% | 19.0% |
+
+Turbo took 73–93 s per clip (vs 36–46 s for medium-4bit); Hex took
+~5 s per clip once its service was warm (Granite 3–18 s). **Hex memory
+figures in the receipts are the wrapper process only (~30 MB) — the real
+work happens in the running Hex app, so treat Hex elapsed time as real
+and Hex RSS as not measured.** Turbo gains over medium-4bit are small
+on these draft references (better on S01, similar elsewhere).
+
+Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
 separation that looked clean on synthetic adult voices is weak on real

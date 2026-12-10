@@ -70,6 +70,12 @@ def test_sung_dialogue_only():
     assert out["wer"] > 0, out
     assert out["wer_dialogue_only"] == 0.0, out
     assert out["dialogue_only_counts"]["sung_reference_segments_excluded"] == 1, out
+    # Untimed hypothesis blob: dialogue-only must become null, not a number.
+    hyp_untimed = {"segments": [{"start": None, "end": None, "speaker": None,
+                                  "text": "Bumbadum Hello there", "words": []}]}
+    out_u = score_mod.score_docs(ref, hyp_untimed)
+    assert out_u["wer_dialogue_only"] is None, out_u
+    assert "no segment/word times" in out_u["dialogue_only_note"], out_u
 
 
 def test_embeddings():
