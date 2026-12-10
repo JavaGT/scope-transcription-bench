@@ -157,6 +157,29 @@ downloaded or removed. The Hex family clusters tightly (S02 24–26%,
 S03 19–20% for these four) — model choice inside Hex matters less than
 clip difficulty. Full-episode runs for the best tools are next.
 
+### Wave 9 — Fluid retry + full-episode runs (Server Mac mini)
+
+Fluid Speech Pro retry worked on all clips (S03 19.0%, S02 25.3%,
+S01 53.2% all-in) — its first error was a one-off Hex read timeout.
+
+Full episodes (~7 min each; references = full subtitle tracks, drafts).
+CER is not scored at this length (scorer skips exact char DP; per-clip
+CERs are in earlier waves). Dialogue WER excludes sung segments where
+the tool gives times; Hex full runs are untimed (all-in shown):
+
+| Episode (ref words) | whispermlx turbo | whisper.cpp seg | Hex Qwen3 0.6B | Senko speakers | sherpa-diarize speakers |
+| --- | --- | --- | --- | --- | --- |
+| S03E01 “Bedroom” (700, 0 sung) | **15.3%** (125 s, 1493 MB) | 15.6% (97 s, 941 MB) | 16.9% (80 s) | 4 (81 turns, 23 s) | 31 (93 seg, 149 s) |
+| S01E01 “Magic Xylophone” (610, 546 dialogue) | 39.9% dialogue (198 s, 2043 MB) | **35.4% dialogue** (173 s, 945 MB) | error: Hex read timeout (retry queued) | 6 (73 turns, 26 s) | 36 (105 seg, 102 s) |
+| S02E01 “Dance Mode” (791, 766 dialogue) | 33.2% (97 s, 2177 MB) | **29.8% dialogue** (134 s, 941 MB) | 30.6% all-in (47 s) | 4 (72 turns, 23 s) | 52 (112 seg, 90 s) |
+
+Full-episode lesson: whisper.cpp-seg matches or beats turbo at roughly
+half the peak memory (941 MB vs 1.5–2.2 GB). Sherpa diarization
+over-splits badly at episode scale (31–52 speakers vs Senko’s sane 4–6)
+— threshold clustering tuned for clips does not transfer as-is.
+Senko full-episode voice separation stays weak-to-moderate
+(same-speaker 0.62–0.68 vs different 0.47–0.56).
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
