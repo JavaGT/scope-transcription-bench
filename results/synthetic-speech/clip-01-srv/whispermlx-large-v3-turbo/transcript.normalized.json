@@ -1,0 +1,580 @@
+{
+  "tool": "whispermlx-large-v3-turbo",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": 0.031,
+      "end": 4.353,
+      "speaker": null,
+      "text": "Hello, my name is Maker 1, and I am testing the transcription bench.",
+      "words": [
+        {
+          "word": "Hello,",
+          "start": 0.031,
+          "end": 0.411,
+          "speaker": null,
+          "score": 0.919
+        },
+        {
+          "word": "my",
+          "start": 0.751,
+          "end": 0.891,
+          "speaker": null,
+          "score": 0.872
+        },
+        {
+          "word": "name",
+          "start": 0.951,
+          "end": 1.112,
+          "speaker": null,
+          "score": 0.994
+        },
+        {
+          "word": "is",
+          "start": 1.172,
+          "end": 1.252,
+          "speaker": null,
+          "score": 0.661
+        },
+        {
+          "word": "Maker",
+          "start": 1.312,
+          "end": 1.632,
+          "speaker": null,
+          "score": 0.868
+        },
+        {
+          "word": "1,",
+          "start": 1.812,
+          "end": 1.952,
+          "speaker": null,
+          "score": 0.758
+        },
+        {
+          "word": "and",
+          "start": 2.252,
+          "end": 2.372,
+          "speaker": null,
+          "score": 0.812
+        },
+        {
+          "word": "I",
+          "start": 2.472,
+          "end": 2.512,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "am",
+          "start": 2.592,
+          "end": 2.672,
+          "speaker": null,
+          "score": 0.834
+        },
+        {
+          "word": "testing",
+          "start": 2.712,
+          "end": 3.093,
+          "speaker": null,
+          "score": 0.806
+        },
+        {
+          "word": "the",
+          "start": 3.133,
+          "end": 3.213,
+          "speaker": null,
+          "score": 0.841
+        },
+        {
+          "word": "transcription",
+          "start": 3.253,
+          "end": 3.953,
+          "speaker": null,
+          "score": 0.883
+        },
+        {
+          "word": "bench.",
+          "start": 3.993,
+          "end": 4.353,
+          "speaker": null,
+          "score": 0.928
+        }
+      ]
+    },
+    {
+      "start": 4.913,
+      "end": 9.075,
+      "speaker": null,
+      "text": "Hello, my name is Maker 2, and I will check the words and the timing.",
+      "words": [
+        {
+          "word": "Hello,",
+          "start": 4.913,
+          "end": 5.354,
+          "speaker": null,
+          "score": 0.872
+        },
+        {
+          "word": "my",
+          "start": 5.674,
+          "end": 5.814,
+          "speaker": null,
+          "score": 0.847
+        },
+        {
+          "word": "name",
+          "start": 5.874,
+          "end": 6.054,
+          "speaker": null,
+          "score": 0.887
+        },
+        {
+          "word": "is",
+          "start": 6.114,
+          "end": 6.194,
+          "speaker": null,
+          "score": 0.735
+        },
+        {
+          "word": "Maker",
+          "start": 6.234,
+          "end": 6.534,
+          "speaker": null,
+          "score": 0.946
+        },
+        {
+          "word": "2,",
+          "start": 6.574,
+          "end": 6.814,
+          "speaker": null,
+          "score": 0.901
+        },
+        {
+          "word": "and",
+          "start": 7.195,
+          "end": 7.295,
+          "speaker": null,
+          "score": 0.801
+        },
+        {
+          "word": "I",
+          "start": 7.375,
+          "end": 7.435,
+          "speaker": null,
+          "score": 0.98
+        },
+        {
+          "word": "will",
+          "start": 7.475,
+          "end": 7.635,
+          "speaker": null,
+          "score": 0.888
+        },
+        {
+          "word": "check",
+          "start": 7.675,
+          "end": 7.915,
+          "speaker": null,
+          "score": 0.938
+        },
+        {
+          "word": "the",
+          "start": 7.975,
+          "end": 8.075,
+          "speaker": null,
+          "score": 0.7
+        },
+        {
+          "word": "words",
+          "start": 8.115,
+          "end": 8.375,
+          "speaker": null,
+          "score": 0.84
+        },
+        {
+          "word": "and",
+          "start": 8.415,
+          "end": 8.515,
+          "speaker": null,
+          "score": 0.704
+        },
+        {
+          "word": "the",
+          "start": 8.535,
+          "end": 8.615,
+          "speaker": null,
+          "score": 0.83
+        },
+        {
+          "word": "timing.",
+          "start": 8.655,
+          "end": 9.075,
+          "speaker": null,
+          "score": 0.851
+        }
+      ]
+    },
+    {
+      "start": 9.556,
+      "end": 12.997,
+      "speaker": null,
+      "text": "The quick brown fox jumps over the lazy dog near the river bank.",
+      "words": [
+        {
+          "word": "The",
+          "start": 9.556,
+          "end": 9.676,
+          "speaker": null,
+          "score": 0.676
+        },
+        {
+          "word": "quick",
+          "start": 9.716,
+          "end": 9.916,
+          "speaker": null,
+          "score": 0.906
+        },
+        {
+          "word": "brown",
+          "start": 9.956,
+          "end": 10.236,
+          "speaker": null,
+          "score": 0.919
+        },
+        {
+          "word": "fox",
+          "start": 10.316,
+          "end": 10.596,
+          "speaker": null,
+          "score": 0.941
+        },
+        {
+          "word": "jumps",
+          "start": 10.656,
+          "end": 10.936,
+          "speaker": null,
+          "score": 0.922
+        },
+        {
+          "word": "over",
+          "start": 11.016,
+          "end": 11.196,
+          "speaker": null,
+          "score": 0.711
+        },
+        {
+          "word": "the",
+          "start": 11.257,
+          "end": 11.337,
+          "speaker": null,
+          "score": 0.844
+        },
+        {
+          "word": "lazy",
+          "start": 11.357,
+          "end": 11.677,
+          "speaker": null,
+          "score": 0.885
+        },
+        {
+          "word": "dog",
+          "start": 11.717,
+          "end": 11.957,
+          "speaker": null,
+          "score": 0.951
+        },
+        {
+          "word": "near",
+          "start": 11.997,
+          "end": 12.177,
+          "speaker": null,
+          "score": 0.732
+        },
+        {
+          "word": "the",
+          "start": 12.217,
+          "end": 12.297,
+          "speaker": null,
+          "score": 0.859
+        },
+        {
+          "word": "river",
+          "start": 12.357,
+          "end": 12.597,
+          "speaker": null,
+          "score": 0.937
+        },
+        {
+          "word": "bank.",
+          "start": 12.637,
+          "end": 12.997,
+          "speaker": null,
+          "score": 0.833
+        }
+      ]
+    },
+    {
+      "start": 13.498,
+      "end": 16.879,
+      "speaker": null,
+      "text": "Please put the blue notebook on the table beside the yellow pencil.",
+      "words": [
+        {
+          "word": "Please",
+          "start": 13.498,
+          "end": 13.758,
+          "speaker": null,
+          "score": 0.786
+        },
+        {
+          "word": "put",
+          "start": 13.798,
+          "end": 13.978,
+          "speaker": null,
+          "score": 0.966
+        },
+        {
+          "word": "the",
+          "start": 14.038,
+          "end": 14.118,
+          "speaker": null,
+          "score": 0.847
+        },
+        {
+          "word": "blue",
+          "start": 14.158,
+          "end": 14.358,
+          "speaker": null,
+          "score": 0.754
+        },
+        {
+          "word": "notebook",
+          "start": 14.398,
+          "end": 14.798,
+          "speaker": null,
+          "score": 0.94
+        },
+        {
+          "word": "on",
+          "start": 14.858,
+          "end": 14.938,
+          "speaker": null,
+          "score": 0.832
+        },
+        {
+          "word": "the",
+          "start": 14.958,
+          "end": 15.038,
+          "speaker": null,
+          "score": 0.843
+        },
+        {
+          "word": "table",
+          "start": 15.078,
+          "end": 15.399,
+          "speaker": null,
+          "score": 0.794
+        },
+        {
+          "word": "beside",
+          "start": 15.459,
+          "end": 15.839,
+          "speaker": null,
+          "score": 0.923
+        },
+        {
+          "word": "the",
+          "start": 15.879,
+          "end": 15.979,
+          "speaker": null,
+          "score": 0.826
+        },
+        {
+          "word": "yellow",
+          "start": 16.019,
+          "end": 16.319,
+          "speaker": null,
+          "score": 0.996
+        },
+        {
+          "word": "pencil.",
+          "start": 16.379,
+          "end": 16.879,
+          "speaker": null,
+          "score": 0.876
+        }
+      ]
+    },
+    {
+      "start": 17.339,
+      "end": 20.961,
+      "speaker": null,
+      "text": "Today the weather is sunny, so we can walk to the park after lunch.",
+      "words": [
+        {
+          "word": "Today",
+          "start": 17.339,
+          "end": 17.64,
+          "speaker": null,
+          "score": 0.747
+        },
+        {
+          "word": "the",
+          "start": 17.68,
+          "end": 17.76,
+          "speaker": null,
+          "score": 0.963
+        },
+        {
+          "word": "weather",
+          "start": 17.8,
+          "end": 18.1,
+          "speaker": null,
+          "score": 0.751
+        },
+        {
+          "word": "is",
+          "start": 18.16,
+          "end": 18.22,
+          "speaker": null,
+          "score": 0.972
+        },
+        {
+          "word": "sunny,",
+          "start": 18.26,
+          "end": 18.58,
+          "speaker": null,
+          "score": 0.944
+        },
+        {
+          "word": "so",
+          "start": 18.9,
+          "end": 19.06,
+          "speaker": null,
+          "score": 0.972
+        },
+        {
+          "word": "we",
+          "start": 19.1,
+          "end": 19.22,
+          "speaker": null,
+          "score": 0.964
+        },
+        {
+          "word": "can",
+          "start": 19.26,
+          "end": 19.421,
+          "speaker": null,
+          "score": 0.848
+        },
+        {
+          "word": "walk",
+          "start": 19.461,
+          "end": 19.661,
+          "speaker": null,
+          "score": 0.944
+        },
+        {
+          "word": "to",
+          "start": 19.681,
+          "end": 19.801,
+          "speaker": null,
+          "score": 0.665
+        },
+        {
+          "word": "the",
+          "start": 19.821,
+          "end": 19.901,
+          "speaker": null,
+          "score": 0.842
+        },
+        {
+          "word": "park",
+          "start": 19.941,
+          "end": 20.201,
+          "speaker": null,
+          "score": 0.933
+        },
+        {
+          "word": "after",
+          "start": 20.321,
+          "end": 20.561,
+          "speaker": null,
+          "score": 0.779
+        },
+        {
+          "word": "lunch.",
+          "start": 20.621,
+          "end": 20.961,
+          "speaker": null,
+          "score": 0.897
+        }
+      ]
+    },
+    {
+      "start": 21.562,
+      "end": 23.963,
+      "speaker": null,
+      "text": "Thank you for listening, and goodbye for now.",
+      "words": [
+        {
+          "word": "Thank",
+          "start": 21.562,
+          "end": 21.802,
+          "speaker": null,
+          "score": 0.844
+        },
+        {
+          "word": "you",
+          "start": 21.822,
+          "end": 21.942,
+          "speaker": null,
+          "score": 0.928
+        },
+        {
+          "word": "for",
+          "start": 21.962,
+          "end": 22.122,
+          "speaker": null,
+          "score": 0.871
+        },
+        {
+          "word": "listening,",
+          "start": 22.162,
+          "end": 22.602,
+          "speaker": null,
+          "score": 0.931
+        },
+        {
+          "word": "and",
+          "start": 22.922,
+          "end": 23.042,
+          "speaker": null,
+          "score": 0.715
+        },
+        {
+          "word": "goodbye",
+          "start": 23.102,
+          "end": 23.442,
+          "speaker": null,
+          "score": 0.81
+        },
+        {
+          "word": "for",
+          "start": 23.483,
+          "end": 23.663,
+          "speaker": null,
+          "score": 0.55
+        },
+        {
+          "word": "now.",
+          "start": 23.723,
+          "end": 23.963,
+          "speaker": null,
+          "score": 0.923
+        }
+      ]
+    }
+  ]
+}
