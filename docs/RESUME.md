@@ -58,12 +58,12 @@ Written in plain words so any future session (human or agent) can pick up.
 
 1. **Ear-check the three clip references** (owner/listener plays each
    ~55 s clip and corrects the subtitle-derived draft — whisper-vs-subtitle
-   discrepancies are the checklist). Until then scores stay provisional.
-2. **Speaker-label-rich windows for diarization scoring:** none of the
-   clip-01 windows contains `NAME:` subtitle labels, so who-spoke-when
-   accuracy is still unscored. Pick clip-02 windows that include labelled
-   cues (search SRTs for colon labels first), then Senko accuracy becomes
-   measurable. Stream-2 colour tags may also hint speakers — verify by ear.
+   discrepancies are the checklist). This pass must also **assign a
+   speaker per cue** (that is what makes diarization scoreable; subtitle
+   colon labels turned out to be sound tags like `BOTH:`/`GROANS:`, not
+   character names — full-episode scan done in Stage D1d: 6/4/0 labels).
+   Existing Senko + sherpa-diarize turns can then be graded with no reruns.
+   Until then scores stay provisional.
 3. **Fetch the staged Bluey files to the Admin MacBook** (owner sign-in
    path — exact options in Blockers; on-mini runs above are the working
    alternative). Files:

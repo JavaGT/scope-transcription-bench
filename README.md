@@ -91,6 +91,23 @@ re-run is ever needed. Next: sherpa diarization (token-free second
 diarizer vs Senko), label-window clip-02s for scoreable who-spoke-when,
 and the gated pyannote run once an HF token exists on the Mac mini.
 
+### Wave 5 — sherpa diarization vs Senko (Server Mac mini)
+
+| Clip | sherpa-diarize (threshold clustering) | Senko (earlier) |
+| --- | --- | --- |
+| S03E01 | 3 speakers / 7 turns, 18 s, 244 MB | 2 speakers / 15 turns |
+| S01E01 (sung) | 7 speakers / 22 turns, 19 s, 224 MB — over-splits singing | 3 speakers / 14 turns |
+| S02E01 | 7 speakers / 16 turns, 12 s, 209 MB | 6 speakers / 17 turns |
+
+Accuracy is still unscored on Bluey (references have no speakers).
+A scan of all three subtitle tracks found **no usable speaker-label
+windows**: the only colon labels are sound/group tags (`BOTH:`,
+`GROANS:`, `MUMBLES:`, `BUTTON:` — 6/4/0 per episode), not character
+names. Scoreable diarization therefore waits for the ear-check pass to
+assign speakers per cue (existing Senko/sherpa turns can then be graded
+without re-running anything). The synthetic clip (known speakers A/B)
+is the interim scoreable diarization test.
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
