@@ -1,0 +1,1408 @@
+{
+  "episode": "bluey/season-02/s02e01/clip-01",
+  "kind": "bluey-subtitle-derived",
+  "method": "Built automatically from the plain English subtitle track (stream 3, subrip) of the episode: colour tags removed, parenthesised SDH sound descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue marks removed, 'NAME:' speaker labels kept as speaker fields where present. Window chosen as the most dialogue-dense 55 s after the intro (sung/chorus cue characters do not count toward density). Cue times are subtitle times rebased to the clip; word times are absent (null), not guessed. Sung cue segments are flagged sung=true and also scored dialogue-only (see score.py).",
+  "checked_by": "subtitle-derived draft 2026-12-10, ASR-cross-checked in scoring; HUMAN EAR-CHECK STILL PENDING (owner/listener must listen and correct before any accuracy claim is treated as final)",
+  "checked_on": "2026-12-10 (draft)",
+  "window_start_seconds_in_episode": 0.0,
+  "window_duration_seconds": 420.0,
+  "source_srt_file_name": "bluey-s02e01-stream3.srt",
+  "source_srt_sha256": "85afb6039acd267765780ae4e56e3c3a7869ae5c53e30f50a6112256aa21c0d9",
+  "source_wav_file_name": "bluey-s02e01.wav",
+  "source_wav_sha256": "91e303f5d248d68ed2280718336c0b7a4f4c16ee029d49c6da3a1d7c50ad16e9",
+  "subtitle_speakers_detected_in_cue_labels": [
+    "BOTH",
+    "BUTTON",
+    "LOUDLY",
+    "OVERLAPPING",
+    "SOFTLY",
+    "WHISPERS",
+    "YELLS"
+  ],
+  "segments": [
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "speaker": null,
+      "sung": true,
+      "text": "Mum!",
+      "words": []
+    },
+    {
+      "start": 11.96,
+      "end": 13.96,
+      "speaker": null,
+      "sung": true,
+      "text": "Dad!",
+      "words": []
+    },
+    {
+      "start": 17.52,
+      "end": 19.52,
+      "speaker": null,
+      "sung": true,
+      "text": "Bingo!",
+      "words": []
+    },
+    {
+      "start": 22.96,
+      "end": 24.96,
+      "speaker": null,
+      "sung": true,
+      "text": "Bluey!",
+      "words": []
+    },
+    {
+      "start": 27.16,
+      "end": 28.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Excuse me?",
+      "words": []
+    },
+    {
+      "start": 28.44,
+      "end": 30.04,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes, over here.",
+      "words": []
+    },
+    {
+      "start": 30.04,
+      "end": 31.52,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh, I need brown.",
+      "words": []
+    },
+    {
+      "start": 31.52,
+      "end": 33.52,
+      "speaker": null,
+      "sung": false,
+      "text": "Oops.",
+      "words": []
+    },
+    {
+      "start": 34.0,
+      "end": 37.0,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, yes, can we get the bill, please?",
+      "words": []
+    },
+    {
+      "start": 37.0,
+      "end": 39.44,
+      "speaker": "LOUDLY",
+      "sung": true,
+      "text": "Oh, can we get the bill?",
+      "words": []
+    },
+    {
+      "start": 39.44,
+      "end": 41.04,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey, inside voice.",
+      "words": []
+    },
+    {
+      "start": 41.04,
+      "end": 43.52,
+      "speaker": "SOFTLY",
+      "sung": true,
+      "text": "Oh, can we get the bill?",
+      "words": []
+    },
+    {
+      "start": 43.52,
+      "end": 45.28,
+      "speaker": null,
+      "sung": false,
+      "text": "Is Bingo gonna eat that chip?",
+      "words": []
+    },
+    {
+      "start": 45.28,
+      "end": 47.32,
+      "speaker": null,
+      "sung": false,
+      "text": "Uh, no, I think she's finished.",
+      "words": []
+    },
+    {
+      "start": 47.32,
+      "end": 48.88,
+      "speaker": null,
+      "sung": false,
+      "text": "Scab!",
+      "words": []
+    },
+    {
+      "start": 48.88,
+      "end": 49.68,
+      "speaker": null,
+      "sung": false,
+      "text": "There.",
+      "words": []
+    },
+    {
+      "start": 49.68,
+      "end": 51.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, where's my chip?",
+      "words": []
+    },
+    {
+      "start": 52.08,
+      "end": 53.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Dad ate it.",
+      "words": []
+    },
+    {
+      "start": 53.84,
+      "end": 54.76,
+      "speaker": null,
+      "sung": false,
+      "text": "What?",
+      "words": []
+    },
+    {
+      "start": 55.96,
+      "end": 58.04,
+      "speaker": null,
+      "sung": false,
+      "text": "I was saving that chippy.",
+      "words": []
+    },
+    {
+      "start": 58.04,
+      "end": 60.56,
+      "speaker": null,
+      "sung": false,
+      "text": "I know, I said I was sorry, kid.",
+      "words": []
+    },
+    {
+      "start": 60.56,
+      "end": 64.0,
+      "speaker": null,
+      "sung": false,
+      "text": "It's my fault, I thought you'd finished.",
+      "words": []
+    },
+    {
+      "start": 64.0,
+      "end": 66.08,
+      "speaker": null,
+      "sung": false,
+      "text": "I was still very hungry.",
+      "words": []
+    },
+    {
+      "start": 67.4,
+      "end": 69.0,
+      "speaker": null,
+      "sung": false,
+      "text": "How can we make it up to you, Bingo?",
+      "words": []
+    },
+    {
+      "start": 69.0,
+      "end": 70.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah, name your price.",
+      "words": []
+    },
+    {
+      "start": 70.96,
+      "end": 72.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Ah, I know!",
+      "words": []
+    },
+    {
+      "start": 74.08,
+      "end": 75.76,
+      "speaker": null,
+      "sung": false,
+      "text": "Dance mode.",
+      "words": []
+    },
+    {
+      "start": 75.76,
+      "end": 77.84,
+      "speaker": "BOTH",
+      "sung": false,
+      "text": "Oh, not dance mode.",
+      "words": []
+    },
+    {
+      "start": 79.16,
+      "end": 82.44,
+      "speaker": null,
+      "sung": false,
+      "text": "This episode of Bluey is called Dance Mode.",
+      "words": []
+    },
+    {
+      "start": 82.44,
+      "end": 84.12,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah, I'm so excited!",
+      "words": []
+    },
+    {
+      "start": 84.12,
+      "end": 84.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Me too!",
+      "words": []
+    },
+    {
+      "start": 84.96,
+      "end": 88.04,
+      "speaker": null,
+      "sung": false,
+      "text": "Right, you get three dance modes, Bingo.",
+      "words": []
+    },
+    {
+      "start": 88.04,
+      "end": 89.04,
+      "speaker": null,
+      "sung": false,
+      "text": "And then that's it.",
+      "words": []
+    },
+    {
+      "start": 89.04,
+      "end": 90.76,
+      "speaker": null,
+      "sung": false,
+      "text": "OK. - OK.",
+      "words": []
+    },
+    {
+      "start": 90.76,
+      "end": 92.52,
+      "speaker": null,
+      "sung": false,
+      "text": "Green dog, come on.",
+      "words": []
+    },
+    {
+      "start": 95.92,
+      "end": 97.28,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, music.",
+      "words": []
+    },
+    {
+      "start": 97.28,
+      "end": 99.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Shall we put Mum in dance mode?",
+      "words": []
+    },
+    {
+      "start": 99.4,
+      "end": 101.28,
+      "speaker": null,
+      "sung": false,
+      "text": "Um, yes, OK.",
+      "words": []
+    },
+    {
+      "start": 101.28,
+      "end": 102.28,
+      "speaker": null,
+      "sung": false,
+      "text": "I'll do it.",
+      "words": []
+    },
+    {
+      "start": 102.28,
+      "end": 103.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Dance mode!",
+      "words": []
+    },
+    {
+      "start": 106.2,
+      "end": 109.12,
+      "speaker": null,
+      "sung": false,
+      "text": "Quick, let's bail, kids. She's not with us!",
+      "words": []
+    },
+    {
+      "start": 109.12,
+      "end": 110.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Bandit!",
+      "words": []
+    },
+    {
+      "start": 110.84,
+      "end": 112.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Whoo! Shake it, Chilli!",
+      "words": []
+    },
+    {
+      "start": 112.56,
+      "end": 115.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Morning, Wendy.",
+      "words": []
+    },
+    {
+      "start": 118.24,
+      "end": 120.0,
+      "speaker": null,
+      "sung": false,
+      "text": "That was so funny.",
+      "words": []
+    },
+    {
+      "start": 120.0,
+      "end": 121.76,
+      "speaker": null,
+      "sung": false,
+      "text": "You still got it, babe.",
+      "words": []
+    },
+    {
+      "start": 121.76,
+      "end": 123.24,
+      "speaker": null,
+      "sung": false,
+      "text": "You'll get yours.",
+      "words": []
+    },
+    {
+      "start": 123.24,
+      "end": 125.36,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey, the next dance mode",
+      "words": []
+    },
+    {
+      "start": 125.36,
+      "end": 129.04,
+      "speaker": null,
+      "sung": false,
+      "text": "is going to be mine to choose one, OK? Not you.",
+      "words": []
+    },
+    {
+      "start": 129.04,
+      "end": 131.04,
+      "speaker": null,
+      "sung": false,
+      "text": "OK.",
+      "words": []
+    },
+    {
+      "start": 132.96,
+      "end": 135.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Are you gonna use your dance mode in here, Bingo?",
+      "words": []
+    },
+    {
+      "start": 135.68,
+      "end": 138.8,
+      "speaker": null,
+      "sung": false,
+      "text": "No, I wanna save it for somewhere special.",
+      "words": []
+    },
+    {
+      "start": 138.8,
+      "end": 141.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Plus, there's no music here.",
+      "words": []
+    },
+    {
+      "start": 141.08,
+      "end": 142.24,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh yeah.",
+      "words": []
+    },
+    {
+      "start": 142.24,
+      "end": 143.72,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, what a shame.",
+      "words": []
+    },
+    {
+      "start": 143.72,
+      "end": 145.48,
+      "speaker": null,
+      "sung": false,
+      "text": "Next please.",
+      "words": []
+    },
+    {
+      "start": 145.48,
+      "end": 146.68,
+      "speaker": null,
+      "sung": false,
+      "text": "How can I help?",
+      "words": []
+    },
+    {
+      "start": 146.68,
+      "end": 148.68,
+      "speaker": null,
+      "sung": false,
+      "text": "I just need to change the address on this.",
+      "words": []
+    },
+    {
+      "start": 148.68,
+      "end": 151.48,
+      "speaker": null,
+      "sung": false,
+      "text": "OK, I'll need to see two forms of ID please.",
+      "words": []
+    },
+    {
+      "start": 151.48,
+      "end": 152.32,
+      "speaker": null,
+      "sung": false,
+      "text": "Two?",
+      "words": []
+    },
+    {
+      "start": 152.32,
+      "end": 154.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, hang on, let me have a look.",
+      "words": []
+    },
+    {
+      "start": 156.8,
+      "end": 158.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, music!",
+      "words": []
+    },
+    {
+      "start": 158.08,
+      "end": 161.88,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, can I please use dance mode on your dad?",
+      "words": []
+    },
+    {
+      "start": 162.0,
+      "end": 163.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, well, it's just--",
+      "words": []
+    },
+    {
+      "start": 163.68,
+      "end": 164.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Pretty please!",
+      "words": []
+    },
+    {
+      "start": 166.08,
+      "end": 167.88,
+      "speaker": null,
+      "sung": false,
+      "text": "OK, yes.",
+      "words": []
+    },
+    {
+      "start": 167.88,
+      "end": 169.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, thank you, thank you, thank you.",
+      "words": []
+    },
+    {
+      "start": 169.56,
+      "end": 172.64,
+      "speaker": null,
+      "sung": false,
+      "text": "Well, I've got my gym card, it's sorta got my picture on it.",
+      "words": []
+    },
+    {
+      "start": 172.64,
+      "end": 175.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Uh, no, I can't use a gym card, mate.",
+      "words": []
+    },
+    {
+      "start": 175.92,
+      "end": 177.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, no!",
+      "words": []
+    },
+    {
+      "start": 177.16,
+      "end": 178.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Dance mode!",
+      "words": []
+    },
+    {
+      "start": 181.12,
+      "end": 183.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Er, are you OK?",
+      "words": []
+    },
+    {
+      "start": 183.08,
+      "end": 184.08,
+      "speaker": null,
+      "sung": false,
+      "text": "I'm fine, just ignore this.",
+      "words": []
+    },
+    {
+      "start": 184.08,
+      "end": 186.12,
+      "speaker": null,
+      "sung": false,
+      "text": "Now, what about my library card?",
+      "words": []
+    },
+    {
+      "start": 186.12,
+      "end": 189.2,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, I'm sorry, we can only accept...",
+      "words": []
+    },
+    {
+      "start": 189.32,
+      "end": 191.798,
+      "speaker": null,
+      "sung": false,
+      "text": "If you just stop dancing for a moment.",
+      "words": []
+    },
+    {
+      "start": 191.798,
+      "end": 193.238,
+      "speaker": null,
+      "sung": false,
+      "text": "I would if I could, mate.",
+      "words": []
+    },
+    {
+      "start": 195.118,
+      "end": 196.278,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, twinkle-toes?",
+      "words": []
+    },
+    {
+      "start": 196.278,
+      "end": 197.798,
+      "speaker": null,
+      "sung": false,
+      "text": "Hurry up!",
+      "words": []
+    },
+    {
+      "start": 197.798,
+      "end": 199.518,
+      "speaker": null,
+      "sung": false,
+      "text": "That was glorious.",
+      "words": []
+    },
+    {
+      "start": 199.518,
+      "end": 201.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah, yeah, yeah.",
+      "words": []
+    },
+    {
+      "start": 201.118,
+      "end": 203.998,
+      "speaker": null,
+      "sung": false,
+      "text": "When are you gonna use your last dance mode, Bingo?",
+      "words": []
+    },
+    {
+      "start": 203.998,
+      "end": 205.598,
+      "speaker": null,
+      "sung": false,
+      "text": "Last one?",
+      "words": []
+    },
+    {
+      "start": 205.598,
+      "end": 208.798,
+      "speaker": null,
+      "sung": false,
+      "text": "But I haven't even used my first one yet.",
+      "words": []
+    },
+    {
+      "start": 210.958,
+      "end": 212.158,
+      "speaker": null,
+      "sung": false,
+      "text": "What's that noise?",
+      "words": []
+    },
+    {
+      "start": 212.158,
+      "end": 214.078,
+      "speaker": null,
+      "sung": false,
+      "text": "Ur, let's go this way instead.",
+      "words": []
+    },
+    {
+      "start": 214.078,
+      "end": 215.558,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, hang on. - Come on, come on, come on.",
+      "words": []
+    },
+    {
+      "start": 215.558,
+      "end": 216.798,
+      "speaker": null,
+      "sung": false,
+      "text": "Nothing to see up there.",
+      "words": []
+    },
+    {
+      "start": 216.798,
+      "end": 217.638,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, look.",
+      "words": []
+    },
+    {
+      "start": 217.638,
+      "end": 219.958,
+      "speaker": null,
+      "sung": false,
+      "text": "Whoo! Shake it!",
+      "words": []
+    },
+    {
+      "start": 222.078,
+      "end": 223.958,
+      "speaker": null,
+      "sung": false,
+      "text": "Shake your tails!",
+      "words": []
+    },
+    {
+      "start": 223.958,
+      "end": 226.558,
+      "speaker": null,
+      "sung": false,
+      "text": "He's playing music with thongs.",
+      "words": []
+    },
+    {
+      "start": 226.558,
+      "end": 227.718,
+      "speaker": null,
+      "sung": false,
+      "text": "Wow.",
+      "words": []
+    },
+    {
+      "start": 227.718,
+      "end": 229.878,
+      "speaker": null,
+      "sung": false,
+      "text": "Is this a good place for your dance mode?",
+      "words": []
+    },
+    {
+      "start": 229.878,
+      "end": 231.398,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh, yeah.",
+      "words": []
+    },
+    {
+      "start": 231.398,
+      "end": 233.038,
+      "speaker": null,
+      "sung": false,
+      "text": "Do it, Bingo.",
+      "words": []
+    },
+    {
+      "start": 233.038,
+      "end": 234.798,
+      "speaker": null,
+      "sung": false,
+      "text": "Dance Mo-- - Oh, hang on.",
+      "words": []
+    },
+    {
+      "start": 234.798,
+      "end": 235.838,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah, hang on.",
+      "words": []
+    },
+    {
+      "start": 235.838,
+      "end": 236.798,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey?",
+      "words": []
+    },
+    {
+      "start": 236.798,
+      "end": 239.838,
+      "speaker": null,
+      "sung": false,
+      "text": "Look, you seem like you're cheered up, Bingo.",
+      "words": []
+    },
+    {
+      "start": 239.838,
+      "end": 242.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Maybe we can forget about that last dance mode?",
+      "words": []
+    },
+    {
+      "start": 242.118,
+      "end": 243.398,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, what?",
+      "words": []
+    },
+    {
+      "start": 243.398,
+      "end": 244.958,
+      "speaker": null,
+      "sung": false,
+      "text": "No fair!",
+      "words": []
+    },
+    {
+      "start": 244.958,
+      "end": 247.878,
+      "speaker": null,
+      "sung": false,
+      "text": "OK, look, I'm gonna buy your last dance mode off you.",
+      "words": []
+    },
+    {
+      "start": 247.878,
+      "end": 250.558,
+      "speaker": null,
+      "sung": false,
+      "text": "For, uh, 10― No, no, no, 20 bucks.",
+      "words": []
+    },
+    {
+      "start": 251.278,
+      "end": 252.078,
+      "speaker": null,
+      "sung": false,
+      "text": "Bandit, no!",
+      "words": []
+    },
+    {
+      "start": 252.078,
+      "end": 254.158,
+      "speaker": null,
+      "sung": false,
+      "text": "Whoa, 20 dollar-bucks!",
+      "words": []
+    },
+    {
+      "start": 255.038,
+      "end": 256.998,
+      "speaker": null,
+      "sung": false,
+      "text": "You can buy a yes/no button!",
+      "words": []
+    },
+    {
+      "start": 256.998,
+      "end": 260.078,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah, yeah, yes/no button. That thing sounds good.",
+      "words": []
+    },
+    {
+      "start": 260.078,
+      "end": 262.078,
+      "speaker": null,
+      "sung": false,
+      "text": "Please, Bingo?",
+      "words": []
+    },
+    {
+      "start": 262.078,
+      "end": 264.078,
+      "speaker": null,
+      "sung": false,
+      "text": "Pretty please.",
+      "words": []
+    },
+    {
+      "start": 265.238,
+      "end": 267.158,
+      "speaker": null,
+      "sung": false,
+      "text": "Uh, OK.",
+      "words": []
+    },
+    {
+      "start": 267.158,
+      "end": 269.158,
+      "speaker": null,
+      "sung": false,
+      "text": "Hooray! Let's go!",
+      "words": []
+    },
+    {
+      "start": 269.758,
+      "end": 272.758,
+      "speaker": null,
+      "sung": false,
+      "text": "Phew! - This is not good parenting.",
+      "words": []
+    },
+    {
+      "start": 273.718,
+      "end": 275.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, here it is.",
+      "words": []
+    },
+    {
+      "start": 275.118,
+      "end": 276.038,
+      "speaker": null,
+      "sung": false,
+      "text": "Look, Bingo.",
+      "words": []
+    },
+    {
+      "start": 276.038,
+      "end": 277.798,
+      "speaker": null,
+      "sung": false,
+      "text": "You push this.",
+      "words": []
+    },
+    {
+      "start": 277.798,
+      "end": 278.838,
+      "speaker": "BUTTON",
+      "sung": false,
+      "text": "Yes!",
+      "words": []
+    },
+    {
+      "start": 279.718,
+      "end": 281.798,
+      "speaker": null,
+      "sung": false,
+      "text": "And if you push this one...",
+      "words": []
+    },
+    {
+      "start": 281.798,
+      "end": 282.758,
+      "speaker": "BUTTON",
+      "sung": false,
+      "text": "No!",
+      "words": []
+    },
+    {
+      "start": 283.598,
+      "end": 286.798,
+      "speaker": null,
+      "sung": false,
+      "text": "What do you think? Do you want it, yeah? Should we get it?",
+      "words": []
+    },
+    {
+      "start": 286.798,
+      "end": 288.598,
+      "speaker": null,
+      "sung": false,
+      "text": "Uh, OK.",
+      "words": []
+    },
+    {
+      "start": 288.598,
+      "end": 289.718,
+      "speaker": null,
+      "sung": false,
+      "text": "Great!",
+      "words": []
+    },
+    {
+      "start": 289.718,
+      "end": 291.438,
+      "speaker": "BUTTON",
+      "sung": false,
+      "text": "No! No! No! No!",
+      "words": []
+    },
+    {
+      "start": 291.438,
+      "end": 293.878,
+      "speaker": null,
+      "sung": false,
+      "text": "Well, that all worked out, didn't it, kids?",
+      "words": []
+    },
+    {
+      "start": 293.878,
+      "end": 294.718,
+      "speaker": "BUTTON",
+      "sung": false,
+      "text": "Yes!",
+      "words": []
+    },
+    {
+      "start": 295.518,
+      "end": 296.598,
+      "speaker": "BUTTON",
+      "sung": false,
+      "text": "Yes! Yes! Yes!",
+      "words": []
+    },
+    {
+      "start": 298.078,
+      "end": 299.078,
+      "speaker": "BUTTON",
+      "sung": false,
+      "text": "Yes! Yes! Yes!",
+      "words": []
+    },
+    {
+      "start": 299.078,
+      "end": 300.438,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, Bingo, what's up?",
+      "words": []
+    },
+    {
+      "start": 300.438,
+      "end": 304.118,
+      "speaker": null,
+      "sung": false,
+      "text": "You wanna tell us what's the matter, honey?",
+      "words": []
+    },
+    {
+      "start": 304.198,
+      "end": 307.198,
+      "speaker": null,
+      "sung": false,
+      "text": "Do you not like your yes/no button?",
+      "words": []
+    },
+    {
+      "start": 307.318,
+      "end": 308.278,
+      "speaker": "BUTTON",
+      "sung": false,
+      "text": "No!",
+      "words": []
+    },
+    {
+      "start": 308.278,
+      "end": 310.158,
+      "speaker": "YELLS",
+      "sung": false,
+      "text": "But you said you wanted it!",
+      "words": []
+    },
+    {
+      "start": 310.158,
+      "end": 311.198,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey, inside voice.",
+      "words": []
+    },
+    {
+      "start": 311.198,
+      "end": 315.518,
+      "speaker": "WHISPERS",
+      "sung": false,
+      "text": "But she said she wanted it. So why's she upset?",
+      "words": []
+    },
+    {
+      "start": 315.518,
+      "end": 319.638,
+      "speaker": null,
+      "sung": false,
+      "text": "Is it because people keep taking things from you without asking?",
+      "words": []
+    },
+    {
+      "start": 319.638,
+      "end": 320.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes!",
+      "words": []
+    },
+    {
+      "start": 320.998,
+      "end": 322.358,
+      "speaker": null,
+      "sung": false,
+      "text": "I thought so.",
+      "words": []
+    },
+    {
+      "start": 322.358,
+      "end": 324.158,
+      "speaker": null,
+      "sung": false,
+      "text": "Like when I took your last chip?",
+      "words": []
+    },
+    {
+      "start": 324.158,
+      "end": 325.158,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes!",
+      "words": []
+    },
+    {
+      "start": 325.158,
+      "end": 327.478,
+      "speaker": null,
+      "sung": false,
+      "text": "And I took one of your dance modes?",
+      "words": []
+    },
+    {
+      "start": 327.478,
+      "end": 328.598,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes!",
+      "words": []
+    },
+    {
+      "start": 328.598,
+      "end": 332.478,
+      "speaker": null,
+      "sung": false,
+      "text": "Well, I took one too, but I asked. We all asked.",
+      "words": []
+    },
+    {
+      "start": 332.518,
+      "end": 335.518,
+      "speaker": null,
+      "sung": false,
+      "text": "And she said yes. Didn't you, Bingo?",
+      "words": []
+    },
+    {
+      "start": 337.078,
+      "end": 337.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes!",
+      "words": []
+    },
+    {
+      "start": 337.998,
+      "end": 340.998,
+      "speaker": null,
+      "sung": false,
+      "text": "See? So what are we meant to do then?",
+      "words": []
+    },
+    {
+      "start": 341.238,
+      "end": 342.798,
+      "speaker": null,
+      "sung": false,
+      "text": "This is confusing.",
+      "words": []
+    },
+    {
+      "start": 342.798,
+      "end": 345.918,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, sometimes does your outside voice say yes,",
+      "words": []
+    },
+    {
+      "start": 345.918,
+      "end": 349.198,
+      "speaker": null,
+      "sung": false,
+      "text": "when your inside voice really means no?",
+      "words": []
+    },
+    {
+      "start": 349.558,
+      "end": 350.718,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, yeah, like this.",
+      "words": []
+    },
+    {
+      "start": 350.718,
+      "end": 352.318,
+      "speaker": "OVERLAPPING",
+      "sung": false,
+      "text": "Yes- no- ye- no- no.",
+      "words": []
+    },
+    {
+      "start": 353.718,
+      "end": 354.958,
+      "speaker": null,
+      "sung": false,
+      "text": "I'm sorry, Bingo.",
+      "words": []
+    },
+    {
+      "start": 354.958,
+      "end": 355.918,
+      "speaker": null,
+      "sung": false,
+      "text": "Me too.",
+      "words": []
+    },
+    {
+      "start": 355.918,
+      "end": 356.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah, me too.",
+      "words": []
+    },
+    {
+      "start": 357.998,
+      "end": 362.038,
+      "speaker": null,
+      "sung": false,
+      "text": "Can you think of a way that we can make it up to you?",
+      "words": []
+    },
+    {
+      "start": 362.038,
+      "end": 364.038,
+      "speaker": "BOTH",
+      "sung": false,
+      "text": "Whoa, hang on.",
+      "words": []
+    },
+    {
+      "start": 365.718,
+      "end": 367.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes!",
+      "words": []
+    },
+    {
+      "start": 367.118,
+      "end": 369.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, hey, hey!",
+      "words": []
+    },
+    {
+      "start": 369.318,
+      "end": 371.318,
+      "speaker": null,
+      "sung": false,
+      "text": "This is gonna be fun!",
+      "words": []
+    },
+    {
+      "start": 371.558,
+      "end": 373.398,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, boy.",
+      "words": []
+    },
+    {
+      "start": 373.398,
+      "end": 374.998,
+      "speaker": null,
+      "sung": false,
+      "text": "We're ready, Bingo.",
+      "words": []
+    },
+    {
+      "start": 376.038,
+      "end": 378.318,
+      "speaker": null,
+      "sung": false,
+      "text": "This seems to happen to us a lot.",
+      "words": []
+    },
+    {
+      "start": 378.318,
+      "end": 380.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Just dance like no one's watching.",
+      "words": []
+    },
+    {
+      "start": 380.998,
+      "end": 382.598,
+      "speaker": null,
+      "sung": false,
+      "text": "Ready?",
+      "words": []
+    },
+    {
+      "start": 382.598,
+      "end": 386.558,
+      "speaker": null,
+      "sung": false,
+      "text": "Ladies and gentlemen, I'm doing this for my kids.",
+      "words": []
+    },
+    {
+      "start": 386.558,
+      "end": 388.078,
+      "speaker": null,
+      "sung": false,
+      "text": "Dance mode!",
+      "words": []
+    },
+    {
+      "start": 391.078,
+      "end": 393.078,
+      "speaker": null,
+      "sung": true,
+      "text": "Here we go!",
+      "words": []
+    },
+    {
+      "start": 396.158,
+      "end": 397.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes! Yes! Yes! Yes!",
+      "words": []
+    },
+    {
+      "start": 397.998,
+      "end": 399.998,
+      "speaker": null,
+      "sung": true,
+      "text": "Oh, yeah!",
+      "words": []
+    },
+    {
+      "start": 401.238,
+      "end": 402.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Let's take this to the max.",
+      "words": []
+    },
+    {
+      "start": 402.998,
+      "end": 404.998,
+      "speaker": null,
+      "sung": true,
+      "text": "Who likes to dance?",
+      "words": []
+    },
+    {
+      "start": 407.238,
+      "end": 411.238,
+      "speaker": null,
+      "sung": false,
+      "text": "Captions were made with the support of NZ On Air.",
+      "words": []
+    },
+    {
+      "start": 411.238,
+      "end": 414.32,
+      "speaker": null,
+      "sung": false,
+      "text": "www.able.co.nz Copyright Able 2020",
+      "words": []
+    }
+  ]
+}
