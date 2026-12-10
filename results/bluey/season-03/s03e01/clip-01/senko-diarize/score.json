@@ -11,24 +11,27 @@
   "word_start_error_reason": "reference or hypothesis has no matched word times",
   "segment_timing": {
     "start_error": {
-      "n": 20,
-      "mean_seconds": 3.4901
+      "n": 26,
+      "mean_seconds": 3.0882
     },
     "end_error": {
-      "n": 20,
-      "mean_seconds": 2.7339
+      "n": 26,
+      "mean_seconds": 2.4312
     },
     "note": "matched by maximum overlap; null when no overlapping segments carry times"
   },
   "diarization": {
-    "speaker_label_accuracy": null,
+    "speaker_label_accuracy": 0.6923,
     "speaker_label_accuracy_reason": null,
-    "segments_compared": 0,
-    "best_speaker_mapping_hyp_to_ref": {},
-    "ref_speaker_count": 0,
+    "segments_compared": 26,
+    "best_speaker_mapping_hyp_to_ref": {
+      "SPEAKER_01": "BINGO",
+      "SPEAKER_02": "BLUEY"
+    },
+    "ref_speaker_count": 5,
     "hyp_speaker_count": 2,
-    "speaker_count_error": 2,
-    "frame_speaker_error_0.1s": null,
+    "speaker_count_error": -3,
+    "frame_speaker_error_0.1s": 0.3266,
     "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
   }
 }

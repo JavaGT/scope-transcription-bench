@@ -205,7 +205,14 @@ Senko diarization accuracy **62.5%** (frame error 46.0%, 3 speakers
 found vs 4 in reference) vs sherpa-diarize **33.3%** (frame error
 69.5%, 7 speakers) — the first scoreable Bluey diarization numbers.
 Whisper-turbo dialogue WER improves to **25.6%** (medium-4bit 30.5%).
-S02/S03 clips and all full-episode references remain subtitle drafts.
+S02 clip and all full-episode references remain subtitle drafts.
+
+**Hand-checked update — S03E01 clip-01 (owner ear-check, 2026-12-10):**
+reference hand-checked with speakers (6 embedded speaker-change lines
+split by the importer, incl. lowercase `dad:`/`bingo` tags). Rescored:
+Senko diarization accuracy **69.2%** (frame error 32.7%, 2 speakers
+found) vs sherpa-diarize **42.3%** (58.3%, 3 speakers). ASR scores are
+unchanged from the draft reference (turbo best at 15.3% WER).
 
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker

@@ -103,6 +103,14 @@ def test_import_earcheck_split():
     assert parts[0][0] == "DAD" and parts[0][1] is True, parts
     assert parts[1][0] == "BINGO" and parts[1][1] is False, parts
     assert parts[1][2] == "Dad, I want to be the piano.", parts
+    seg2 = {"start": 9, "end": 11.4, "speaker": "DAD", "sung": False,
+            "text": "Phew, done! - \n\nbingo Thanks, Dad."}
+    parts2 = import_earcheck.split_segment(seg2)
+    assert [p[0] for p in parts2] == ["DAD", "BINGO"], parts2
+    seg3 = {"start": 1.32, "end": 3.56, "speaker": "UNKNOWN", "sung": False,
+            "text": "Thanks, big fella.\n\ndad: Don't call me big fella."}
+    parts3 = import_earcheck.split_segment(seg3)
+    assert [p[0] for p in parts3] == ["UNKNOWN", "DAD"], parts3
 
 
 def test_whispercpp_and_hex_normalizers():

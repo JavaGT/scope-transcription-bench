@@ -26,25 +26,39 @@ import json
 import re
 import sys
 
-LABEL_RE = re.compile(r"(BLUEY|BINGO|DAD|MUM|OTHER|BOTH|UNKNOWN):\s*")
+LABEL_RE = re.compile(r"(BLUEY|BINGO|DAD|MUM|OTHER|BOTH|UNKNOWN):\s*", re.I)
+# Colon-less labels owners write after a line break, e.g. "\n\nbingo Thanks, Dad."
+# Anchored to line starts so ordinary mentions ("Okay, Bingo.") are not labels.
+LABEL_NOCOLON_RE = re.compile(r"(?m)(?:^|\n)\s*-?\s*(bluey|bingo|dad|mum)\s+(?=[A-Z])")
 ALLOWED = {"BLUEY", "BINGO", "DAD", "MUM", "OTHER", "BOTH", "UNKNOWN", None}
+
+
+def _label_matches(text):
+    """All speaker-label matches (colon form wins on overlap), sorted."""
+    out = [(m.start(), m.end(), m.group(1).upper()) for m in LABEL_RE.finditer(text)]
+    for m in LABEL_NOCOLON_RE.finditer(text):
+        s, e = m.span(1)
+        if any(not (e <= cs or s >= ce) for cs, ce, _ in out):
+            continue
+        out.append((m.start(1), m.end(), m.group(1).upper()))
+    return sorted(out)
 
 
 def split_segment(seg):
     text = str(seg.get("text", ""))
-    matches = list(LABEL_RE.finditer(text))
+    matches = _label_matches(text)
     # Only treat as speaker-change labels when not at the very start with
     # the segment speaker already equal (that is just a redundant label).
     parts = []  # (speaker_or_None_for_first, cleaned_text)
     if not matches:
         return [(seg.get("speaker"), seg.get("sung", False), " ".join(text.split()))]
     pos = 0
-    for m in matches:
-        before = text[pos:m.start()].strip()
+    for mstart, mend, spk in matches:
+        before = text[pos:mstart].strip()
         if before:
             parts.append((None, " ".join(before.split())))
-        parts.append((m.group(1), None))  # placeholder filled below
-        pos = m.end()
+        parts.append((spk, None))  # placeholder filled below
+        pos = mend
     tail = text[pos:].strip()
     if tail:
         # attach tail to the last placeholder

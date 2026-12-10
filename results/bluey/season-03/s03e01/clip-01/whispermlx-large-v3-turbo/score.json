@@ -10,23 +10,23 @@
   "word_start_error_reason": "reference or hypothesis has no matched word times",
   "segment_timing": {
     "start_error": {
-      "n": 20,
-      "mean_seconds": 0.2111
+      "n": 26,
+      "mean_seconds": 0.0981
     },
     "end_error": {
-      "n": 20,
-      "mean_seconds": 0.7285
+      "n": 26,
+      "mean_seconds": 0.4627
     },
     "note": "matched by maximum overlap; null when no overlapping segments carry times"
   },
   "diarization": {
     "speaker_label_accuracy": null,
     "speaker_label_accuracy_reason": "hypothesis carries no speaker labels (ASR-only run); diarization is scored from the dedicated diarization tool run",
-    "segments_compared": 0,
+    "segments_compared": 26,
     "best_speaker_mapping_hyp_to_ref": {},
-    "ref_speaker_count": 0,
+    "ref_speaker_count": 5,
     "hyp_speaker_count": 0,
-    "speaker_count_error": 0,
+    "speaker_count_error": -5,
     "frame_speaker_error_0.1s": null,
     "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
   }
