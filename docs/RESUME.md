@@ -36,6 +36,13 @@ Written in plain words so any future session (human or agent) can pick up.
       hit its 900 s cap with no output (recorded honestly; runner fixed to
       kill the whole process group on timeout, leftover process killed).
       See `results/README.md`.
+- [x] **Handy updated on Admin MacBook** 0.8.2 → **0.10.3** (2026-12-10,
+      settings + old app backed up in git-ignored `work/handy-backup/`;
+      app not auto-launched — owner first launch may migrate models).
+      Selected-model GGUF (Parakeet TDT v3 Q8_0, 712 MB) pre-downloaded
+      into the HF cache where Handy 0.10.3 looks. Research sweep saved:
+      `docs/RESEARCH-2026-12-10.md`; model rotation policy + inventory:
+      `docs/MODEL-INVENTORY.md` (one large model at a time per machine).
 - [x] **Bluey clip-01 baseline (all runs ON the Server Mac mini): done.**
       Password-card fetch to the Admin MacBook failed (SMB auth error;
       SSH is key-only there — no guessing after one try each), so clips ran
