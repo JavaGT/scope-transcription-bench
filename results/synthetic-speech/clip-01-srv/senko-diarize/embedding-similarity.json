@@ -1,0 +1,21 @@
+{
+  "vector_dim": 192,
+  "centroid_cosine_between_speakers": {
+    "SPEAKER_01 vs SPEAKER_02": 0.4769
+  },
+  "turn_cosine_same_speaker": {
+    "n": 6,
+    "mean": 0.8989,
+    "min": 0.8798,
+    "max": 0.9203
+  },
+  "turn_cosine_different_speakers": {
+    "n": 9,
+    "mean": 0.4481,
+    "min": 0.4079,
+    "max": 0.4915
+  },
+  "note": "null/empty means the payload carried no vectors for that group; nothing was invented",
+  "speakers_detected": 2,
+  "turns_with_vectors": 6
+}

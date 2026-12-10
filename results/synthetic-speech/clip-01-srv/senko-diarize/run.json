@@ -1,0 +1,69 @@
+{
+  "tool": "senko-diarize",
+  "episode": "synthetic-speech/clip-01-srv",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "4bb16127b13ffca019748913def143236999ba8012f016dcd10f398a0f7aa38e",
+  "status": "done",
+  "started_at": "2026-12-10T14:59:32.569958+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        3.53,
+        5.05,
+        6.43
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 55.7,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/server/Development/bench-venv-senko/bin/python",
+    "/Users/server/Development/scope-transcription-bench/tools/senko_diarize.py",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "-o",
+    "/Users/server/Development/scope-transcription-bench/results/synthetic-speech/clip-01-srv/senko-diarize/audio-16k.senko.json",
+    "--format",
+    "json",
+    "--device",
+    "auto"
+  ],
+  "finished_at": "2026-12-10T14:59:56.645430+00:00",
+  "elapsed_seconds": 24.04,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      3.71533203125,
+      4.96533203125,
+      6.34912109375
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 397426688,
+    "peak_rss_mb": 379.0,
+    "peak_memory_footprint_bytes": 281478056,
+    "peak_memory_footprint_mb": 268.4,
+    "time_l_real_seconds": 9.39
+  },
+  "raw_output": "results/synthetic-speech/clip-01-srv/senko-diarize/audio-16k.senko.json",
+  "log": "results/synthetic-speech/clip-01-srv/senko-diarize/run.log",
+  "senko_payload": "results/synthetic-speech/clip-01-srv/senko-diarize/senko.json",
+  "normalized_output": "results/synthetic-speech/clip-01-srv/senko-diarize/transcript.normalized.json",
+  "segments": 6
+}
