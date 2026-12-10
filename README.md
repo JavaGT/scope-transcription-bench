@@ -240,7 +240,10 @@ repetition loop on S03 (78% WER, 207 heard words vs 104 on Mac mini —
 same model hashes, decoding instability), and the pyannote diarization
 probe failed with **401 gated** (token account hasn’t accepted the
 pyannote agreement — one owner click on its HF page unblocks it).
-Full coverage audit: `docs/COVERAGE.md`.
+Full coverage audit: `docs/COVERAGE.md`. Every run’s wall time, CPU
+user/sys/total seconds, peak RSS, memory footprint, GPU utilization
+(where sampled) and accuracy scores, for both machines, are tabulated
+in `docs/RUN-METRICS.md` (definitions and caveats: `docs/METRICS.md`).
 
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
