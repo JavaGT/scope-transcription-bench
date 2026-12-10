@@ -1,0 +1,1028 @@
+{
+  "episode": "bluey/season-01/s01e01/clip-01",
+  "kind": "bluey-subtitle-derived",
+  "method": "Built automatically from the plain English subtitle track (stream 3, subrip) of the episode: colour tags removed, parenthesised SDH sound descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue marks removed, 'NAME:' speaker labels kept as speaker fields where present. Window chosen as the most dialogue-dense 55 s after the intro (sung/chorus cue characters do not count toward density). Cue times are subtitle times rebased to the clip; word times are absent (null), not guessed. Sung cue segments are flagged sung=true and also scored dialogue-only (see score.py).",
+  "checked_by": "subtitle-derived draft 2026-12-10, ASR-cross-checked in scoring; HUMAN EAR-CHECK STILL PENDING (owner/listener must listen and correct before any accuracy claim is treated as final)",
+  "checked_on": "2026-12-10 (draft)",
+  "window_start_seconds_in_episode": 0.0,
+  "window_duration_seconds": 420.0,
+  "source_srt_file_name": "bluey-s01e01-stream3.srt",
+  "source_srt_sha256": "a2ed32983f289ea5da87e2c5857799a4392391b3960ca1a163cbf98b50199667",
+  "source_wav_file_name": "bluey-s01e01.wav",
+  "source_wav_sha256": "11d002a31dd5face5879fb632d4193be8a1938cc46e3d6c7e49eed64345ad3da",
+  "subtitle_speakers_detected_in_cue_labels": [
+    "BOTH",
+    "GROANS",
+    "MUMBLES"
+  ],
+  "segments": [
+    {
+      "start": 28.36,
+      "end": 30.36,
+      "speaker": null,
+      "sung": false,
+      "text": "Ladies and gentlemen,",
+      "words": []
+    },
+    {
+      "start": 30.52,
+      "end": 32.52,
+      "speaker": null,
+      "sung": false,
+      "text": "I will now play for you",
+      "words": []
+    },
+    {
+      "start": 32.8,
+      "end": 34.8,
+      "speaker": null,
+      "sung": false,
+      "text": "the Rondo Alla Turca.",
+      "words": []
+    },
+    {
+      "start": 38.48,
+      "end": 40.36,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle-da, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 40.36,
+      "end": 42.4,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle, daddle-daddle, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 42.4,
+      "end": 45.52,
+      "speaker": null,
+      "sung": true,
+      "text": "Da-da-da-da, da-da-da-da, da-da-da-da-da-da!",
+      "words": []
+    },
+    {
+      "start": 45.52,
+      "end": 47.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, piano!",
+      "words": []
+    },
+    {
+      "start": 47.96,
+      "end": 50.64,
+      "speaker": null,
+      "sung": false,
+      "text": "Ladies and gentlemen, I'm terribly sorry.",
+      "words": []
+    },
+    {
+      "start": 50.64,
+      "end": 54.44,
+      "speaker": null,
+      "sung": false,
+      "text": "I seem to be having a little bit of trouble with my piano.",
+      "words": []
+    },
+    {
+      "start": 54.44,
+      "end": 55.96,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle-da, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 55.96,
+      "end": 59.64,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle, daddle-daddle, daddle-daddle-da! Dad, I want to be the piano.",
+      "words": []
+    },
+    {
+      "start": 59.64,
+      "end": 61.64,
+      "speaker": null,
+      "sung": false,
+      "text": "No, it's still my turn.",
+      "words": []
+    },
+    {
+      "start": 61.72,
+      "end": 64.04,
+      "speaker": null,
+      "sung": false,
+      "text": "Taking turns can be difficult.",
+      "words": []
+    },
+    {
+      "start": 64.04,
+      "end": 67.0,
+      "speaker": null,
+      "sung": false,
+      "text": "Dad, he's had this many turns.",
+      "words": []
+    },
+    {
+      "start": 67.32,
+      "end": 69.36,
+      "speaker": null,
+      "sung": false,
+      "text": "You can be the bum bongos.",
+      "words": []
+    },
+    {
+      "start": 69.36,
+      "end": 71.08,
+      "speaker": null,
+      "sung": true,
+      "text": "Bom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 71.08,
+      "end": 74.72,
+      "speaker": null,
+      "sung": true,
+      "text": "Bom-be-dom-de-dom, bum bongos. Bom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 74.72,
+      "end": 76.56,
+      "speaker": null,
+      "sung": true,
+      "text": "Dom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 76.56,
+      "end": 78.68,
+      "speaker": null,
+      "sung": true,
+      "text": "Bom-be-dom-de-dom, bum bongos. Ooh!",
+      "words": []
+    },
+    {
+      "start": 78.68,
+      "end": 80.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Island rhythms!",
+      "words": []
+    },
+    {
+      "start": 80.56,
+      "end": 83.04,
+      "speaker": null,
+      "sung": true,
+      "text": "Bom-be-dom-de-dom, bom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 83.04,
+      "end": 87.4,
+      "speaker": null,
+      "sung": false,
+      "text": "This episode of Bluey is called The Magic Xylophone.",
+      "words": []
+    },
+    {
+      "start": 91.4,
+      "end": 93.6,
+      "speaker": null,
+      "sung": false,
+      "text": "Where are the real bongos?",
+      "words": []
+    },
+    {
+      "start": 96.16,
+      "end": 97.72,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey, look!",
+      "words": []
+    },
+    {
+      "start": 97.72,
+      "end": 99.6,
+      "speaker": null,
+      "sung": false,
+      "text": "Huh? Oh no!",
+      "words": []
+    },
+    {
+      "start": 99.6,
+      "end": 103.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Quick, Bingo! Get the dinger thing! Let me up! Ahh!",
+      "words": []
+    },
+    {
+      "start": 103.16,
+      "end": 106.36,
+      "speaker": null,
+      "sung": false,
+      "text": "Let me up! Let me out of here! Got it! Do a ding!",
+      "words": []
+    },
+    {
+      "start": 106.36,
+      "end": 108.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Freeze!",
+      "words": []
+    },
+    {
+      "start": 110.52,
+      "end": 113.32,
+      "speaker": "BOTH",
+      "sung": false,
+      "text": "Yeah! The magic xylophone!",
+      "words": []
+    },
+    {
+      "start": 123.76,
+      "end": 125.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Mum, come and look at this.",
+      "words": []
+    },
+    {
+      "start": 126.04,
+      "end": 129.52,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, look. It's just like when we first met.",
+      "words": []
+    },
+    {
+      "start": 131.12,
+      "end": 132.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Unfreeze!",
+      "words": []
+    },
+    {
+      "start": 133.88,
+      "end": 136.56,
+      "speaker": null,
+      "sung": false,
+      "text": "What? How did I get fingers up my nose?",
+      "words": []
+    },
+    {
+      "start": 136.56,
+      "end": 138.64,
+      "speaker": null,
+      "sung": false,
+      "text": "Aw! The magic xylophone!",
+      "words": []
+    },
+    {
+      "start": 139.4,
+      "end": 140.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Give me that xylophone!",
+      "words": []
+    },
+    {
+      "start": 140.96,
+      "end": 143.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Freeze! Give me that―",
+      "words": []
+    },
+    {
+      "start": 144.76,
+      "end": 146.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, let's get the pens.",
+      "words": []
+    },
+    {
+      "start": 151.64,
+      "end": 154.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, what a splendid moustache you have.",
+      "words": []
+    },
+    {
+      "start": 155.64,
+      "end": 157.64,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh! Lovely.",
+      "words": []
+    },
+    {
+      "start": 159.04,
+      "end": 161.44,
+      "speaker": null,
+      "sung": false,
+      "text": "It's my turn to unfreeze him.",
+      "words": []
+    },
+    {
+      "start": 161.72,
+      "end": 163.32,
+      "speaker": null,
+      "sung": false,
+      "text": "Unfreeze!",
+      "words": []
+    },
+    {
+      "start": 164.44,
+      "end": 165.6,
+      "speaker": null,
+      "sung": false,
+      "text": "What?!",
+      "words": []
+    },
+    {
+      "start": 165.6,
+      "end": 167.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Argh! You kids!",
+      "words": []
+    },
+    {
+      "start": 167.16,
+      "end": 168.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Run! Grr!",
+      "words": []
+    },
+    {
+      "start": 168.84,
+      "end": 171.88,
+      "speaker": null,
+      "sung": false,
+      "text": "Give me that magic xylophone!",
+      "words": []
+    },
+    {
+      "start": 172.2,
+      "end": 173.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Gotcha!",
+      "words": []
+    },
+    {
+      "start": 173.44,
+      "end": 176.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Argh! Ha-ha! Too slow, Mr Moustache!",
+      "words": []
+    },
+    {
+      "start": 176.96,
+      "end": 180.28,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey, you're taking all the turns freezing.",
+      "words": []
+    },
+    {
+      "start": 180.28,
+      "end": 182.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Come on, Bingo, let's get the teddies.",
+      "words": []
+    },
+    {
+      "start": 182.92,
+      "end": 184.92,
+      "speaker": null,
+      "sung": false,
+      "text": "OK.",
+      "words": []
+    },
+    {
+      "start": 196.238,
+      "end": 197.598,
+      "speaker": null,
+      "sung": false,
+      "text": "I'm off to work.",
+      "words": []
+    },
+    {
+      "start": 197.598,
+      "end": 199.678,
+      "speaker": null,
+      "sung": false,
+      "text": "Mum! Mum! Look at Dad now!",
+      "words": []
+    },
+    {
+      "start": 200.918,
+      "end": 205.198,
+      "speaker": null,
+      "sung": false,
+      "text": "This loose hair's been bugging me all morning. Ooh!",
+      "words": []
+    },
+    {
+      "start": 207.118,
+      "end": 208.558,
+      "speaker": null,
+      "sung": false,
+      "text": "OK, I'll unfreeze him.",
+      "words": []
+    },
+    {
+      "start": 208.558,
+      "end": 209.878,
+      "speaker": null,
+      "sung": false,
+      "text": "I wanna do it.",
+      "words": []
+    },
+    {
+      "start": 209.878,
+      "end": 213.198,
+      "speaker": null,
+      "sung": false,
+      "text": "Mum, Bluey's not letting me have any turns.",
+      "words": []
+    },
+    {
+      "start": 213.198,
+      "end": 217.678,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey, if you don't take turns with people, people won't take turns with you.",
+      "words": []
+    },
+    {
+      "start": 217.678,
+      "end": 219.518,
+      "speaker": null,
+      "sung": false,
+      "text": "But Bingo is too slow.",
+      "words": []
+    },
+    {
+      "start": 219.518,
+      "end": 220.918,
+      "speaker": null,
+      "sung": false,
+      "text": "Dad will catch her.",
+      "words": []
+    },
+    {
+      "start": 220.918,
+      "end": 222.638,
+      "speaker": null,
+      "sung": false,
+      "text": "No, I'm not.",
+      "words": []
+    },
+    {
+      "start": 222.638,
+      "end": 226.798,
+      "speaker": null,
+      "sung": false,
+      "text": "You can either take turns or I'll bring the xylophone to work with me.",
+      "words": []
+    },
+    {
+      "start": 226.798,
+      "end": 228.678,
+      "speaker": null,
+      "sung": false,
+      "text": "I'll freeze my boss. BOTH: No!",
+      "words": []
+    },
+    {
+      "start": 228.678,
+      "end": 230.278,
+      "speaker": "GROANS",
+      "sung": false,
+      "text": "No! No!",
+      "words": []
+    },
+    {
+      "start": 230.278,
+      "end": 232.318,
+      "speaker": null,
+      "sung": false,
+      "text": "Well, you know what to do, then.",
+      "words": []
+    },
+    {
+      "start": 232.318,
+      "end": 236.398,
+      "speaker": null,
+      "sung": false,
+      "text": "I'll see you later. Just make sure you unfreeze him for toilet breaks, OK?",
+      "words": []
+    },
+    {
+      "start": 236.398,
+      "end": 238.398,
+      "speaker": "BOTH",
+      "sung": false,
+      "text": "OK.",
+      "words": []
+    },
+    {
+      "start": 238.798,
+      "end": 241.678,
+      "speaker": null,
+      "sung": false,
+      "text": "Here, Bingo. But stand right back here.",
+      "words": []
+    },
+    {
+      "start": 241.678,
+      "end": 243.798,
+      "speaker": null,
+      "sung": false,
+      "text": "That way, you can get a head start.",
+      "words": []
+    },
+    {
+      "start": 243.798,
+      "end": 246.398,
+      "speaker": null,
+      "sung": false,
+      "text": "He runs really fast when he's mad.",
+      "words": []
+    },
+    {
+      "start": 246.398,
+      "end": 248.398,
+      "speaker": null,
+      "sung": false,
+      "text": "OK. Unfreeze!",
+      "words": []
+    },
+    {
+      "start": 250.078,
+      "end": 251.638,
+      "speaker": null,
+      "sung": false,
+      "text": "There you are!",
+      "words": []
+    },
+    {
+      "start": 251.638,
+      "end": 252.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Run, Bingo!",
+      "words": []
+    },
+    {
+      "start": 252.998,
+      "end": 254.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Back inside!",
+      "words": []
+    },
+    {
+      "start": 255.518,
+      "end": 257.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, Bluey, come back here!",
+      "words": []
+    },
+    {
+      "start": 258.558,
+      "end": 261.398,
+      "speaker": null,
+      "sung": false,
+      "text": "Where are they? I can't find them anywhere.",
+      "words": []
+    },
+    {
+      "start": 261.398,
+      "end": 265.278,
+      "speaker": null,
+      "sung": false,
+      "text": "Ah, maybe they went downstairs.",
+      "words": []
+    },
+    {
+      "start": 268.598,
+      "end": 270.238,
+      "speaker": null,
+      "sung": false,
+      "text": "I can't hear him.",
+      "words": []
+    },
+    {
+      "start": 270.238,
+      "end": 272.278,
+      "speaker": null,
+      "sung": false,
+      "text": "I think we should freeze him, just in case.",
+      "words": []
+    },
+    {
+      "start": 272.278,
+      "end": 275.438,
+      "speaker": null,
+      "sung": false,
+      "text": "Give me the xylophone. No, I want to freeze him.",
+      "words": []
+    },
+    {
+      "start": 275.438,
+      "end": 279.358,
+      "speaker": null,
+      "sung": false,
+      "text": "You've had all the freezing turns. Bingo, let go.",
+      "words": []
+    },
+    {
+      "start": 279.358,
+      "end": 280.718,
+      "speaker": null,
+      "sung": false,
+      "text": "Ah!",
+      "words": []
+    },
+    {
+      "start": 283.118,
+      "end": 285.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Freedom! Ah!",
+      "words": []
+    },
+    {
+      "start": 285.518,
+      "end": 288.038,
+      "speaker": null,
+      "sung": false,
+      "text": "Got it! Mua-ha-ha-ha-ha!",
+      "words": []
+    },
+    {
+      "start": 288.038,
+      "end": 290.638,
+      "speaker": null,
+      "sung": false,
+      "text": "You ding-dongs were too busy squabbling.",
+      "words": []
+    },
+    {
+      "start": 290.638,
+      "end": 291.798,
+      "speaker": null,
+      "sung": false,
+      "text": "Freeze!",
+      "words": []
+    },
+    {
+      "start": 291.798,
+      "end": 293.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Mua-ha-ha-ha-ha-ha-ha!",
+      "words": []
+    },
+    {
+      "start": 293.118,
+      "end": 295.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Freeze! Freeze! Freeze!",
+      "words": []
+    },
+    {
+      "start": 295.118,
+      "end": 297.518,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, never mind. She'll keep.",
+      "words": []
+    },
+    {
+      "start": 297.838,
+      "end": 301.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Now, look at this lovely new garden gnome.",
+      "words": []
+    },
+    {
+      "start": 302.918,
+      "end": 305.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Mua-ha-ha-ha-ha-ha-ha!",
+      "words": []
+    },
+    {
+      "start": 305.238,
+      "end": 307.638,
+      "speaker": null,
+      "sung": false,
+      "text": "Ah, this is the perfect spot.",
+      "words": []
+    },
+    {
+      "start": 307.958,
+      "end": 309.958,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, wait a minute.",
+      "words": []
+    },
+    {
+      "start": 309.958,
+      "end": 312.878,
+      "speaker": null,
+      "sung": false,
+      "text": "It's got a little bit of felt pen on the fingers.",
+      "words": []
+    },
+    {
+      "start": 312.878,
+      "end": 314.998,
+      "speaker": null,
+      "sung": false,
+      "text": "Probably from some mischief.",
+      "words": []
+    },
+    {
+      "start": 314.998,
+      "end": 316.238,
+      "speaker": null,
+      "sung": false,
+      "text": "I'd better get the hose.",
+      "words": []
+    },
+    {
+      "start": 316.238,
+      "end": 318.238,
+      "speaker": "MUMBLES",
+      "sung": false,
+      "text": "No...",
+      "words": []
+    },
+    {
+      "start": 321.398,
+      "end": 323.438,
+      "speaker": null,
+      "sung": false,
+      "text": "Unfreeze. Thanks, Bingo.",
+      "words": []
+    },
+    {
+      "start": 323.438,
+      "end": 324.918,
+      "speaker": null,
+      "sung": false,
+      "text": "Dad's gone to get the hose.",
+      "words": []
+    },
+    {
+      "start": 324.918,
+      "end": 326.918,
+      "speaker": null,
+      "sung": false,
+      "text": "Let's go and hi―",
+      "words": []
+    },
+    {
+      "start": 328.798,
+      "end": 330.278,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey.",
+      "words": []
+    },
+    {
+      "start": 330.278,
+      "end": 333.318,
+      "speaker": null,
+      "sung": false,
+      "text": "You always never take turns with me.",
+      "words": []
+    },
+    {
+      "start": 333.318,
+      "end": 335.798,
+      "speaker": null,
+      "sung": false,
+      "text": "You just take all of the turns.",
+      "words": []
+    },
+    {
+      "start": 336.158,
+      "end": 338.158,
+      "speaker": null,
+      "sung": false,
+      "text": "And it makes me feel sad.",
+      "words": []
+    },
+    {
+      "start": 338.798,
+      "end": 344.078,
+      "speaker": null,
+      "sung": false,
+      "text": "I will unfreeze you if you promise you will let me have turns too.",
+      "words": []
+    },
+    {
+      "start": 344.518,
+      "end": 346.518,
+      "speaker": null,
+      "sung": false,
+      "text": "Blink two times if yes.",
+      "words": []
+    },
+    {
+      "start": 348.278,
+      "end": 350.958,
+      "speaker": null,
+      "sung": true,
+      "text": "Gonna hose my dirty garden gnome.",
+      "words": []
+    },
+    {
+      "start": 350.958,
+      "end": 352.758,
+      "speaker": null,
+      "sung": true,
+      "text": "Gonna hose it good.",
+      "words": []
+    },
+    {
+      "start": 352.758,
+      "end": 354.798,
+      "speaker": null,
+      "sung": true,
+      "text": "Uh!",
+      "words": []
+    },
+    {
+      "start": 354.798,
+      "end": 357.998,
+      "speaker": null,
+      "sung": false,
+      "text": "OK, time for a little bath, garden gnome.",
+      "words": []
+    },
+    {
+      "start": 357.998,
+      "end": 359.998,
+      "speaker": "MUMBLES",
+      "sung": false,
+      "text": "No, let me out!",
+      "words": []
+    },
+    {
+      "start": 361.638,
+      "end": 363.118,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh, ya!",
+      "words": []
+    },
+    {
+      "start": 363.118,
+      "end": 363.838,
+      "speaker": null,
+      "sung": false,
+      "text": "Huh!",
+      "words": []
+    },
+    {
+      "start": 363.838,
+      "end": 365.838,
+      "speaker": null,
+      "sung": false,
+      "text": "Freeze!",
+      "words": []
+    },
+    {
+      "start": 365.838,
+      "end": 367.598,
+      "speaker": null,
+      "sung": false,
+      "text": "We tricked you!",
+      "words": []
+    },
+    {
+      "start": 367.598,
+      "end": 370.918,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo unfroze me. I was just pretending.",
+      "words": []
+    },
+    {
+      "start": 370.918,
+      "end": 372.918,
+      "speaker": null,
+      "sung": false,
+      "text": "Now, Bingo!",
+      "words": []
+    },
+    {
+      "start": 386.998,
+      "end": 389.358,
+      "speaker": null,
+      "sung": false,
+      "text": "Here, Bingo. You can unfreeze him.",
+      "words": []
+    },
+    {
+      "start": 389.358,
+      "end": 391.358,
+      "speaker": null,
+      "sung": false,
+      "text": "Thanks, Bluey.",
+      "words": []
+    },
+    {
+      "start": 395.998,
+      "end": 397.158,
+      "speaker": null,
+      "sung": false,
+      "text": "Not just yet.",
+      "words": []
+    },
+    {
+      "start": 397.158,
+      "end": 399.838,
+      "speaker": null,
+      "sung": false,
+      "text": "I like the Daddy water fountain.",
+      "words": []
+    },
+    {
+      "start": 405.278,
+      "end": 407.638,
+      "speaker": null,
+      "sung": false,
+      "text": "www.able.co.nz Copyright Able 2019",
+      "words": []
+    },
+    {
+      "start": 407.638,
+      "end": 409.358,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle-da, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 409.358,
+      "end": 411.318,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle, daddle-daddle, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 411.318,
+      "end": 414.598,
+      "speaker": null,
+      "sung": true,
+      "text": "Da-da-da-da, da-da-da-da, da-da-da-da-da-da!",
+      "words": []
+    },
+    {
+      "start": 414.598,
+      "end": 416.398,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle-da, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 416.398,
+      "end": 419.68,
+      "speaker": null,
+      "sung": true,
+      "text": "Daddle-daddle, daddle-daddle, daddle-daddle-da!",
+      "words": []
+    }
+  ]
+}
