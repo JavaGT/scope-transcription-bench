@@ -16,6 +16,7 @@ import json
 import os
 import platform
 import re
+import shlex
 import signal
 import subprocess
 import sys
@@ -61,6 +62,37 @@ def build_command(tool, audio, out_dir):
                "--output_dir", out_dir, "--output_format", "json",
                "--language", "en", "--verbose", "False"]
         return cmd, os.path.join(out_dir, stem + ".json")
+    if tool == "whispermlx-large-v3-turbo":
+        cmd = ["whispermlx", audio, "--model", "mlx-community/whisper-large-v3-turbo",
+               "--output_dir", out_dir, "--output_format", "json",
+               "--language", "en", "--verbose", "False"]
+        return cmd, os.path.join(out_dir, stem + ".json")
+    if tool == "whispermlx-large-v3-turbo-diarized":
+        # HF token is injected at exec time from the HF_TOKEN env var in main()
+        # and never written into the committed receipt's command list.
+        cmd = ["whispermlx", audio, "--model", "mlx-community/whisper-large-v3-turbo",
+               "--output_dir", out_dir, "--output_format", "json",
+               "--language", "en", "--verbose", "False", "--diarize"]
+        return cmd, os.path.join(out_dir, stem + ".json")
+    if tool == "whispercpp-large-v3-turbo-q5_0":
+        model = os.environ.get("BENCH_WHISPERCPP_MODEL",
+                               os.path.join(REPO, "work", "models", "ggml-large-v3-turbo-q5_0.bin"))
+        prefix = os.path.join(out_dir, stem + ".whispercpp")
+        cmd = ["whisper-cli", "-m", model, "-f", audio, "-l", "en",
+               "-ojf", "-ml", "1", "-of", prefix]
+        return cmd, prefix + ".json"
+    if tool.startswith("hex-"):
+        hex_models = {
+            "hex-parakeet-unified-en": "parakeet-unified-en-0.6b",
+            "hex-granite-speech-5.0": "granite-speech-5.0-470m",
+            "hex-sensevoice-small": "sensevoice-small",
+            "hex-cohere-transcribe": "cohere-transcribe",
+        }
+        if tool not in hex_models:
+            raise ValueError(f"unknown hex tool {tool!r} (see HEX_MODELS in run_one.py)")
+        out = os.path.join(out_dir, stem + ".hex.json")
+        inner = f"hex transcribe --model {shlex.quote(hex_models[tool])} --json {shlex.quote(audio)} > {shlex.quote(out)}"
+        return ["bash", "-c", inner], out
     if tool == "insanely-fast-whisper-large-v3":
         out = os.path.join(out_dir, stem + ".insanely.json")
         cmd = ["insanely-fast-whisper", "--file-name", audio,
@@ -132,6 +164,13 @@ def main() -> int:
         return 3
 
     cmd, raw_out = build_command(a.tool, a.audio, out_dir)
+    exec_cmd = cmd
+    if a.tool == "whispermlx-large-v3-turbo-diarized":
+        token = os.environ.get("HF_TOKEN", "")
+        if not token:
+            print("blocked: HF_TOKEN not in environment (needed for gated pyannote model); nothing run", file=sys.stderr)
+            return 2
+        exec_cmd = cmd + ["--hf_token", token]  # receipt stores `cmd` without the token
     receipt = {
         "tool": a.tool, "episode": a.episode, "audio": a.audio,
         "audio_sha256": audio_sha256(a.audio),
@@ -146,7 +185,7 @@ def main() -> int:
 
     timing_path = os.path.join(out_dir, "time-l.txt")
     wrapped = ["/usr/bin/time", "-l", "-o", timing_path,
-               "nice", "-n", str(cfg["nice_level"])] + cmd
+               "nice", "-n", str(cfg["nice_level"])] + exec_cmd
     t0 = time.monotonic()
     status, rc = "error", None
     log_path = os.path.join(out_dir, "run.log")
@@ -181,7 +220,11 @@ def main() -> int:
     if status == "done":
         try:
             with open(raw_out, encoding="utf-8") as f:
-                raw = json.load(f)
+                try:
+                    raw = json.load(f)
+                except ValueError:
+                    f.seek(0)
+                    raw = {"_plain_text": f.read()}  # e.g. hex plain-text fallback
             norm = normalize_mod.normalize(a.tool, raw)
             norm_path = os.path.join(out_dir, "transcript.normalized.json")
             senko_extra = os.path.join(out_dir, "senko.json")

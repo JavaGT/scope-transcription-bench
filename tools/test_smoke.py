@@ -8,6 +8,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import embedding_similarity as emb  # noqa: E402
+import normalize as normalize_mod  # noqa: E402
 import score as score_mod  # noqa: E402
 
 REF = {"segments": [
@@ -87,9 +88,26 @@ def test_embeddings():
     assert out["turn_cosine_different_speakers"]["n"] == 2, out
 
 
+def test_whispercpp_and_hex_normalizers():
+    wc = {"transcription": [
+        {"offsets": {"from": 0, "to": 1200}, "text": " Hello",
+         "tokens": [{"text": " Hello", "offsets": {"from": 0, "to": 1200}}]},
+        {"offsets": {"from": 1200, "to": 2000}, "text": " there",
+         "tokens": [{"text": " there", "offsets": {"from": 1200, "to": 2000}}]},
+    ]}
+    out = normalize_mod.normalize("whispercpp-large-v3-turbo-q5_0", wc)
+    assert [w["word"] for s in out["segments"] for w in s["words"]] == ["Hello", "there"], out
+    assert out["segments"][0]["words"][0]["start"] == 0.0, out
+    hx = {"_plain_text": "hello there friend"}
+    out2 = normalize_mod.normalize("hex-parakeet-unified-en", hx)
+    assert out2["segments"][0]["text"] == "hello there friend", out2
+    assert out2["segments"][0]["start"] is None, out2
+
+
 if __name__ == "__main__":
     test_perfect()
     test_one_wrong_word_and_swapped_speakers()
     test_sung_dialogue_only()
+    test_whispercpp_and_hex_normalizers()
     test_embeddings()
     print("SMOKE OK")

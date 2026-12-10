@@ -48,13 +48,22 @@ children’s voices with singing.
 
 - **Tested:** whispermlx (medium-mlx-4bit), Senko diarization,
   insanely-fast-whisper large-v3/MPS (recorded timeout, Admin MacBook).
-- **Installed on Admin MacBook, CLI benchmarking queued:** **Handy 0.8.2**
-  with downloaded models **Parakeet TDT 0.6B v3 int8 (~639 MB)** and
-  **Moonshine Base (~70 MB)** — see `docs/RESUME.md`.
-- **Not yet run:** pyannote diarization (model cache was an 8 KB stub),
-  whisper.cpp, MLX Parakeet, SenseVoice/sherpa-onnx, Vosk, cloud APIs.
-  A research sweep for CLI options that fit this hardware is queued;
-  results will be added here as each combination completes.
+- **Handy 0.8.2 (Admin MacBook, installed):** has **no file-transcription
+  CLI in any version** (mic dictation only; 0.10+ GUI picker drops ONNX).
+  Its downloaded models — **Parakeet TDT 0.6B v3 int8 (~639 MB)** and
+  **Moonshine Base (~70 MB)** — will be benched via sherpa-onnx public
+  copies of the same weights (640 MB / 274 MB), clearly labelled.
+- **Hex (Server Mac mini, installed with 14 GGUF models):** sibling
+  dictation app with a true file CLI, `hex transcribe <file>` — Parakeet
+  Unified EN, Granite Speech 5.0, Cohere, SenseVoice and more are queued
+  for CLI runs there (plain-text output via CLI; word times need its API).
+- **Research sweep done 2026-12-10** (`docs/RESEARCH-2026-12-10.md`):
+  whisper.cpp q5_0 turbo, whispermlx large-v3-turbo (± gated pyannote
+  diarization), parakeet-mlx, sherpa-onnx SenseVoice/Canary/Moonshine,
+  and sherpa diarization are the prioritised matrix. Vosk (no macOS
+  wheel), Voxtral/Kyutai (streaming, no file CLI), SeamlessM4T (8.8 GB,
+  NC licence), DiariZen/Sortformer (GPU-class) are recorded skips.
+  Results will be added here as each combination completes.
 
 ## What is inside
 
