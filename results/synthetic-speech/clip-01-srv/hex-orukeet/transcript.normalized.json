@@ -1,0 +1,533 @@
+{
+  "tool": "hex-orukeet",
+  "model": "hex: orukeet (verify via hex model list)",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": null,
+      "end": null,
+      "speaker": null,
+      "text": "Hello, my name is Maker 1, and I am testing the transcription bench. Hello, my name is Maker 2, and I will check the words and the timing. The quick brown fox jumps over the lazy dog near the riverbank. Please put the blue notebook on the table beside the yellow pencil. Today the weather is sunny, so we can walk to the park after lunch. Thank you for listening, and goodbye for now.",
+      "words": [
+        {
+          "word": "Hello,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "name",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Maker",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "1,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "am",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "testing",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "transcription",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bench.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Hello,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "name",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Maker",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "2,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "will",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "check",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "words",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "timing.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "The",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "quick",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "brown",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fox",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "jumps",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "over",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "lazy",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dog",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "near",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "riverbank.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Please",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "put",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "blue",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "notebook",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "table",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "beside",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yellow",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "pencil.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Today",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "weather",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sunny,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "so",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "we",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "walk",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "park",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "after",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "lunch.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thank",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "for",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "listening,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "goodbye",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "for",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "now.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    }
+  ]
+}
