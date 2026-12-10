@@ -272,13 +272,13 @@ children’s voices with singing.
 <!-- GENERATED:RESULTS:START (tools/report_readme.py from dataset/runs.json — do not hand-edit) -->
 ### Generated results tables (from `dataset/runs.json`)
 
-_123 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
+_138 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
 
 **Best ASR per hand-checked clip (dialogue words wrong):**
 
 | Clip | Best | 2nd | 3rd (dialogue WER) |
 |---|---|---|---|
-| bluey/season-01/s01e01/clip-01 | whispermlx-large-v3-turbo 24.4% | whispercpp-large-v3-turbo-q5_0-seg 30.5% | whispermlx-medium-mlx-4bit 30.5% |
+| bluey/season-01/s01e01/clip-01 | whispermlx-large-v3-turbo 24.4% | apple-speech-analyzer-en 26.8% | whisperkit-turbo-ane 28.1% |
 | bluey/season-02/s02e01/clip-01 | mlx-whisper-large-v3-turbo 19.2% | whispercpp-large-v3-turbo-q5_0-seg 19.2% | whispercpp-large-v3-turbo-q5_0 19.2% |
 | bluey/season-03/s03e01/clip-01 | whispermlx-large-v3-turbo 10.6% | mlx-whisper-large-v3-turbo 11.3% | whispercpp-large-v3-turbo-q5_0-seg 11.3% |
 

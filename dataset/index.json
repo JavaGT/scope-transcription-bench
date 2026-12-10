@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-11",
-  "generated_from_head": "687b067b9aa8c89e9695692b45f37ea199e2a00d",
+  "generated_from_head": "120efb9f0d7ad4b67d3e9a61cac1c079e9f0c2c4",
   "counts": {
-    "runs": 123,
+    "runs": 138,
     "references": 8,
     "manifests": 3,
-    "done_runs": 121
+    "done_runs": 136
   },
   "machines": [
     "Admins-MacBook-Air-6.local",
     "servers-Mac-mini.local"
   ],
   "tools": [
+    "apple-speech-analyzer-en",
     "hex-cohere-transcribe",
     "hex-fluid-speech-pro",
     "hex-granite-speech-5.0",
@@ -34,6 +35,11 @@
     "sherpa-parakeet-v3-int8",
     "whispercpp-large-v3-turbo-q5_0",
     "whispercpp-large-v3-turbo-q5_0-seg",
+    "whisperkit-diarize",
+    "whisperkit-diarize3",
+    "whisperkit-turbo-ane",
+    "whisperkit-turbo-cpuonly",
+    "whisperkit-turbo-diarized",
     "whispermlx-large-v3-turbo",
     "whispermlx-large-v3-turbo-diarized",
     "whispermlx-medium-mlx-4bit"

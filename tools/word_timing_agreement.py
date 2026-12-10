@@ -22,7 +22,8 @@ import score as score_mod  # noqa: E402
 TIMED_TOOLS = [
     "whispermlx-medium-mlx-4bit", "whispermlx-large-v3-turbo",
     "whispercpp-large-v3-turbo-q5_0", "whispercpp-large-v3-turbo-q5_0-seg",
-    "sherpa-parakeet-v3-int8",
+    "sherpa-parakeet-v3-int8", "apple-speech-analyzer-en",
+    "whisperkit-turbo-ane", "mlx-whisper-large-v3-turbo",
 ]
 
 
@@ -48,7 +49,7 @@ def agreement(a_words, b_words):
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "results/bluey"
-    for clip_dir in sorted(glob.glob(os.path.join(root, "*", "*", "clip-01"))):
+    for clip_dir in sorted(glob.glob(os.path.join(root, "*", "*", "clip-01*"))):
         label = os.path.relpath(clip_dir, "results")
         docs = {}
         for tool in TIMED_TOOLS:

@@ -8,30 +8,45 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 
 | Machine | Episode | Tool | Status | Wall s | CPU user s | CPU sys s | CPU total s | Peak RSS MB | Footprint MB | GPU mean% | GPU max% | WER | Dialogue WER | CER | Diarization acc. |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | apple-speech-analyzer-en | done | 1.0 | 0.1 | 0.0 | 0.1 | 20.0 | 7.0 | 0.0 | 0 | 0.4587 | 0.2683 | 0.459 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | mlx-whisper-large-v3-turbo | done | 24.9 | 5.2 | 6.3 | 11.5 | 1625.0 | 3453.0 | — | — | 0.8991 | 0.4024 | 0.5229 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | senko-diarize | done | 8.7 | 3.7 | 1.1 | 4.8 | 392.0 | 268.0 | — | — | — | — | — | 0.625 |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | sherpa-moonshine-base-int8 | done | 7.0 | 23.2 | 0.3 | 23.5 | 1306.0 | 1280.0 | — | — | 0.6881 | — | 0.6759 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | sherpa-parakeet-v3-int8 | done | 5.1 | 14.3 | 0.3 | 14.7 | 1723.0 | 1697.0 | — | — | 0.5413 | — | 0.5716 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whispercpp-large-v3-turbo-q5_0-seg | done | 13.7 | 3.7 | 0.6 | 4.3 | 899.0 | 848.0 | — | — | 0.4037 | 0.3049 | 0.5118 | — |
+| Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whisperkit-diarize3 | done | 0.6 | 1.0 | 0.1 | 1.0 | 333.0 | 262.0 | 0.0 | 0 | — | — | — | 0.7083 |
+| Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whisperkit-turbo-ane | done | 29.7 | 6.1 | 2.9 | 9.0 | 214.0 | 190.0 | 1.7 | 50 | 0.4404 | 0.2805 | 0.5508 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whispermlx-large-v3-turbo | done | 33.4 | 10.5 | 6.4 | 16.8 | 1210.0 | 5468.0 | — | — | 0.4312 | 0.2439 | 0.4103 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whispermlx-medium-mlx-4bit | done | 15.7 | 7.2 | 2.5 | 9.8 | 1460.0 | 4587.0 | — | — | 0.4771 | 0.3049 | 0.4159 | — |
+| Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | apple-speech-analyzer-en | done | 0.9 | 0.1 | 0.0 | 0.1 | 20.0 | 7.0 | 0.0 | 0 | 0.2397 | 0.2397 | 0.1949 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | mlx-whisper-large-v3-turbo | done | 12.5 | 2.9 | 2.7 | 5.6 | 1410.0 | 2979.0 | — | — | 0.1918 | 0.1918 | 0.1556 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | senko-diarize | done | 7.5 | 3.6 | 0.9 | 4.5 | 393.0 | 270.0 | — | — | — | — | — | 0.5769 |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | sherpa-moonshine-base-int8 | done | 7.3 | 23.7 | 0.3 | 24.0 | 1303.0 | 1278.0 | — | — | 0.7397 | 0.7397 | 0.423 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | sherpa-parakeet-v3-int8 | done | 5.5 | 15.7 | 0.4 | 16.1 | 1722.0 | 1698.0 | — | — | 0.3425 | 0.3425 | 0.281 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whispercpp-large-v3-turbo-q5_0-seg | done | 7.7 | 1.9 | 0.4 | 2.3 | 905.0 | 853.0 | — | — | 0.2055 | 0.2055 | 0.1571 | — |
+| Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whisperkit-diarize3 | done | 0.6 | 1.0 | 0.1 | 1.0 | 311.0 | 262.0 | 0.0 | 0 | — | — | — | 0.5385 |
+| Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whisperkit-turbo-ane | done | 13.8 | 2.6 | 0.7 | 3.2 | 212.0 | 189.0 | 4.8 | 67 | 0.2466 | 0.2466 | 0.1873 | — |
+| Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whisperkit-turbo-cpuonly | done | 29.6 | 61.5 | 3.0 | 64.5 | 3376.0 | 447.0 | 1.7 | 48 | 0.2397 | 0.2397 | 0.1692 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whispermlx-large-v3-turbo | done | 15.8 | 6.1 | 3.6 | 9.7 | 1416.0 | 5316.0 | — | — | 0.3356 | 0.3356 | 0.3112 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whispermlx-medium-mlx-4bit | done | 18.1 | 8.0 | 3.4 | 11.3 | 1427.0 | 4795.0 | — | — | 0.3219 | 0.3219 | 0.3082 | — |
+| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | apple-speech-analyzer-en | done | 1.2 | 0.1 | 0.0 | 0.1 | 20.0 | 7.0 | 0.0 | 0 | 0.1277 | 0.1277 | 0.0952 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | mlx-whisper-large-v3-turbo | done | 13.0 | 3.5 | 3.0 | 6.4 | 1590.0 | 2974.0 | — | — | 0.1135 | 0.1135 | 0.0835 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | senko-diarize | done | 8.4 | 3.8 | 1.0 | 4.8 | 396.0 | 268.0 | 0.0 | 0 | — | — | — | 0.6538 |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | sherpa-moonshine-base-int8 | done | 6.9 | 23.1 | 0.3 | 23.5 | 1300.0 | 1275.0 | — | — | 0.7801 | 0.7801 | 0.7204 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | sherpa-parakeet-v3-int8 | done | 6.6 | 14.8 | 0.7 | 15.5 | 1579.0 | 1705.0 | — | — | 0.1773 | 0.1773 | 0.1157 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispercpp-large-v3-turbo-q5_0-seg | done | 30.0 | 2.0 | 0.5 | 2.5 | 870.0 | 862.0 | — | — | 0.1206 | 0.1206 | 0.0893 | — |
+| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whisperkit-diarize | done | 0.6 | 1.0 | 0.1 | 1.0 | 333.0 | 262.0 | 0.0 | 0 | — | — | — | 0.4231 |
+| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whisperkit-diarize3 | done | 0.6 | 0.9 | 0.1 | 1.0 | 333.0 | 262.0 | 0.0 | 0 | — | — | — | 0.3846 |
+| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whisperkit-turbo-ane | done | 14.1 | 2.7 | 0.9 | 3.6 | 197.0 | 202.0 | 4.1 | 45 | 0.1631 | 0.1631 | 0.1186 | — |
+| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whisperkit-turbo-cpuonly | done | 34.1 | 65.1 | 4.2 | 69.3 | 3286.0 | 438.0 | 2.5 | 67 | 0.1489 | 0.1489 | 0.1069 | — |
+| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whisperkit-turbo-diarized | done | 46.1 | 5.7 | 1.1 | 6.8 | 519.0 | 443.0 | 1.5 | 67 | 0.1631 | 0.1631 | 0.1186 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispermlx-large-v3-turbo | done | 69.7 | 11.3 | 11.1 | 22.4 | 2073.0 | 5348.0 | — | — | 0.1064 | 0.1064 | 0.0805 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispermlx-large-v3-turbo-diarized | error | 20.0 | 6.2 | 4.9 | 11.0 | 852.0 | 5146.0 | — | — | — | — | — | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispermlx-medium-mlx-4bit | done | 22.4 | 9.0 | 4.9 | 13.8 | 1081.0 | 4360.0 | — | — | 0.1135 | 0.1135 | 0.0849 | — |
+| Admin M1/8GB | synthetic-speech/clip-01 | apple-speech-analyzer-en | done | 0.6 | 0.0 | 0.0 | 0.0 | 19.0 | 6.0 | 0.0 | 0 | 0.04 | 0.04 | 0.0106 | — |
 | Admin M1/8GB | synthetic-speech/clip-01 | insanely-fast-whisper-large-v3 | timeout | 900.0 | — | — | — | — | — | — | — | — | — | — | — |
 | Admin M1/8GB | synthetic-speech/clip-01 | senko-diarize | done | 13.2 | 3.4 | 1.1 | 4.5 | 292.0 | 248.0 | — | — | — | — | — | 1.0 |
+| Admin M1/8GB | synthetic-speech/clip-01 | whisperkit-diarize3 | done | 0.5 | 0.4 | 0.0 | 0.4 | 142.0 | 98.0 | 0.0 | 0 | — | — | — | 0.8333 |
 | Admin M1/8GB | synthetic-speech/clip-01 | whispermlx-medium-mlx-4bit | done | 12.9 | 6.3 | 2.8 | 9.1 | 1422.0 | 4438.0 | — | — | 0.0267 | — | 0.0159 | — |
 | Mac mini M4/16GB | bluey/season-01/s01e01/clip-01 | hex-cohere-transcribe | done | 10.6 | 0.1 | 0.1 | 0.1 | 30.0 | 1.0 | — | — | 0.5321 | — | 0.4284 | — |
 | Mac mini M4/16GB | bluey/season-01/s01e01/clip-01 | hex-fluid-speech-pro | done | 8.2 | 0.1 | 0.1 | 0.1 | 30.0 | 1.0 | — | — | 0.5321 | — | 0.42 | — |
@@ -132,4 +147,4 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | whispercpp-large-v3-turbo-q5_0-seg | done | 8.2 | 2.2 | 1.0 | 3.2 | 851.0 | 841.0 | — | — | 0.0267 | 0.0267 | 0.0159 | — |
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | whispermlx-large-v3-turbo | done | 41.0 | 20.0 | 11.4 | 31.5 | 1267.0 | 5245.0 | — | — | 0.0267 | 0.0267 | 0.0159 | — |
 
-Total runs listed: 123.
+Total runs listed: 138.
