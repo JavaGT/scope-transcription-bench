@@ -14,6 +14,48 @@ episode: the file name, its size, and a fingerprint (hash) that lets anyone
 check they have the exact same file. Scripts here can verify a local copy,
 or print the command to fetch it from the owner’s Mac.
 
+## ⭐ Results so far — read this first
+
+Full receipts per run live in `results/`; method and caveats in
+`docs/METHOD.md`. Every run names its machine — Admin MacBook results and
+Server Mac mini results are labelled and must not be silently mixed.
+
+### Synthetic speech clip 01 (Admin MacBook Air, known script, 75 words)
+
+| Tool | Words wrong | Who spoke when | Time / peak memory |
+| --- | --- | --- | --- |
+| whispermlx (medium 4-bit) | **2.7%** (73/75) | n/a (ASR only) | 13 s / 1422 MB |
+| senko-diarize | n/a (no words) | **6/6 turns, 2/2 speakers**; voice fingerprints cleanly separated (same 0.90 vs different 0.44) | 13 s / 292 MB |
+| insanely-fast-whisper (large-v3, MPS) | **timed out at 900 s cap, no output** | — | cap hit on this 8 GB Mac |
+
+### Bluey clip-01 per episode (Server Mac mini, 55 s clips, subtitle-derived DRAFT references — not yet ear-checked)
+
+| Episode | Whisper words wrong* | Sentence timing | Senko found | Voice fingerprints (same vs different speaker) |
+| --- | --- | --- | --- | --- |
+| S01E01 “The Magic Xylophone” | **32.4%** dialogue (47.7% incl. songs), CER 22.9% | starts ±0.37 s | 3 speakers / 14 turns | 0.635 vs 0.532 (weak) |
+| S02E01 “Dance Mode” | **32.2%**, CER 30.8% (fast overlapping talk missed: 107 of 146 words heard) | ±0.23 s | 6 speakers / 17 turns | 0.613 vs 0.447 |
+| S03E01 “Bedroom” | **16.1%**, CER 9.1% (best clip) | ±0.18 s | 2 speakers / 15 turns | 0.660 vs 0.574 (centroids 0.820 — very similar) |
+
+\* Provisional until a human listens and corrects the references:
+subtitles can differ from what is actually said, and sung syllables are
+sliced differently by subtitles vs tools. Who-spoke-when *accuracy* is
+not scored yet on Bluey — none of these windows contains subtitle speaker
+labels, so only detected counts are reported. Fingerprint lesson:
+separation that looked clean on synthetic adult voices is weak on real
+children’s voices with singing.
+
+### Tools found / tested so far
+
+- **Tested:** whispermlx (medium-mlx-4bit), Senko diarization,
+  insanely-fast-whisper large-v3/MPS (recorded timeout, Admin MacBook).
+- **Installed on Admin MacBook, CLI benchmarking queued:** **Handy 0.8.2**
+  with downloaded models **Parakeet TDT 0.6B v3 int8 (~639 MB)** and
+  **Moonshine Base (~70 MB)** — see `docs/RESUME.md`.
+- **Not yet run:** pyannote diarization (model cache was an 8 KB stub),
+  whisper.cpp, MLX Parakeet, SenseVoice/sherpa-onnx, Vosk, cloud APIs.
+  A research sweep for CLI options that fit this hardware is queued;
+  results will be added here as each combination completes.
+
 ## What is inside
 
 | Folder | What it is |
