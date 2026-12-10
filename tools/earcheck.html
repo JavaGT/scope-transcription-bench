@@ -3,22 +3,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bluey ear-check — scope-transcription-bench</title>
 <style>
-:root{--bg:var(--background);--fg:var(--foreground);--muted:var(--muted);--card:var(--card);--border:var(--border);--acc:var(--primary);--accfg:var(--primary-foreground,#fff);--rad:var(--radius,10px);--mono:var(--font-mono)}
-*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif;padding:16px}
-h1{font-size:20px;margin:0 0 4px} .sub{color:var(--muted);max-width:62em;font-size:14px;line-height:1.45}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0} button{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--fg);border-radius:999px;padding:7px 14px;font-size:14px}
-button.on{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
-audio{width:100%;margin:8px 0} .filepick{border:1.5px dashed var(--border);border-radius:var(--rad);padding:10px 12px;font-size:13px;color:var(--muted);margin:8px 0}
-.seg{display:grid;grid-template-columns:118px 1fr;gap:10px;border:1px solid var(--border);border-radius:var(--rad);padding:10px 12px;margin:8px 0;background:var(--card)}
-.seg.active{outline:2.5px solid var(--acc)}
-.time{font-family:var(--mono);font-size:12px;color:var(--muted);cursor:pointer;padding-top:4px}
-.time b{color:var(--fg)} .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
-select{font-size:14px;padding:5px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--fg)}
-input[type=text],textarea.txt{flex:1;min-width:220px;font-size:16px;padding:8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--fg);resize:vertical;font-family:inherit}
-.side{font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px dashed var(--border);padding-top:6px;margin-top:6px}
-.side b{color:var(--fg)} .sung{font-size:12px;color:var(--muted)}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0;align-items:center}
-#prog{font-weight:700} .hint{font-size:13px;color:var(--muted);max-width:62em;line-height:1.5}
+:root{--bg:var(--background);--fg:var(--foreground);--muted:var(--muted);--card:var(--card);--border:var(--border);--acc:var(--primary);--accfg:var(--primary-foreground,#fff);--accsurf:var(--accent-surface,var(--card));--rad:var(--radius,12px);--mono:var(--font-mono);--sans:var(--font-sans)}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);padding:20px 18px 40px}
+h1{font-size:24px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px} .sub{color:var(--muted);max-width:66em;font-size:14.5px;line-height:1.55}
+.topbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:2px solid var(--border);margin:0 -4px 6px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0} button{cursor:pointer;border:1.5px solid var(--border);background:var(--card);color:var(--fg);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+button:hover{border-color:var(--acc)} button.on{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+audio{width:100%;height:44px;margin:8px 0} .filepick{border:1.5px dashed var(--border);border-radius:var(--rad);padding:12px;font-size:13px;color:var(--muted);margin:8px 0;background:var(--card)}
+.progbar{height:8px;border-radius:99px;background:var(--border);overflow:hidden;margin:8px 0 2px} #progfill{height:100%;width:0;background:var(--acc);transition:width .3s}
+.seg{display:grid;grid-template-columns:118px 1fr;gap:12px;border:1px solid var(--border);border-left:5px solid var(--border);border-radius:var(--rad);padding:12px 14px;margin:10px 0;background:var(--card);transition:border-color .15s,background .15s}
+.seg.active{border-left-color:var(--acc);background:var(--accsurf);box-shadow:0 2px 14px rgba(0,0,0,.18)}
+.time{font-family:var(--mono);font-size:12.5px;color:var(--muted);cursor:pointer;padding-top:6px;line-height:1.6}
+.time:hover{color:var(--acc)} .time b{color:var(--fg);font-size:14px} .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+select{font-size:14px;font-weight:700;padding:7px 10px;border-radius:99px;border:2px solid var(--border);background:var(--bg);color:var(--fg);cursor:pointer}
+select.spk-BLUEY{border-color:#2f7de1;background:#2f7de122} select.spk-BINGO{border-color:#e5538a;background:#e5538a22}
+select.spk-DAD{border-color:#3d9a50;background:#3d9a5022} select.spk-MUM{border-color:#9b59d0;background:#9b59d022}
+select.spk-OTHER{border-color:#d97706;background:#d9770622} select.spk-BOTH{border-color:#0d9488;background:#0d948822}
+textarea.txt{flex:1;min-width:240px;font-size:17px;line-height:1.45;padding:10px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--fg);resize:vertical;font-family:inherit}
+textarea.txt:focus,select:focus{outline:2.5px solid var(--acc);outline-offset:1px}
+.side{font-size:12.5px;color:var(--muted);line-height:1.6;border-top:1px dashed var(--border);padding-top:8px;margin-top:8px;display:grid;gap:3px}
+.side b{color:var(--fg)} .sung{font-size:13px;color:var(--muted);display:flex;gap:4px;align-items:center;cursor:pointer}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;align-items:center} .actions button{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+.actions button#rst{background:var(--card);color:var(--fg);border-color:var(--border)}
+#prog{font-weight:800;font-size:15px} .hint{font-size:13px;color:var(--muted);max-width:66em;line-height:1.55}
 pre#out{white-space:pre-wrap;font-family:var(--mono);font-size:11px;max-height:300px;overflow:auto;border:1px solid var(--border);border-radius:var(--rad);padding:10px}
 </style></head><body>
 <h1>Bluey ear-check</h1>
@@ -27,12 +34,15 @@ The side notes show what the tools heard at that moment — where they disagree 
 the subtitle draft, listen extra carefully. When you are done, download the corrected
 JSON per clip and hand it back (or it can be imported for you). Until this pass is
 done, published scores stay labelled provisional.</p>
+<div class="topbar">
 <div class="tabs" id="tabs"></div>
 <div id="audiobox"></div>
+<div class="progbar"><div id="progfill"></div></div>
 <div class="actions"><span id="prog"></span>
 <button id="dl">⬇ Download corrected reference.json</button>
 <button id="cp">Copy JSON</button>
 <button id="rst">Reset this clip</button></div>
+</div>
 <p class="hint">Tip: click a segment time to jump the player there. Speakers to use:
 BLUEY, BINGO, DAD, MUM, OTHER, BOTH, UNKNOWN. Tick “sung” for song/scat lines.
 Edit the line in the box — spelling and word changes here are the hand-check.</p>
@@ -63,14 +73,14 @@ function render(){
     }).join("");
     d.innerHTML=`<div class="time" data-t="${s.start}"><b>${fmt(s.start)}</b>–${fmt(s.end)}</div>
     <div><div class="row">
-      <select data-i="${i}" class="spk">${["",...SPEAKERS].map(x=>`<option ${x===(st[i].speaker||"")?"selected":""} value="${x}">${x||"— speaker? —"}</option>`).join("")}</select>
+      <select data-i="${i}" class="spk ${st[i].speaker?('spk-'+st[i].speaker):''}">${["",...SPEAKERS].map(x=>`<option ${x===(st[i].speaker||"")?"selected":""} value="${x}">${x||"— speaker? —"}</option>`).join("")}</select>
       <label class="sung"><input type="checkbox" class="sungck" data-i="${i}" ${st[i].sung?"checked":""}> sung</label>
     </div>
     <textarea class="txt" data-i="${i}" rows="2">${(st[i].text||"").replace(/&/g,"&amp;").replace(/</g,"&lt;")}</textarea>
     ${sideHtml?`<div class="side">${sideHtml}</div>`:""}</div>`;
     box.appendChild(d);
   });
-  box.querySelectorAll(".spk").forEach(el=>el.addEventListener("change",e=>{st[+e.target.dataset.i].speaker=e.target.value; prog(c);}));
+  box.querySelectorAll(".spk").forEach(el=>el.addEventListener("change",e=>{st[+e.target.dataset.i].speaker=e.target.value; e.target.className="spk "+(e.target.value?("spk-"+e.target.value):""); prog(c);}));
   box.querySelectorAll(".sungck").forEach(el=>el.addEventListener("change",e=>{st[+e.target.dataset.i].sung=e.target.checked;}));
   box.querySelectorAll(".txt").forEach(el=>el.addEventListener("input",e=>{st[+e.target.dataset.i].text=e.target.value;}));
   box.querySelectorAll(".time").forEach(el=>el.addEventListener("click",()=>{const p=document.getElementById("player"); if(p){p.currentTime=+el.dataset.t; p.play();}}));
@@ -81,7 +91,7 @@ function wirePlayer(c){
   const p=document.getElementById("player"); if(!p) return;
   p.ontimeupdate=()=>{ c.reference.segments.forEach((s,i)=>{ const el=document.getElementById("seg"+i); if(el) el.classList.toggle("active", p.currentTime>=s.start && p.currentTime<s.end); }); };
 }
-function prog(c){ const st=clipState(c); const n=st.filter(x=>x.speaker).length; document.getElementById("prog").textContent=`${c.label}: ${n}/${st.length} lines have a speaker`; }
+function prog(c){ const st=clipState(c); const n=st.filter(x=>x.speaker).length; document.getElementById("prog").textContent=`${c.label}: ${n}/${st.length} lines have a speaker`; const f=document.getElementById("progfill"); if(f) f.style.width=(st.length?Math.round(100*n/st.length):0)+"%"; }
 function buildJSON(){
   const c=DATA[cur], st=clipState(c);
   const ref=JSON.parse(JSON.stringify(c.reference));
