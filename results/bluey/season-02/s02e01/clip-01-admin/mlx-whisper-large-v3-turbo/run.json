@@ -1,0 +1,71 @@
+{
+  "tool": "mlx-whisper-large-v3-turbo",
+  "episode": "bluey/season-02/s02e01/clip-01-admin",
+  "audio": "work/bluey/season-02/s02e01/clip-01.wav",
+  "audio_sha256": "fc228e92eeb702621ace4956de55137c0fd1f90e5709e3fcce37f64602204bf8",
+  "status": "done",
+  "started_at": "2026-12-10T22:57:17.944827+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        5.07,
+        4.49,
+        4.29
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 27.0,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "mlx_whisper",
+    "work/bluey/season-02/s02e01/clip-01.wav",
+    "--model",
+    "mlx-community/whisper-large-v3-turbo",
+    "--output-dir",
+    "/Users/admin/Development/scope-transcription-bench/results/bluey/season-02/s02e01/clip-01-admin/mlx-whisper-large-v3-turbo",
+    "--output-format",
+    "json",
+    "--language",
+    "en",
+    "--word-timestamps",
+    "True"
+  ],
+  "finished_at": "2026-12-10T22:57:30.497632+00:00",
+  "elapsed_seconds": 12.53,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      4.37353515625,
+      4.369140625,
+      4.2451171875
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 1478787072,
+    "peak_rss_mb": 1410.3,
+    "peak_memory_footprint_bytes": 3123812544,
+    "peak_memory_footprint_mb": 2979.1,
+    "time_l_real_seconds": 2.88
+  },
+  "raw_output": "results/bluey/season-02/s02e01/clip-01-admin/mlx-whisper-large-v3-turbo/clip-01.json",
+  "log": "results/bluey/season-02/s02e01/clip-01-admin/mlx-whisper-large-v3-turbo/run.log",
+  "normalized_output": "results/bluey/season-02/s02e01/clip-01-admin/mlx-whisper-large-v3-turbo/transcript.normalized.json",
+  "segments": 26
+}

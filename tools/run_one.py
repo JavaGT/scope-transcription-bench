@@ -104,6 +104,11 @@ def build_command(tool, audio, out_dir):
         out = os.path.join(out_dir, stem + ".hex.json")
         inner = f"hex transcribe --model {shlex.quote(hex_models[tool])} --json {shlex.quote(audio)} > {shlex.quote(out)}"
         return ["bash", "-c", inner], out
+    if tool == "mlx-whisper-large-v3-turbo":
+        cmd = ["mlx_whisper", audio, "--model", "mlx-community/whisper-large-v3-turbo",
+               "--output-dir", out_dir, "--output-format", "json",
+               "--language", "en", "--word-timestamps", "True"]
+        return cmd, os.path.join(out_dir, stem + ".json")
     if tool == "insanely-fast-whisper-large-v3":
         out = os.path.join(out_dir, stem + ".insanely.json")
         cmd = ["insanely-fast-whisper", "--file-name", audio,
