@@ -30,7 +30,7 @@
       "SPEAKER_03": "BINGO",
       "SPEAKER_04": "BLUEY",
       "SPEAKER_05": null,
-      "SPEAKER_06": "UNKNOWN"
+      "SPEAKER_06": "CUSTOMER"
     },
     "ref_speaker_count": 5,
     "hyp_speaker_count": 6,

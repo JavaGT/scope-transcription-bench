@@ -30,7 +30,7 @@ LABEL_RE = re.compile(r"(BLUEY|BINGO|DAD|MUM|OTHER|BOTH|UNKNOWN):\s*", re.I)
 # Colon-less labels owners write after a line break, e.g. "\n\nbingo Thanks, Dad."
 # Anchored to line starts so ordinary mentions ("Okay, Bingo.") are not labels.
 LABEL_NOCOLON_RE = re.compile(r"(?m)(?:^|\n)\s*-?\s*(bluey|bingo|dad|mum)\s+(?=[A-Z])")
-ALLOWED = {"BLUEY", "BINGO", "DAD", "MUM", "CLERK", "OTHER", "BOTH", "UNKNOWN", None}
+ALLOWED = {"BLUEY", "BINGO", "DAD", "MUM", "CLERK", "CUSTOMER", "OTHER", "BOTH", "UNKNOWN", None}
 
 
 def _label_matches(text):

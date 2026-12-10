@@ -218,10 +218,10 @@ turbo best at **10.6% WER** (medium/whisper.cpp/Qwen-1.7B 11.4%).
 **Hand-checked update — S02E01 clip-01 (owner ear-check, 2026-12-10):**
 reference hand-checked (speakers incl. CLERK for the counter clerk,
 BLUEY/BINGO for the last assigned lines, all at owner direction; the
-"can I use dance mode on your dad" pleading run + "Oh, music!" remain
-UNKNOWN — owner correction: that voice addressing Bingo about "your
-dad" cannot be Bluey (siblings), and Senko clusters it as its own
-separate speaker). Rescored: Senko diarization accuracy **57.7%** (frame
+"can I use dance mode on your dad" pleading run + "Oh, music!" are
+CUSTOMER — owner-identified as someone outside the main cast (that
+voice addressing Bingo about "your dad" cannot be Bluey, siblings;
+Senko clusters it as its own separate speaker). Rescored: Senko diarization accuracy **57.7%** (frame
 error 47.2%, 6 speakers found) vs sherpa-diarize **34.6%** (61.7%,
 7 speakers). ASR scores unchanged from draft (whisper.cpp best at
 19.2% WER). **All three clip-01 references are now hand-checked;**
