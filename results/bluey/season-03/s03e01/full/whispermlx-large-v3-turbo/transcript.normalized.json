@@ -1,0 +1,6306 @@
+{
+  "tool": "whispermlx-large-v3-turbo",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": 4.162,
+      "end": 4.483,
+      "speaker": null,
+      "text": "Mom!",
+      "words": [
+        {
+          "word": "Mom!",
+          "start": 4.162,
+          "end": 4.483,
+          "speaker": null,
+          "score": 0.564
+        }
+      ]
+    },
+    {
+      "start": 4.543,
+      "end": 5.183,
+      "speaker": null,
+      "text": "Dad!",
+      "words": [
+        {
+          "word": "Dad!",
+          "start": 4.543,
+          "end": 5.183,
+          "speaker": null,
+          "score": 0.814
+        }
+      ]
+    },
+    {
+      "start": 6.364,
+      "end": 7.846,
+      "speaker": null,
+      "text": "Bingo!",
+      "words": [
+        {
+          "word": "Bingo!",
+          "start": 6.364,
+          "end": 7.846,
+          "speaker": null,
+          "score": 0.825
+        }
+      ]
+    },
+    {
+      "start": 7.906,
+      "end": 8.646,
+      "speaker": null,
+      "text": "Mommy!",
+      "words": [
+        {
+          "word": "Mommy!",
+          "start": 7.906,
+          "end": 8.646,
+          "speaker": null,
+          "score": 0.624
+        }
+      ]
+    },
+    {
+      "start": 9.107,
+      "end": 12.49,
+      "speaker": null,
+      "text": "That one can go.",
+      "words": [
+        {
+          "word": "That",
+          "start": 9.107,
+          "end": 9.547,
+          "speaker": null,
+          "score": 0.573
+        },
+        {
+          "word": "one",
+          "start": 9.707,
+          "end": 9.867,
+          "speaker": null,
+          "score": 0.323
+        },
+        {
+          "word": "can",
+          "start": 10.148,
+          "end": 11.008,
+          "speaker": null,
+          "score": 0.808
+        },
+        {
+          "word": "go.",
+          "start": 11.829,
+          "end": 12.49,
+          "speaker": null,
+          "score": 0.815
+        }
+      ]
+    },
+    {
+      "start": 12.63,
+      "end": 13.21,
+      "speaker": null,
+      "text": "Yes, boss.",
+      "words": [
+        {
+          "word": "Yes,",
+          "start": 12.63,
+          "end": 12.89,
+          "speaker": null,
+          "score": 0.39
+        },
+        {
+          "word": "boss.",
+          "start": 13.05,
+          "end": 13.21,
+          "speaker": null,
+          "score": 0.274
+        }
+      ]
+    },
+    {
+      "start": 13.23,
+      "end": 13.751,
+      "speaker": null,
+      "text": "Thanks, babe.",
+      "words": [
+        {
+          "word": "Thanks,",
+          "start": 13.23,
+          "end": 13.37,
+          "speaker": null,
+          "score": 0.116
+        },
+        {
+          "word": "babe.",
+          "start": 13.39,
+          "end": 13.751,
+          "speaker": null,
+          "score": 0.528
+        }
+      ]
+    },
+    {
+      "start": 35.269,
+      "end": 36.349,
+      "speaker": null,
+      "text": "Why are you crying?",
+      "words": [
+        {
+          "word": "Why",
+          "start": 35.269,
+          "end": 35.429,
+          "speaker": null,
+          "score": 0.975
+        },
+        {
+          "word": "are",
+          "start": 35.449,
+          "end": 35.529,
+          "speaker": null,
+          "score": 0.328
+        },
+        {
+          "word": "you",
+          "start": 35.549,
+          "end": 35.689,
+          "speaker": null,
+          "score": 0.883
+        },
+        {
+          "word": "crying?",
+          "start": 35.749,
+          "end": 36.349,
+          "speaker": null,
+          "score": 0.772
+        }
+      ]
+    },
+    {
+      "start": 37.09,
+      "end": 39.451,
+      "speaker": null,
+      "text": "Oh, it's just this room, sweetheart.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 37.09,
+          "end": 37.19,
+          "speaker": null,
+          "score": 0.831
+        },
+        {
+          "word": "it's",
+          "start": 37.73,
+          "end": 37.89,
+          "speaker": null,
+          "score": 0.832
+        },
+        {
+          "word": "just",
+          "start": 37.93,
+          "end": 38.13,
+          "speaker": null,
+          "score": 0.88
+        },
+        {
+          "word": "this",
+          "start": 38.17,
+          "end": 38.35,
+          "speaker": null,
+          "score": 0.883
+        },
+        {
+          "word": "room,",
+          "start": 38.43,
+          "end": 38.77,
+          "speaker": null,
+          "score": 0.883
+        },
+        {
+          "word": "sweetheart.",
+          "start": 38.811,
+          "end": 39.451,
+          "speaker": null,
+          "score": 0.765
+        }
+      ]
+    },
+    {
+      "start": 39.911,
+      "end": 41.652,
+      "speaker": null,
+      "text": "How does a room make you cry?",
+      "words": [
+        {
+          "word": "How",
+          "start": 39.911,
+          "end": 40.051,
+          "speaker": null,
+          "score": 0.765
+        },
+        {
+          "word": "does",
+          "start": 40.091,
+          "end": 40.251,
+          "speaker": null,
+          "score": 0.778
+        },
+        {
+          "word": "a",
+          "start": 40.331,
+          "end": 40.371,
+          "speaker": null,
+          "score": 0.651
+        },
+        {
+          "word": "room",
+          "start": 40.471,
+          "end": 40.751,
+          "speaker": null,
+          "score": 0.829
+        },
+        {
+          "word": "make",
+          "start": 40.811,
+          "end": 41.031,
+          "speaker": null,
+          "score": 0.896
+        },
+        {
+          "word": "you",
+          "start": 41.071,
+          "end": 41.232,
+          "speaker": null,
+          "score": 0.837
+        },
+        {
+          "word": "cry?",
+          "start": 41.272,
+          "end": 41.652,
+          "speaker": null,
+          "score": 0.915
+        }
+      ]
+    },
+    {
+      "start": 42.132,
+      "end": 44.553,
+      "speaker": null,
+      "text": "Well, I guess it's not the room.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 42.132,
+          "end": 42.512,
+          "speaker": null,
+          "score": 0.889
+        },
+        {
+          "word": "I",
+          "start": 43.032,
+          "end": 43.112,
+          "speaker": null,
+          "score": 0.704
+        },
+        {
+          "word": "guess",
+          "start": 43.152,
+          "end": 43.372,
+          "speaker": null,
+          "score": 0.856
+        },
+        {
+          "word": "it's",
+          "start": 43.432,
+          "end": 43.553,
+          "speaker": null,
+          "score": 0.878
+        },
+        {
+          "word": "not",
+          "start": 43.613,
+          "end": 43.753,
+          "speaker": null,
+          "score": 0.801
+        },
+        {
+          "word": "the",
+          "start": 43.793,
+          "end": 43.913,
+          "speaker": null,
+          "score": 0.97
+        },
+        {
+          "word": "room.",
+          "start": 44.053,
+          "end": 44.553,
+          "speaker": null,
+          "score": 0.785
+        }
+      ]
+    },
+    {
+      "start": 45.113,
+      "end": 46.174,
+      "speaker": null,
+      "text": "It's who's been in it.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 45.113,
+          "end": 45.213,
+          "speaker": null,
+          "score": 0.355
+        },
+        {
+          "word": "who's",
+          "start": 45.233,
+          "end": 45.533,
+          "speaker": null,
+          "score": 0.572
+        },
+        {
+          "word": "been",
+          "start": 45.593,
+          "end": 45.793,
+          "speaker": null,
+          "score": 0.716
+        },
+        {
+          "word": "in",
+          "start": 45.854,
+          "end": 45.934,
+          "speaker": null,
+          "score": 0.994
+        },
+        {
+          "word": "it.",
+          "start": 46.034,
+          "end": 46.174,
+          "speaker": null,
+          "score": 0.849
+        }
+      ]
+    },
+    {
+      "start": 46.994,
+      "end": 47.134,
+      "speaker": null,
+      "text": "Oh.",
+      "words": [
+        {
+          "word": "Oh.",
+          "start": 46.994,
+          "end": 47.134,
+          "speaker": null,
+          "score": 0.842
+        }
+      ]
+    },
+    {
+      "start": 47.794,
+      "end": 49.415,
+      "speaker": null,
+      "text": "This was your first bed.",
+      "words": [
+        {
+          "word": "This",
+          "start": 47.794,
+          "end": 48.034,
+          "speaker": null,
+          "score": 0.918
+        },
+        {
+          "word": "was",
+          "start": 48.094,
+          "end": 48.235,
+          "speaker": null,
+          "score": 0.901
+        },
+        {
+          "word": "your",
+          "start": 48.275,
+          "end": 48.435,
+          "speaker": null,
+          "score": 0.734
+        },
+        {
+          "word": "first",
+          "start": 48.575,
+          "end": 48.975,
+          "speaker": null,
+          "score": 0.725
+        },
+        {
+          "word": "bed.",
+          "start": 49.075,
+          "end": 49.415,
+          "speaker": null,
+          "score": 0.924
+        }
+      ]
+    },
+    {
+      "start": 49.835,
+      "end": 51.636,
+      "speaker": null,
+      "text": "Yeah, then I moved into my room.",
+      "words": [
+        {
+          "word": "Yeah,",
+          "start": 49.835,
+          "end": 50.135,
+          "speaker": null,
+          "score": 0.743
+        },
+        {
+          "word": "then",
+          "start": 50.295,
+          "end": 50.475,
+          "speaker": null,
+          "score": 0.928
+        },
+        {
+          "word": "I",
+          "start": 50.515,
+          "end": 50.576,
+          "speaker": null,
+          "score": 0.881
+        },
+        {
+          "word": "moved",
+          "start": 50.616,
+          "end": 50.816,
+          "speaker": null,
+          "score": 0.893
+        },
+        {
+          "word": "into",
+          "start": 50.876,
+          "end": 51.076,
+          "speaker": null,
+          "score": 0.865
+        },
+        {
+          "word": "my",
+          "start": 51.116,
+          "end": 51.316,
+          "speaker": null,
+          "score": 0.996
+        },
+        {
+          "word": "room.",
+          "start": 51.376,
+          "end": 51.636,
+          "speaker": null,
+          "score": 0.902
+        }
+      ]
+    },
+    {
+      "start": 51.996,
+      "end": 53.957,
+      "speaker": null,
+      "text": "And then it was Bingo's first bed.",
+      "words": [
+        {
+          "word": "And",
+          "start": 51.996,
+          "end": 52.096,
+          "speaker": null,
+          "score": 0.732
+        },
+        {
+          "word": "then",
+          "start": 52.136,
+          "end": 52.296,
+          "speaker": null,
+          "score": 0.776
+        },
+        {
+          "word": "it",
+          "start": 52.316,
+          "end": 52.376,
+          "speaker": null,
+          "score": 0.744
+        },
+        {
+          "word": "was",
+          "start": 52.416,
+          "end": 52.556,
+          "speaker": null,
+          "score": 0.821
+        },
+        {
+          "word": "Bingo's",
+          "start": 52.696,
+          "end": 53.237,
+          "speaker": null,
+          "score": 0.851
+        },
+        {
+          "word": "first",
+          "start": 53.317,
+          "end": 53.617,
+          "speaker": null,
+          "score": 0.724
+        },
+        {
+          "word": "bed.",
+          "start": 53.677,
+          "end": 53.957,
+          "speaker": null,
+          "score": 0.897
+        }
+      ]
+    },
+    {
+      "start": 54.417,
+      "end": 56.158,
+      "speaker": null,
+      "text": "Then she moved into my room?",
+      "words": [
+        {
+          "word": "Then",
+          "start": 54.417,
+          "end": 54.637,
+          "speaker": null,
+          "score": 0.895
+        },
+        {
+          "word": "she",
+          "start": 54.837,
+          "end": 55.097,
+          "speaker": null,
+          "score": 0.778
+        },
+        {
+          "word": "moved",
+          "start": 55.157,
+          "end": 55.398,
+          "speaker": null,
+          "score": 0.814
+        },
+        {
+          "word": "into",
+          "start": 55.458,
+          "end": 55.658,
+          "speaker": null,
+          "score": 0.889
+        },
+        {
+          "word": "my",
+          "start": 55.698,
+          "end": 55.858,
+          "speaker": null,
+          "score": 0.842
+        },
+        {
+          "word": "room?",
+          "start": 55.898,
+          "end": 56.158,
+          "speaker": null,
+          "score": 0.843
+        }
+      ]
+    },
+    {
+      "start": 57.098,
+      "end": 58.399,
+      "speaker": null,
+      "text": "And now it's no-one's.",
+      "words": [
+        {
+          "word": "And",
+          "start": 57.098,
+          "end": 57.178,
+          "speaker": null,
+          "score": 0.768
+        },
+        {
+          "word": "now",
+          "start": 57.238,
+          "end": 57.478,
+          "speaker": null,
+          "score": 0.833
+        },
+        {
+          "word": "it's",
+          "start": 57.538,
+          "end": 57.679,
+          "speaker": null,
+          "score": 0.856
+        },
+        {
+          "word": "no-one's.",
+          "start": 57.779,
+          "end": 58.399,
+          "speaker": null,
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "start": 60.507,
+      "end": 61.907,
+      "speaker": null,
+      "text": "Alright, so we're dumping the cot.",
+      "words": [
+        {
+          "word": "Alright,",
+          "start": 60.507,
+          "end": 60.847,
+          "speaker": null,
+          "score": 0.478
+        },
+        {
+          "word": "so",
+          "start": 60.867,
+          "end": 61.067,
+          "speaker": null,
+          "score": 0.903
+        },
+        {
+          "word": "we're",
+          "start": 61.087,
+          "end": 61.267,
+          "speaker": null,
+          "score": 0.351
+        },
+        {
+          "word": "dumping",
+          "start": 61.287,
+          "end": 61.547,
+          "speaker": null,
+          "score": 0.499
+        },
+        {
+          "word": "the",
+          "start": 61.567,
+          "end": 61.627,
+          "speaker": null,
+          "score": 0.935
+        },
+        {
+          "word": "cot.",
+          "start": 61.687,
+          "end": 61.907,
+          "speaker": null,
+          "score": 0.92
+        }
+      ]
+    },
+    {
+      "start": 62.667,
+      "end": 62.848,
+      "speaker": null,
+      "text": "Oh.",
+      "words": [
+        {
+          "word": "Oh.",
+          "start": 62.667,
+          "end": 62.848,
+          "speaker": null,
+          "score": 0.845
+        }
+      ]
+    },
+    {
+      "start": 63.588,
+      "end": 64.728,
+      "speaker": null,
+      "text": "Okay, okay.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 63.588,
+          "end": 64.048,
+          "speaker": null,
+          "score": 0.518
+        },
+        {
+          "word": "okay.",
+          "start": 64.468,
+          "end": 64.728,
+          "speaker": null,
+          "score": 0.318
+        }
+      ]
+    },
+    {
+      "start": 64.828,
+      "end": 65.268,
+      "speaker": null,
+      "text": "Okay, okay.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 64.828,
+          "end": 64.988,
+          "speaker": null,
+          "score": 0.315
+        },
+        {
+          "word": "okay.",
+          "start": 65.088,
+          "end": 65.268,
+          "speaker": null,
+          "score": 0.351
+        }
+      ]
+    },
+    {
+      "start": 65.668,
+      "end": 66.108,
+      "speaker": null,
+      "text": "You see?",
+      "words": [
+        {
+          "word": "You",
+          "start": 65.668,
+          "end": 65.868,
+          "speaker": null,
+          "score": 0.651
+        },
+        {
+          "word": "see?",
+          "start": 65.888,
+          "end": 66.108,
+          "speaker": null,
+          "score": 0.538
+        }
+      ]
+    },
+    {
+      "start": 66.548,
+      "end": 69.209,
+      "speaker": null,
+      "text": "Mum, what's this room going to be now?",
+      "words": [
+        {
+          "word": "Mum,",
+          "start": 66.548,
+          "end": 66.928,
+          "speaker": null,
+          "score": 0.748
+        },
+        {
+          "word": "what's",
+          "start": 67.128,
+          "end": 67.368,
+          "speaker": null,
+          "score": 0.78
+        },
+        {
+          "word": "this",
+          "start": 67.428,
+          "end": 67.609,
+          "speaker": null,
+          "score": 0.776
+        },
+        {
+          "word": "room",
+          "start": 67.729,
+          "end": 68.009,
+          "speaker": null,
+          "score": 0.797
+        },
+        {
+          "word": "going",
+          "start": 68.069,
+          "end": 68.309,
+          "speaker": null,
+          "score": 0.776
+        },
+        {
+          "word": "to",
+          "start": 68.369,
+          "end": 68.469,
+          "speaker": null,
+          "score": 0.916
+        },
+        {
+          "word": "be",
+          "start": 68.609,
+          "end": 68.829,
+          "speaker": null,
+          "score": 0.931
+        },
+        {
+          "word": "now?",
+          "start": 68.909,
+          "end": 69.209,
+          "speaker": null,
+          "score": 0.894
+        }
+      ]
+    },
+    {
+      "start": 69.729,
+      "end": 70.849,
+      "speaker": null,
+      "text": "It'll just be a spare room.",
+      "words": [
+        {
+          "word": "It'll",
+          "start": 69.729,
+          "end": 69.929,
+          "speaker": null,
+          "score": 0.752
+        },
+        {
+          "word": "just",
+          "start": 69.949,
+          "end": 70.069,
+          "speaker": null,
+          "score": 0.891
+        },
+        {
+          "word": "be",
+          "start": 70.109,
+          "end": 70.189,
+          "speaker": null,
+          "score": 0.974
+        },
+        {
+          "word": "a",
+          "start": 70.229,
+          "end": 70.269,
+          "speaker": null,
+          "score": 0.498
+        },
+        {
+          "word": "spare",
+          "start": 70.289,
+          "end": 70.589,
+          "speaker": null,
+          "score": 0.784
+        },
+        {
+          "word": "room.",
+          "start": 70.629,
+          "end": 70.849,
+          "speaker": null,
+          "score": 0.949
+        }
+      ]
+    },
+    {
+      "start": 71.269,
+      "end": 73.23,
+      "speaker": null,
+      "text": "Can it be my bedroom?",
+      "words": [
+        {
+          "word": "Can",
+          "start": 71.269,
+          "end": 71.529,
+          "speaker": null,
+          "score": 0.914
+        },
+        {
+          "word": "it",
+          "start": 71.589,
+          "end": 71.669,
+          "speaker": null,
+          "score": 0.505
+        },
+        {
+          "word": "be",
+          "start": 71.749,
+          "end": 71.889,
+          "speaker": null,
+          "score": 0.896
+        },
+        {
+          "word": "my",
+          "start": 72.129,
+          "end": 72.51,
+          "speaker": null,
+          "score": 0.971
+        },
+        {
+          "word": "bedroom?",
+          "start": 72.57,
+          "end": 73.23,
+          "speaker": null,
+          "score": 0.87
+        }
+      ]
+    },
+    {
+      "start": 73.67,
+      "end": 73.97,
+      "speaker": null,
+      "text": "What?",
+      "words": [
+        {
+          "word": "What?",
+          "start": 73.67,
+          "end": 73.97,
+          "speaker": null,
+          "score": 0.892
+        }
+      ]
+    },
+    {
+      "start": 74.17,
+      "end": 75.61,
+      "speaker": null,
+      "text": "You two want to change bedrooms?",
+      "words": [
+        {
+          "word": "You",
+          "start": 74.17,
+          "end": 74.31,
+          "speaker": null,
+          "score": 0.739
+        },
+        {
+          "word": "two",
+          "start": 74.33,
+          "end": 74.45,
+          "speaker": null,
+          "score": 0.52
+        },
+        {
+          "word": "want",
+          "start": 74.47,
+          "end": 74.59,
+          "speaker": null,
+          "score": 0.633
+        },
+        {
+          "word": "to",
+          "start": 74.61,
+          "end": 74.67,
+          "speaker": null,
+          "score": 0.664
+        },
+        {
+          "word": "change",
+          "start": 74.71,
+          "end": 74.95,
+          "speaker": null,
+          "score": 0.798
+        },
+        {
+          "word": "bedrooms?",
+          "start": 75.01,
+          "end": 75.61,
+          "speaker": null,
+          "score": 0.818
+        }
+      ]
+    },
+    {
+      "start": 75.77,
+      "end": 76.77,
+      "speaker": null,
+      "text": "No, no, just me.",
+      "words": [
+        {
+          "word": "No,",
+          "start": 75.77,
+          "end": 76.09,
+          "speaker": null,
+          "score": 0.727
+        },
+        {
+          "word": "no,",
+          "start": 76.11,
+          "end": 76.17,
+          "speaker": null,
+          "score": 0.319
+        },
+        {
+          "word": "just",
+          "start": 76.23,
+          "end": 76.39,
+          "speaker": null,
+          "score": 0.9
+        },
+        {
+          "word": "me.",
+          "start": 76.45,
+          "end": 76.77,
+          "speaker": null,
+          "score": 0.76
+        }
+      ]
+    },
+    {
+      "start": 77.251,
+      "end": 80.871,
+      "speaker": null,
+      "text": "I'll move into this room and Bingo will stay in that room.",
+      "words": [
+        {
+          "word": "I'll",
+          "start": 77.251,
+          "end": 77.411,
+          "speaker": null,
+          "score": 0.818
+        },
+        {
+          "word": "move",
+          "start": 77.451,
+          "end": 77.611,
+          "speaker": null,
+          "score": 0.975
+        },
+        {
+          "word": "into",
+          "start": 77.671,
+          "end": 77.911,
+          "speaker": null,
+          "score": 0.838
+        },
+        {
+          "word": "this",
+          "start": 78.031,
+          "end": 78.271,
+          "speaker": null,
+          "score": 0.89
+        },
+        {
+          "word": "room",
+          "start": 78.431,
+          "end": 78.791,
+          "speaker": null,
+          "score": 0.73
+        },
+        {
+          "word": "and",
+          "start": 79.011,
+          "end": 79.111,
+          "speaker": null,
+          "score": 0.777
+        },
+        {
+          "word": "Bingo",
+          "start": 79.191,
+          "end": 79.611,
+          "speaker": null,
+          "score": 0.85
+        },
+        {
+          "word": "will",
+          "start": 79.631,
+          "end": 79.831,
+          "speaker": null,
+          "score": 0.823
+        },
+        {
+          "word": "stay",
+          "start": 79.871,
+          "end": 80.091,
+          "speaker": null,
+          "score": 0.872
+        },
+        {
+          "word": "in",
+          "start": 80.151,
+          "end": 80.231,
+          "speaker": null,
+          "score": 0.666
+        },
+        {
+          "word": "that",
+          "start": 80.291,
+          "end": 80.511,
+          "speaker": null,
+          "score": 0.926
+        },
+        {
+          "word": "room.",
+          "start": 80.591,
+          "end": 80.871,
+          "speaker": null,
+          "score": 0.862
+        }
+      ]
+    },
+    {
+      "start": 81.251,
+      "end": 83.352,
+      "speaker": null,
+      "text": "Then we'll each have our own bedroom.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 81.251,
+          "end": 81.411,
+          "speaker": null,
+          "score": 0.966
+        },
+        {
+          "word": "we'll",
+          "start": 81.451,
+          "end": 81.672,
+          "speaker": null,
+          "score": 0.797
+        },
+        {
+          "word": "each",
+          "start": 81.772,
+          "end": 81.932,
+          "speaker": null,
+          "score": 0.557
+        },
+        {
+          "word": "have",
+          "start": 81.952,
+          "end": 82.312,
+          "speaker": null,
+          "score": 0.65
+        },
+        {
+          "word": "our",
+          "start": 82.452,
+          "end": 82.592,
+          "speaker": null,
+          "score": 0.37
+        },
+        {
+          "word": "own",
+          "start": 82.612,
+          "end": 82.672,
+          "speaker": null,
+          "score": 0.002
+        },
+        {
+          "word": "bedroom.",
+          "start": 82.732,
+          "end": 83.352,
+          "speaker": null,
+          "score": 0.861
+        }
+      ]
+    },
+    {
+      "start": 84.012,
+      "end": 84.872,
+      "speaker": null,
+      "text": "Well, okay.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 84.012,
+          "end": 84.372,
+          "speaker": null,
+          "score": 0.479
+        },
+        {
+          "word": "okay.",
+          "start": 84.392,
+          "end": 84.872,
+          "speaker": null,
+          "score": 0.836
+        }
+      ]
+    },
+    {
+      "start": 85.153,
+      "end": 85.773,
+      "speaker": null,
+      "text": "Hooray!",
+      "words": [
+        {
+          "word": "Hooray!",
+          "start": 85.153,
+          "end": 85.773,
+          "speaker": null,
+          "score": 0.353
+        }
+      ]
+    },
+    {
+      "start": 86.053,
+      "end": 87.154,
+      "speaker": null,
+      "text": "As long as you're sure.",
+      "words": [
+        {
+          "word": "As",
+          "start": 86.053,
+          "end": 86.133,
+          "speaker": null,
+          "score": 0.537
+        },
+        {
+          "word": "long",
+          "start": 86.153,
+          "end": 86.313,
+          "speaker": null,
+          "score": 0.886
+        },
+        {
+          "word": "as",
+          "start": 86.353,
+          "end": 86.413,
+          "speaker": null,
+          "score": 0.78
+        },
+        {
+          "word": "you're",
+          "start": 86.433,
+          "end": 86.593,
+          "speaker": null,
+          "score": 0.8
+        },
+        {
+          "word": "sure.",
+          "start": 86.653,
+          "end": 87.154,
+          "speaker": null,
+          "score": 0.674
+        }
+      ]
+    },
+    {
+      "start": 87.654,
+      "end": 88.574,
+      "speaker": null,
+      "text": "Okay, done.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 87.654,
+          "end": 88.034,
+          "speaker": null,
+          "score": 0.56
+        },
+        {
+          "word": "done.",
+          "start": 88.254,
+          "end": 88.574,
+          "speaker": null,
+          "score": 0.82
+        }
+      ]
+    },
+    {
+      "start": 89.054,
+      "end": 91.275,
+      "speaker": null,
+      "text": "Dad, can you move Bluey's bed into here, please?",
+      "words": [
+        {
+          "word": "Dad,",
+          "start": 89.054,
+          "end": 89.435,
+          "speaker": null,
+          "score": 0.833
+        },
+        {
+          "word": "can",
+          "start": 89.455,
+          "end": 89.595,
+          "speaker": null,
+          "score": 0.818
+        },
+        {
+          "word": "you",
+          "start": 89.615,
+          "end": 89.715,
+          "speaker": null,
+          "score": 0.913
+        },
+        {
+          "word": "move",
+          "start": 89.735,
+          "end": 89.895,
+          "speaker": null,
+          "score": 0.671
+        },
+        {
+          "word": "Bluey's",
+          "start": 89.935,
+          "end": 90.235,
+          "speaker": null,
+          "score": 0.421
+        },
+        {
+          "word": "bed",
+          "start": 90.275,
+          "end": 90.455,
+          "speaker": null,
+          "score": 0.892
+        },
+        {
+          "word": "into",
+          "start": 90.495,
+          "end": 90.655,
+          "speaker": null,
+          "score": 0.881
+        },
+        {
+          "word": "here,",
+          "start": 90.695,
+          "end": 90.895,
+          "speaker": null,
+          "score": 0.886
+        },
+        {
+          "word": "please?",
+          "start": 90.935,
+          "end": 91.275,
+          "speaker": null,
+          "score": 0.767
+        }
+      ]
+    },
+    {
+      "start": 91.516,
+      "end": 92.176,
+      "speaker": null,
+      "text": "Oh, what?",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 91.516,
+          "end": 91.676,
+          "speaker": null,
+          "score": 0.601
+        },
+        {
+          "word": "what?",
+          "start": 91.836,
+          "end": 92.176,
+          "speaker": null,
+          "score": 0.956
+        }
+      ]
+    },
+    {
+      "start": 92.596,
+      "end": 94.737,
+      "speaker": null,
+      "text": "This episode of Bluey is called Bedroom.",
+      "words": [
+        {
+          "word": "This",
+          "start": 92.596,
+          "end": 92.756,
+          "speaker": null,
+          "score": 0.687
+        },
+        {
+          "word": "episode",
+          "start": 92.836,
+          "end": 93.256,
+          "speaker": null,
+          "score": 0.518
+        },
+        {
+          "word": "of",
+          "start": 93.316,
+          "end": 93.376,
+          "speaker": null,
+          "score": 0.432
+        },
+        {
+          "word": "Bluey",
+          "start": 93.396,
+          "end": 93.717,
+          "speaker": null,
+          "score": 0.427
+        },
+        {
+          "word": "is",
+          "start": 93.737,
+          "end": 93.777,
+          "speaker": null,
+          "score": 0.002
+        },
+        {
+          "word": "called",
+          "start": 93.797,
+          "end": 94.057,
+          "speaker": null,
+          "score": 0.553
+        },
+        {
+          "word": "Bedroom.",
+          "start": 94.197,
+          "end": 94.737,
+          "speaker": null,
+          "score": 0.899
+        }
+      ]
+    },
+    {
+      "start": 97.498,
+      "end": 97.979,
+      "speaker": null,
+      "text": "Bingo.",
+      "words": [
+        {
+          "word": "Bingo.",
+          "start": 97.498,
+          "end": 97.979,
+          "speaker": null,
+          "score": 0.648
+        }
+      ]
+    },
+    {
+      "start": 97.999,
+      "end": 100.56,
+      "speaker": null,
+      "text": "Can the watermelon rug go in my room?",
+      "words": [
+        {
+          "word": "Can",
+          "start": 97.999,
+          "end": 98.519,
+          "speaker": null,
+          "score": 0.767
+        },
+        {
+          "word": "the",
+          "start": 98.539,
+          "end": 98.619,
+          "speaker": null,
+          "score": 0.9
+        },
+        {
+          "word": "watermelon",
+          "start": 98.659,
+          "end": 99.299,
+          "speaker": null,
+          "score": 0.713
+        },
+        {
+          "word": "rug",
+          "start": 99.319,
+          "end": 99.519,
+          "speaker": null,
+          "score": 0.842
+        },
+        {
+          "word": "go",
+          "start": 99.559,
+          "end": 99.699,
+          "speaker": null,
+          "score": 0.72
+        },
+        {
+          "word": "in",
+          "start": 99.739,
+          "end": 99.839,
+          "speaker": null,
+          "score": 0.865
+        },
+        {
+          "word": "my",
+          "start": 99.899,
+          "end": 100.2,
+          "speaker": null,
+          "score": 0.992
+        },
+        {
+          "word": "room?",
+          "start": 100.26,
+          "end": 100.56,
+          "speaker": null,
+          "score": 0.86
+        }
+      ]
+    },
+    {
+      "start": 101.06,
+      "end": 101.78,
+      "speaker": null,
+      "text": "Um, okay.",
+      "words": [
+        {
+          "word": "Um,",
+          "start": 101.06,
+          "end": 101.46,
+          "speaker": null,
+          "score": 0.843
+        },
+        {
+          "word": "okay.",
+          "start": 101.48,
+          "end": 101.78,
+          "speaker": null,
+          "score": 0.553
+        }
+      ]
+    },
+    {
+      "start": 102.181,
+      "end": 104.161,
+      "speaker": null,
+      "text": "But can we have a rug race first?",
+      "words": [
+        {
+          "word": "But",
+          "start": 102.181,
+          "end": 102.401,
+          "speaker": null,
+          "score": 0.94
+        },
+        {
+          "word": "can",
+          "start": 102.481,
+          "end": 102.681,
+          "speaker": null,
+          "score": 0.525
+        },
+        {
+          "word": "we",
+          "start": 102.701,
+          "end": 102.781,
+          "speaker": null,
+          "score": 0.098
+        },
+        {
+          "word": "have",
+          "start": 102.801,
+          "end": 102.921,
+          "speaker": null,
+          "score": 0.209
+        },
+        {
+          "word": "a",
+          "start": 102.961,
+          "end": 103.021,
+          "speaker": null,
+          "score": 0.848
+        },
+        {
+          "word": "rug",
+          "start": 103.101,
+          "end": 103.321,
+          "speaker": null,
+          "score": 0.915
+        },
+        {
+          "word": "race",
+          "start": 103.401,
+          "end": 103.681,
+          "speaker": null,
+          "score": 0.904
+        },
+        {
+          "word": "first?",
+          "start": 103.781,
+          "end": 104.161,
+          "speaker": null,
+          "score": 0.832
+        }
+      ]
+    },
+    {
+      "start": 104.442,
+      "end": 105.462,
+      "speaker": null,
+      "text": "Yeah!",
+      "words": [
+        {
+          "word": "Yeah!",
+          "start": 104.442,
+          "end": 105.462,
+          "speaker": null,
+          "score": 0.841
+        }
+      ]
+    },
+    {
+      "start": 105.502,
+      "end": 105.922,
+      "speaker": null,
+      "text": "Race her go!",
+      "words": [
+        {
+          "word": "Race",
+          "start": 105.502,
+          "end": 105.662,
+          "speaker": null,
+          "score": 0.495
+        },
+        {
+          "word": "her",
+          "start": 105.702,
+          "end": 105.822,
+          "speaker": null,
+          "score": 0.333
+        },
+        {
+          "word": "go!",
+          "start": 105.842,
+          "end": 105.922,
+          "speaker": null,
+          "score": 0.502
+        }
+      ]
+    },
+    {
+      "start": 108.995,
+      "end": 112.256,
+      "speaker": null,
+      "text": "I'm in the lead, I'm in the lead!",
+      "words": [
+        {
+          "word": "I'm",
+          "start": 108.995,
+          "end": 109.295,
+          "speaker": null,
+          "score": 0.43
+        },
+        {
+          "word": "in",
+          "start": 109.355,
+          "end": 109.435,
+          "speaker": null,
+          "score": 0.767
+        },
+        {
+          "word": "the",
+          "start": 109.455,
+          "end": 109.555,
+          "speaker": null,
+          "score": 0.419
+        },
+        {
+          "word": "lead,",
+          "start": 109.595,
+          "end": 110.416,
+          "speaker": null,
+          "score": 0.781
+        },
+        {
+          "word": "I'm",
+          "start": 110.676,
+          "end": 110.856,
+          "speaker": null,
+          "score": 0.526
+        },
+        {
+          "word": "in",
+          "start": 111.056,
+          "end": 111.356,
+          "speaker": null,
+          "score": 0.692
+        },
+        {
+          "word": "the",
+          "start": 111.556,
+          "end": 111.656,
+          "speaker": null,
+          "score": 0.191
+        },
+        {
+          "word": "lead!",
+          "start": 111.736,
+          "end": 112.256,
+          "speaker": null,
+          "score": 0.615
+        }
+      ]
+    },
+    {
+      "start": 112.296,
+      "end": 112.576,
+      "speaker": null,
+      "text": "Change!",
+      "words": [
+        {
+          "word": "Change!",
+          "start": 112.296,
+          "end": 112.576,
+          "speaker": null,
+          "score": 0.305
+        }
+      ]
+    },
+    {
+      "start": 112.636,
+      "end": 113.697,
+      "speaker": null,
+      "text": "Ah, no!",
+      "words": [
+        {
+          "word": "Ah,",
+          "start": 112.636,
+          "end": 112.877,
+          "speaker": null,
+          "score": 0.573
+        },
+        {
+          "word": "no!",
+          "start": 113.017,
+          "end": 113.697,
+          "speaker": null,
+          "score": 0.792
+        }
+      ]
+    },
+    {
+      "start": 114.357,
+      "end": 116.058,
+      "speaker": null,
+      "text": "Okay, bed's in.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 114.357,
+          "end": 115.297,
+          "speaker": null,
+          "score": 0.612
+        },
+        {
+          "word": "bed's",
+          "start": 115.518,
+          "end": 115.798,
+          "speaker": null,
+          "score": 0.646
+        },
+        {
+          "word": "in.",
+          "start": 115.918,
+          "end": 116.058,
+          "speaker": null,
+          "score": 0.904
+        }
+      ]
+    },
+    {
+      "start": 116.318,
+      "end": 117.178,
+      "speaker": null,
+      "text": "Thanks, big fella.",
+      "words": [
+        {
+          "word": "Thanks,",
+          "start": 116.318,
+          "end": 116.578,
+          "speaker": null,
+          "score": 0.739
+        },
+        {
+          "word": "big",
+          "start": 116.618,
+          "end": 116.798,
+          "speaker": null,
+          "score": 0.914
+        },
+        {
+          "word": "fella.",
+          "start": 116.858,
+          "end": 117.178,
+          "speaker": null,
+          "score": 0.886
+        }
+      ]
+    },
+    {
+      "start": 117.398,
+      "end": 118.239,
+      "speaker": null,
+      "text": "Don't call me big fella.",
+      "words": [
+        {
+          "word": "Don't",
+          "start": 117.398,
+          "end": 117.578,
+          "speaker": null,
+          "score": 0.327
+        },
+        {
+          "word": "call",
+          "start": 117.618,
+          "end": 117.718,
+          "speaker": null,
+          "score": 0.269
+        },
+        {
+          "word": "me",
+          "start": 117.738,
+          "end": 117.858,
+          "speaker": null,
+          "score": 0.606
+        },
+        {
+          "word": "big",
+          "start": 117.878,
+          "end": 117.998,
+          "speaker": null,
+          "score": 0.608
+        },
+        {
+          "word": "fella.",
+          "start": 118.019,
+          "end": 118.239,
+          "speaker": null,
+          "score": 0.618
+        }
+      ]
+    },
+    {
+      "start": 118.479,
+      "end": 120.9,
+      "speaker": null,
+      "text": "Hey, big fella, can you move my bed?",
+      "words": [
+        {
+          "word": "Hey,",
+          "start": 118.479,
+          "end": 118.639,
+          "speaker": null,
+          "score": 0.547
+        },
+        {
+          "word": "big",
+          "start": 118.679,
+          "end": 118.879,
+          "speaker": null,
+          "score": 0.915
+        },
+        {
+          "word": "fella,",
+          "start": 118.939,
+          "end": 119.339,
+          "speaker": null,
+          "score": 0.888
+        },
+        {
+          "word": "can",
+          "start": 119.479,
+          "end": 119.659,
+          "speaker": null,
+          "score": 0.944
+        },
+        {
+          "word": "you",
+          "start": 119.719,
+          "end": 119.899,
+          "speaker": null,
+          "score": 0.801
+        },
+        {
+          "word": "move",
+          "start": 119.939,
+          "end": 120.199,
+          "speaker": null,
+          "score": 0.572
+        },
+        {
+          "word": "my",
+          "start": 120.279,
+          "end": 120.499,
+          "speaker": null,
+          "score": 0.902
+        },
+        {
+          "word": "bed?",
+          "start": 120.559,
+          "end": 120.9,
+          "speaker": null,
+          "score": 0.882
+        }
+      ]
+    },
+    {
+      "start": 121.36,
+      "end": 122.0,
+      "speaker": null,
+      "text": "Oh, man.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 121.36,
+          "end": 121.56,
+          "speaker": null,
+          "score": 0.664
+        },
+        {
+          "word": "man.",
+          "start": 121.62,
+          "end": 122.0,
+          "speaker": null,
+          "score": 0.905
+        }
+      ]
+    },
+    {
+      "start": 124.788,
+      "end": 125.128,
+      "speaker": null,
+      "text": "Dad.",
+      "words": [
+        {
+          "word": "Dad.",
+          "start": 124.788,
+          "end": 125.128,
+          "speaker": null,
+          "score": 0.724
+        }
+      ]
+    },
+    {
+      "start": 125.489,
+      "end": 126.189,
+      "speaker": null,
+      "text": "Thanks, Dad.",
+      "words": [
+        {
+          "word": "Thanks,",
+          "start": 125.489,
+          "end": 125.749,
+          "speaker": null,
+          "score": 0.484
+        },
+        {
+          "word": "Dad.",
+          "start": 125.829,
+          "end": 126.189,
+          "speaker": null,
+          "score": 0.886
+        }
+      ]
+    },
+    {
+      "start": 126.65,
+      "end": 129.072,
+      "speaker": null,
+      "text": "Hey, Bingo, you moved your bed to where mine was.",
+      "words": [
+        {
+          "word": "Hey,",
+          "start": 126.65,
+          "end": 126.93,
+          "speaker": null,
+          "score": 0.561
+        },
+        {
+          "word": "Bingo,",
+          "start": 127.01,
+          "end": 127.51,
+          "speaker": null,
+          "score": 0.743
+        },
+        {
+          "word": "you",
+          "start": 127.53,
+          "end": 127.671,
+          "speaker": null,
+          "score": 0.47
+        },
+        {
+          "word": "moved",
+          "start": 127.691,
+          "end": 127.831,
+          "speaker": null,
+          "score": 0.251
+        },
+        {
+          "word": "your",
+          "start": 127.851,
+          "end": 128.011,
+          "speaker": null,
+          "score": 0.615
+        },
+        {
+          "word": "bed",
+          "start": 128.031,
+          "end": 128.171,
+          "speaker": null,
+          "score": 0.705
+        },
+        {
+          "word": "to",
+          "start": 128.191,
+          "end": 128.291,
+          "speaker": null,
+          "score": 0.321
+        },
+        {
+          "word": "where",
+          "start": 128.311,
+          "end": 128.471,
+          "speaker": null,
+          "score": 0.672
+        },
+        {
+          "word": "mine",
+          "start": 128.531,
+          "end": 128.752,
+          "speaker": null,
+          "score": 0.911
+        },
+        {
+          "word": "was.",
+          "start": 128.812,
+          "end": 129.072,
+          "speaker": null,
+          "score": 0.926
+        }
+      ]
+    },
+    {
+      "start": 129.452,
+      "end": 130.753,
+      "speaker": null,
+      "text": "Yeah, is that OK?",
+      "words": [
+        {
+          "word": "Yeah,",
+          "start": 129.452,
+          "end": 129.833,
+          "speaker": null,
+          "score": 0.828
+        },
+        {
+          "word": "is",
+          "start": 130.033,
+          "end": 130.113,
+          "speaker": null,
+          "score": 0.862
+        },
+        {
+          "word": "that",
+          "start": 130.153,
+          "end": 130.313,
+          "speaker": null,
+          "score": 0.846
+        },
+        {
+          "word": "OK?",
+          "start": 130.373,
+          "end": 130.753,
+          "speaker": null,
+          "score": 0.736
+        }
+      ]
+    },
+    {
+      "start": 131.154,
+      "end": 131.854,
+      "speaker": null,
+      "text": "Sure, that's fine.",
+      "words": [
+        {
+          "word": "Sure,",
+          "start": 131.154,
+          "end": 131.374,
+          "speaker": null,
+          "score": 0.458
+        },
+        {
+          "word": "that's",
+          "start": 131.414,
+          "end": 131.554,
+          "speaker": null,
+          "score": 0.389
+        },
+        {
+          "word": "fine.",
+          "start": 131.614,
+          "end": 131.854,
+          "speaker": null,
+          "score": 0.732
+        }
+      ]
+    },
+    {
+      "start": 132.235,
+      "end": 134.216,
+      "speaker": null,
+      "text": "I did it so he can still watch Malcolm.",
+      "words": [
+        {
+          "word": "I",
+          "start": 132.235,
+          "end": 132.315,
+          "speaker": null,
+          "score": 0.989
+        },
+        {
+          "word": "did",
+          "start": 132.335,
+          "end": 132.515,
+          "speaker": null,
+          "score": 0.489
+        },
+        {
+          "word": "it",
+          "start": 132.575,
+          "end": 132.675,
+          "speaker": null,
+          "score": 0.448
+        },
+        {
+          "word": "so",
+          "start": 132.735,
+          "end": 132.895,
+          "speaker": null,
+          "score": 0.764
+        },
+        {
+          "word": "he",
+          "start": 132.975,
+          "end": 133.055,
+          "speaker": null,
+          "score": 0.989
+        },
+        {
+          "word": "can",
+          "start": 133.075,
+          "end": 133.135,
+          "speaker": null,
+          "score": 0.001
+        },
+        {
+          "word": "still",
+          "start": 133.155,
+          "end": 133.396,
+          "speaker": null,
+          "score": 0.819
+        },
+        {
+          "word": "watch",
+          "start": 133.436,
+          "end": 133.636,
+          "speaker": null,
+          "score": 0.358
+        },
+        {
+          "word": "Malcolm.",
+          "start": 133.676,
+          "end": 134.216,
+          "speaker": null,
+          "score": 0.596
+        }
+      ]
+    },
+    {
+      "start": 134.637,
+      "end": 135.638,
+      "speaker": null,
+      "text": "Oh, yeah, good one.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 134.637,
+          "end": 134.757,
+          "speaker": null,
+          "score": 0.806
+        },
+        {
+          "word": "yeah,",
+          "start": 134.817,
+          "end": 135.077,
+          "speaker": null,
+          "score": 0.501
+        },
+        {
+          "word": "good",
+          "start": 135.137,
+          "end": 135.337,
+          "speaker": null,
+          "score": 0.911
+        },
+        {
+          "word": "one.",
+          "start": 135.478,
+          "end": 135.638,
+          "speaker": null,
+          "score": 0.828
+        }
+      ]
+    },
+    {
+      "start": 136.178,
+      "end": 136.939,
+      "speaker": null,
+      "text": "What's he doing?",
+      "words": [
+        {
+          "word": "What's",
+          "start": 136.178,
+          "end": 136.398,
+          "speaker": null,
+          "score": 0.913
+        },
+        {
+          "word": "he",
+          "start": 136.438,
+          "end": 136.538,
+          "speaker": null,
+          "score": 0.664
+        },
+        {
+          "word": "doing?",
+          "start": 136.579,
+          "end": 136.939,
+          "speaker": null,
+          "score": 0.936
+        }
+      ]
+    },
+    {
+      "start": 137.539,
+      "end": 138.06,
+      "speaker": null,
+      "text": "Not much.",
+      "words": [
+        {
+          "word": "Not",
+          "start": 137.539,
+          "end": 137.7,
+          "speaker": null,
+          "score": 0.991
+        },
+        {
+          "word": "much.",
+          "start": 137.76,
+          "end": 138.06,
+          "speaker": null,
+          "score": 0.883
+        }
+      ]
+    },
+    {
+      "start": 138.46,
+      "end": 140.102,
+      "speaker": null,
+      "text": "Come on, Malcolm, do something.",
+      "words": [
+        {
+          "word": "Come",
+          "start": 138.46,
+          "end": 138.62,
+          "speaker": null,
+          "score": 0.538
+        },
+        {
+          "word": "on,",
+          "start": 138.7,
+          "end": 138.8,
+          "speaker": null,
+          "score": 0.384
+        },
+        {
+          "word": "Malcolm,",
+          "start": 138.821,
+          "end": 139.301,
+          "speaker": null,
+          "score": 0.715
+        },
+        {
+          "word": "do",
+          "start": 139.401,
+          "end": 139.561,
+          "speaker": null,
+          "score": 0.958
+        },
+        {
+          "word": "something.",
+          "start": 139.641,
+          "end": 140.102,
+          "speaker": null,
+          "score": 0.883
+        }
+      ]
+    },
+    {
+      "start": 142.332,
+      "end": 144.013,
+      "speaker": null,
+      "text": "Oh, he had us.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 142.332,
+          "end": 142.672,
+          "speaker": null,
+          "score": 0.705
+        },
+        {
+          "word": "he",
+          "start": 142.732,
+          "end": 142.772,
+          "speaker": null,
+          "score": 0.066
+        },
+        {
+          "word": "had",
+          "start": 142.792,
+          "end": 142.932,
+          "speaker": null,
+          "score": 0.513
+        },
+        {
+          "word": "us.",
+          "start": 143.032,
+          "end": 144.013,
+          "speaker": null,
+          "score": 0.842
+        }
+      ]
+    },
+    {
+      "start": 144.053,
+      "end": 146.254,
+      "speaker": null,
+      "text": "Okay, these teddies are all mine.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 144.053,
+          "end": 144.273,
+          "speaker": null,
+          "score": 0.334
+        },
+        {
+          "word": "these",
+          "start": 144.693,
+          "end": 144.993,
+          "speaker": null,
+          "score": 0.722
+        },
+        {
+          "word": "teddies",
+          "start": 145.033,
+          "end": 145.353,
+          "speaker": null,
+          "score": 0.665
+        },
+        {
+          "word": "are",
+          "start": 145.373,
+          "end": 145.433,
+          "speaker": null,
+          "score": 0.001
+        },
+        {
+          "word": "all",
+          "start": 145.533,
+          "end": 145.693,
+          "speaker": null,
+          "score": 0.518
+        },
+        {
+          "word": "mine.",
+          "start": 145.753,
+          "end": 146.254,
+          "speaker": null,
+          "score": 0.928
+        }
+      ]
+    },
+    {
+      "start": 146.594,
+      "end": 147.994,
+      "speaker": null,
+      "text": "And these are all mine.",
+      "words": [
+        {
+          "word": "And",
+          "start": 146.594,
+          "end": 146.714,
+          "speaker": null,
+          "score": 0.884
+        },
+        {
+          "word": "these",
+          "start": 146.754,
+          "end": 146.994,
+          "speaker": null,
+          "score": 0.79
+        },
+        {
+          "word": "are",
+          "start": 147.094,
+          "end": 147.194,
+          "speaker": null,
+          "score": 0.273
+        },
+        {
+          "word": "all",
+          "start": 147.314,
+          "end": 147.454,
+          "speaker": null,
+          "score": 0.575
+        },
+        {
+          "word": "mine.",
+          "start": 147.554,
+          "end": 147.994,
+          "speaker": null,
+          "score": 0.874
+        }
+      ]
+    },
+    {
+      "start": 148.534,
+      "end": 151.536,
+      "speaker": null,
+      "text": "Yes, now, what about Gloria?",
+      "words": [
+        {
+          "word": "Yes,",
+          "start": 148.534,
+          "end": 148.855,
+          "speaker": null,
+          "score": 0.838
+        },
+        {
+          "word": "now,",
+          "start": 149.075,
+          "end": 149.435,
+          "speaker": null,
+          "score": 0.968
+        },
+        {
+          "word": "what",
+          "start": 149.935,
+          "end": 150.195,
+          "speaker": null,
+          "score": 0.858
+        },
+        {
+          "word": "about",
+          "start": 150.355,
+          "end": 150.735,
+          "speaker": null,
+          "score": 0.899
+        },
+        {
+          "word": "Gloria?",
+          "start": 150.875,
+          "end": 151.536,
+          "speaker": null,
+          "score": 0.846
+        }
+      ]
+    },
+    {
+      "start": 151.896,
+      "end": 154.117,
+      "speaker": null,
+      "text": "Yes, what about Gloria?",
+      "words": [
+        {
+          "word": "Yes,",
+          "start": 151.896,
+          "end": 152.276,
+          "speaker": null,
+          "score": 0.881
+        },
+        {
+          "word": "what",
+          "start": 152.456,
+          "end": 152.676,
+          "speaker": null,
+          "score": 0.869
+        },
+        {
+          "word": "about",
+          "start": 152.716,
+          "end": 153.336,
+          "speaker": null,
+          "score": 0.618
+        },
+        {
+          "word": "Gloria?",
+          "start": 153.456,
+          "end": 154.117,
+          "speaker": null,
+          "score": 0.929
+        }
+      ]
+    },
+    {
+      "start": 154.637,
+      "end": 157.698,
+      "speaker": null,
+      "text": "She was a Christmas present to me from Grandad.",
+      "words": [
+        {
+          "word": "She",
+          "start": 154.637,
+          "end": 154.897,
+          "speaker": null,
+          "score": 0.795
+        },
+        {
+          "word": "was",
+          "start": 154.957,
+          "end": 155.137,
+          "speaker": null,
+          "score": 0.783
+        },
+        {
+          "word": "a",
+          "start": 155.177,
+          "end": 155.217,
+          "speaker": null,
+          "score": 0.495
+        },
+        {
+          "word": "Christmas",
+          "start": 155.257,
+          "end": 155.657,
+          "speaker": null,
+          "score": 0.794
+        },
+        {
+          "word": "present",
+          "start": 155.717,
+          "end": 156.097,
+          "speaker": null,
+          "score": 0.863
+        },
+        {
+          "word": "to",
+          "start": 156.117,
+          "end": 156.237,
+          "speaker": null,
+          "score": 0.759
+        },
+        {
+          "word": "me",
+          "start": 156.337,
+          "end": 156.638,
+          "speaker": null,
+          "score": 0.861
+        },
+        {
+          "word": "from",
+          "start": 156.778,
+          "end": 156.938,
+          "speaker": null,
+          "score": 0.895
+        },
+        {
+          "word": "Grandad.",
+          "start": 157.078,
+          "end": 157.698,
+          "speaker": null,
+          "score": 0.781
+        }
+      ]
+    },
+    {
+      "start": 158.118,
+      "end": 161.179,
+      "speaker": null,
+      "text": "But you didn't get a Christmas present from Grandad.",
+      "words": [
+        {
+          "word": "But",
+          "start": 158.118,
+          "end": 158.578,
+          "speaker": null,
+          "score": 0.834
+        },
+        {
+          "word": "you",
+          "start": 158.918,
+          "end": 159.058,
+          "speaker": null,
+          "score": 0.786
+        },
+        {
+          "word": "didn't",
+          "start": 159.078,
+          "end": 159.299,
+          "speaker": null,
+          "score": 0.844
+        },
+        {
+          "word": "get",
+          "start": 159.439,
+          "end": 159.639,
+          "speaker": null,
+          "score": 0.89
+        },
+        {
+          "word": "a",
+          "start": 159.679,
+          "end": 159.699,
+          "speaker": null,
+          "score": 0.981
+        },
+        {
+          "word": "Christmas",
+          "start": 159.759,
+          "end": 160.139,
+          "speaker": null,
+          "score": 0.868
+        },
+        {
+          "word": "present",
+          "start": 160.159,
+          "end": 160.479,
+          "speaker": null,
+          "score": 0.922
+        },
+        {
+          "word": "from",
+          "start": 160.499,
+          "end": 160.659,
+          "speaker": null,
+          "score": 0.822
+        },
+        {
+          "word": "Grandad.",
+          "start": 160.699,
+          "end": 161.179,
+          "speaker": null,
+          "score": 0.806
+        }
+      ]
+    },
+    {
+      "start": 161.319,
+      "end": 162.86,
+      "speaker": null,
+      "text": "Because he forgot I was born.",
+      "words": [
+        {
+          "word": "Because",
+          "start": 161.319,
+          "end": 161.579,
+          "speaker": null,
+          "score": 0.791
+        },
+        {
+          "word": "he",
+          "start": 161.619,
+          "end": 161.74,
+          "speaker": null,
+          "score": 0.885
+        },
+        {
+          "word": "forgot",
+          "start": 161.78,
+          "end": 162.2,
+          "speaker": null,
+          "score": 0.94
+        },
+        {
+          "word": "I",
+          "start": 162.22,
+          "end": 162.26,
+          "speaker": null,
+          "score": 0.436
+        },
+        {
+          "word": "was",
+          "start": 162.32,
+          "end": 162.44,
+          "speaker": null,
+          "score": 0.812
+        },
+        {
+          "word": "born.",
+          "start": 162.54,
+          "end": 162.86,
+          "speaker": null,
+          "score": 0.913
+        }
+      ]
+    },
+    {
+      "start": 163.18,
+      "end": 164.641,
+      "speaker": null,
+      "text": "Yes, he forgot you were born.",
+      "words": [
+        {
+          "word": "Yes,",
+          "start": 163.18,
+          "end": 163.48,
+          "speaker": null,
+          "score": 0.876
+        },
+        {
+          "word": "he",
+          "start": 163.54,
+          "end": 163.64,
+          "speaker": null,
+          "score": 0.993
+        },
+        {
+          "word": "forgot",
+          "start": 163.68,
+          "end": 163.96,
+          "speaker": null,
+          "score": 0.944
+        },
+        {
+          "word": "you",
+          "start": 164.0,
+          "end": 164.08,
+          "speaker": null,
+          "score": 0.942
+        },
+        {
+          "word": "were",
+          "start": 164.12,
+          "end": 164.26,
+          "speaker": null,
+          "score": 0.949
+        },
+        {
+          "word": "born.",
+          "start": 164.3,
+          "end": 164.641,
+          "speaker": null,
+          "score": 0.894
+        }
+      ]
+    },
+    {
+      "start": 165.101,
+      "end": 167.922,
+      "speaker": null,
+      "text": "So you said, it's okay, Bingo.",
+      "words": [
+        {
+          "word": "So",
+          "start": 165.101,
+          "end": 165.381,
+          "speaker": null,
+          "score": 0.847
+        },
+        {
+          "word": "you",
+          "start": 165.561,
+          "end": 165.841,
+          "speaker": null,
+          "score": 0.861
+        },
+        {
+          "word": "said,",
+          "start": 165.981,
+          "end": 166.441,
+          "speaker": null,
+          "score": 0.9
+        },
+        {
+          "word": "it's",
+          "start": 166.821,
+          "end": 166.982,
+          "speaker": null,
+          "score": 0.871
+        },
+        {
+          "word": "okay,",
+          "start": 167.082,
+          "end": 167.442,
+          "speaker": null,
+          "score": 0.453
+        },
+        {
+          "word": "Bingo.",
+          "start": 167.482,
+          "end": 167.922,
+          "speaker": null,
+          "score": 0.824
+        }
+      ]
+    },
+    {
+      "start": 168.262,
+      "end": 169.543,
+      "speaker": null,
+      "text": "She can be both of ours.",
+      "words": [
+        {
+          "word": "She",
+          "start": 168.262,
+          "end": 168.442,
+          "speaker": null,
+          "score": 0.862
+        },
+        {
+          "word": "can",
+          "start": 168.462,
+          "end": 168.642,
+          "speaker": null,
+          "score": 0.722
+        },
+        {
+          "word": "be",
+          "start": 168.662,
+          "end": 168.782,
+          "speaker": null,
+          "score": 0.586
+        },
+        {
+          "word": "both",
+          "start": 168.822,
+          "end": 169.042,
+          "speaker": null,
+          "score": 0.572
+        },
+        {
+          "word": "of",
+          "start": 169.122,
+          "end": 169.182,
+          "speaker": null,
+          "score": 0.399
+        },
+        {
+          "word": "ours.",
+          "start": 169.242,
+          "end": 169.543,
+          "speaker": null,
+          "score": 0.807
+        }
+      ]
+    },
+    {
+      "start": 169.803,
+      "end": 170.663,
+      "speaker": null,
+      "text": "Yes, that's right.",
+      "words": [
+        {
+          "word": "Yes,",
+          "start": 169.803,
+          "end": 170.043,
+          "speaker": null,
+          "score": 0.967
+        },
+        {
+          "word": "that's",
+          "start": 170.123,
+          "end": 170.363,
+          "speaker": null,
+          "score": 0.886
+        },
+        {
+          "word": "right.",
+          "start": 170.423,
+          "end": 170.663,
+          "speaker": null,
+          "score": 0.95
+        }
+      ]
+    },
+    {
+      "start": 171.083,
+      "end": 173.345,
+      "speaker": null,
+      "text": "So whose room should she go in?",
+      "words": [
+        {
+          "word": "So",
+          "start": 171.083,
+          "end": 171.643,
+          "speaker": null,
+          "score": 0.898
+        },
+        {
+          "word": "whose",
+          "start": 171.884,
+          "end": 172.164,
+          "speaker": null,
+          "score": 0.482
+        },
+        {
+          "word": "room",
+          "start": 172.184,
+          "end": 172.404,
+          "speaker": null,
+          "score": 0.27
+        },
+        {
+          "word": "should",
+          "start": 172.464,
+          "end": 172.664,
+          "speaker": null,
+          "score": 0.883
+        },
+        {
+          "word": "she",
+          "start": 172.704,
+          "end": 172.864,
+          "speaker": null,
+          "score": 0.793
+        },
+        {
+          "word": "go",
+          "start": 172.904,
+          "end": 173.104,
+          "speaker": null,
+          "score": 0.93
+        },
+        {
+          "word": "in?",
+          "start": 173.224,
+          "end": 173.345,
+          "speaker": null,
+          "score": 0.94
+        }
+      ]
+    },
+    {
+      "start": 173.785,
+      "end": 175.666,
+      "speaker": null,
+      "text": "Hmm, she can go to yours.",
+      "words": [
+        {
+          "word": "Hmm,",
+          "start": 173.785,
+          "end": 174.185,
+          "speaker": null,
+          "score": 0.603
+        },
+        {
+          "word": "she",
+          "start": 174.825,
+          "end": 174.925,
+          "speaker": null,
+          "score": 0.292
+        },
+        {
+          "word": "can",
+          "start": 174.945,
+          "end": 175.066,
+          "speaker": null,
+          "score": 0.227
+        },
+        {
+          "word": "go",
+          "start": 175.086,
+          "end": 175.226,
+          "speaker": null,
+          "score": 0.643
+        },
+        {
+          "word": "to",
+          "start": 175.246,
+          "end": 175.326,
+          "speaker": null,
+          "score": 0.59
+        },
+        {
+          "word": "yours.",
+          "start": 175.346,
+          "end": 175.666,
+          "speaker": null,
+          "score": 0.854
+        }
+      ]
+    },
+    {
+      "start": 176.086,
+      "end": 176.847,
+      "speaker": null,
+      "text": "Thanks, Bluey.",
+      "words": [
+        {
+          "word": "Thanks,",
+          "start": 176.086,
+          "end": 176.406,
+          "speaker": null,
+          "score": 0.499
+        },
+        {
+          "word": "Bluey.",
+          "start": 176.426,
+          "end": 176.847,
+          "speaker": null,
+          "score": 0.681
+        }
+      ]
+    },
+    {
+      "start": 177.387,
+      "end": 179.888,
+      "speaker": null,
+      "text": "But how about she sleeps over at yours tonight?",
+      "words": [
+        {
+          "word": "But",
+          "start": 177.387,
+          "end": 177.527,
+          "speaker": null,
+          "score": 0.477
+        },
+        {
+          "word": "how",
+          "start": 177.567,
+          "end": 177.727,
+          "speaker": null,
+          "score": 0.633
+        },
+        {
+          "word": "about",
+          "start": 177.747,
+          "end": 178.007,
+          "speaker": null,
+          "score": 0.769
+        },
+        {
+          "word": "she",
+          "start": 178.027,
+          "end": 178.187,
+          "speaker": null,
+          "score": 0.736
+        },
+        {
+          "word": "sleeps",
+          "start": 178.207,
+          "end": 178.508,
+          "speaker": null,
+          "score": 0.668
+        },
+        {
+          "word": "over",
+          "start": 178.608,
+          "end": 178.788,
+          "speaker": null,
+          "score": 0.822
+        },
+        {
+          "word": "at",
+          "start": 178.848,
+          "end": 178.928,
+          "speaker": null,
+          "score": 0.336
+        },
+        {
+          "word": "yours",
+          "start": 178.988,
+          "end": 179.288,
+          "speaker": null,
+          "score": 0.808
+        },
+        {
+          "word": "tonight?",
+          "start": 179.428,
+          "end": 179.888,
+          "speaker": null,
+          "score": 0.52
+        }
+      ]
+    },
+    {
+      "start": 180.289,
+      "end": 181.029,
+      "speaker": null,
+      "text": "Oh, okay.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 180.289,
+          "end": 180.409,
+          "speaker": null,
+          "score": 0.478
+        },
+        {
+          "word": "okay.",
+          "start": 180.449,
+          "end": 181.029,
+          "speaker": null,
+          "score": 0.798
+        }
+      ]
+    },
+    {
+      "start": 182.01,
+      "end": 184.531,
+      "speaker": null,
+      "text": "Bluey!",
+      "words": [
+        {
+          "word": "Bluey!",
+          "start": 182.01,
+          "end": 184.531,
+          "speaker": null,
+          "score": 0.828
+        }
+      ]
+    },
+    {
+      "start": 185.912,
+      "end": 187.293,
+      "speaker": null,
+      "text": "Who keeps Lampy?",
+      "words": [
+        {
+          "word": "Who",
+          "start": 185.912,
+          "end": 186.112,
+          "speaker": null,
+          "score": 0.876
+        },
+        {
+          "word": "keeps",
+          "start": 186.152,
+          "end": 186.512,
+          "speaker": null,
+          "score": 0.335
+        },
+        {
+          "word": "Lampy?",
+          "start": 186.592,
+          "end": 187.293,
+          "speaker": null,
+          "score": 0.897
+        }
+      ]
+    },
+    {
+      "start": 187.853,
+      "end": 189.774,
+      "speaker": null,
+      "text": "Oh, um, you can keep her.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 187.853,
+          "end": 188.033,
+          "speaker": null,
+          "score": 0.628
+        },
+        {
+          "word": "um,",
+          "start": 188.414,
+          "end": 188.614,
+          "speaker": null,
+          "score": 0.853
+        },
+        {
+          "word": "you",
+          "start": 189.054,
+          "end": 189.194,
+          "speaker": null,
+          "score": 0.883
+        },
+        {
+          "word": "can",
+          "start": 189.214,
+          "end": 189.354,
+          "speaker": null,
+          "score": 0.969
+        },
+        {
+          "word": "keep",
+          "start": 189.374,
+          "end": 189.574,
+          "speaker": null,
+          "score": 0.906
+        },
+        {
+          "word": "her.",
+          "start": 189.614,
+          "end": 189.774,
+          "speaker": null,
+          "score": 0.655
+        }
+      ]
+    },
+    {
+      "start": 190.275,
+      "end": 191.255,
+      "speaker": null,
+      "text": "No, it's okay.",
+      "words": [
+        {
+          "word": "No,",
+          "start": 190.275,
+          "end": 190.495,
+          "speaker": null,
+          "score": 0.563
+        },
+        {
+          "word": "it's",
+          "start": 190.535,
+          "end": 190.695,
+          "speaker": null,
+          "score": 0.168
+        },
+        {
+          "word": "okay.",
+          "start": 190.775,
+          "end": 191.255,
+          "speaker": null,
+          "score": 0.793
+        }
+      ]
+    },
+    {
+      "start": 191.275,
+      "end": 192.216,
+      "speaker": null,
+      "text": "You take Lampy.",
+      "words": [
+        {
+          "word": "You",
+          "start": 191.275,
+          "end": 191.495,
+          "speaker": null,
+          "score": 0.868
+        },
+        {
+          "word": "take",
+          "start": 191.515,
+          "end": 191.716,
+          "speaker": null,
+          "score": 0.724
+        },
+        {
+          "word": "Lampy.",
+          "start": 191.756,
+          "end": 192.216,
+          "speaker": null,
+          "score": 0.895
+        }
+      ]
+    },
+    {
+      "start": 192.516,
+      "end": 192.896,
+      "speaker": null,
+      "text": "Thanks.",
+      "words": [
+        {
+          "word": "Thanks.",
+          "start": 192.516,
+          "end": 192.896,
+          "speaker": null,
+          "score": 0.398
+        }
+      ]
+    },
+    {
+      "start": 193.296,
+      "end": 195.178,
+      "speaker": null,
+      "text": "But can we play a sleep-awake?",
+      "words": [
+        {
+          "word": "But",
+          "start": 193.296,
+          "end": 193.497,
+          "speaker": null,
+          "score": 0.83
+        },
+        {
+          "word": "can",
+          "start": 193.597,
+          "end": 193.737,
+          "speaker": null,
+          "score": 0.452
+        },
+        {
+          "word": "we",
+          "start": 193.757,
+          "end": 193.877,
+          "speaker": null,
+          "score": 0.442
+        },
+        {
+          "word": "play",
+          "start": 193.917,
+          "end": 194.217,
+          "speaker": null,
+          "score": 0.554
+        },
+        {
+          "word": "a",
+          "start": 194.317,
+          "end": 194.417,
+          "speaker": null,
+          "score": 0.871
+        },
+        {
+          "word": "sleep-awake?",
+          "start": 194.477,
+          "end": 195.178,
+          "speaker": null,
+          "score": 0.915
+        }
+      ]
+    },
+    {
+      "start": 195.558,
+      "end": 196.118,
+      "speaker": null,
+      "text": "Oh, okay.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 195.558,
+          "end": 195.638,
+          "speaker": null,
+          "score": 0.274
+        },
+        {
+          "word": "okay.",
+          "start": 195.698,
+          "end": 196.118,
+          "speaker": null,
+          "score": 0.736
+        }
+      ]
+    },
+    {
+      "start": 196.638,
+      "end": 197.299,
+      "speaker": null,
+      "text": "Uh, sleep.",
+      "words": [
+        {
+          "word": "Uh,",
+          "start": 196.638,
+          "end": 196.959,
+          "speaker": null,
+          "score": 0.703
+        },
+        {
+          "word": "sleep.",
+          "start": 196.979,
+          "end": 197.299,
+          "speaker": null,
+          "score": 0.653
+        }
+      ]
+    },
+    {
+      "start": 200.219,
+      "end": 200.56,
+      "speaker": null,
+      "text": "I sleep.",
+      "words": [
+        {
+          "word": "I",
+          "start": 200.219,
+          "end": 200.299,
+          "speaker": null,
+          "score": 0.738
+        },
+        {
+          "word": "sleep.",
+          "start": 200.339,
+          "end": 200.56,
+          "speaker": null,
+          "score": 0.424
+        }
+      ]
+    },
+    {
+      "start": 201.302,
+      "end": 202.305,
+      "speaker": null,
+      "text": "Oh wait.",
+      "words": [
+        {
+          "word": "Oh",
+          "start": 201.302,
+          "end": 201.744,
+          "speaker": null,
+          "score": 0.796
+        },
+        {
+          "word": "wait.",
+          "start": 201.824,
+          "end": 202.305,
+          "speaker": null,
+          "score": 0.517
+        }
+      ]
+    },
+    {
+      "start": 202.907,
+      "end": 203.449,
+      "speaker": null,
+      "text": "I sleep.",
+      "words": [
+        {
+          "word": "I",
+          "start": 202.907,
+          "end": 202.967,
+          "speaker": null,
+          "score": 0.502
+        },
+        {
+          "word": "sleep.",
+          "start": 202.987,
+          "end": 203.449,
+          "speaker": null,
+          "score": 0.421
+        }
+      ]
+    },
+    {
+      "start": 203.469,
+      "end": 203.77,
+      "speaker": null,
+      "text": "Oh wait.",
+      "words": [
+        {
+          "word": "Oh",
+          "start": 203.469,
+          "end": 203.509,
+          "speaker": null,
+          "score": 0.005
+        },
+        {
+          "word": "wait.",
+          "start": 203.609,
+          "end": 203.77,
+          "speaker": null,
+          "score": 0.446
+        }
+      ]
+    },
+    {
+      "start": 203.79,
+      "end": 203.99,
+      "speaker": null,
+      "text": "I sleep.",
+      "words": [
+        {
+          "word": "I",
+          "start": 203.79,
+          "end": 203.81,
+          "speaker": null,
+          "score": 0.006
+        },
+        {
+          "word": "sleep.",
+          "start": 203.83,
+          "end": 203.99,
+          "speaker": null,
+          "score": 0.167
+        }
+      ]
+    },
+    {
+      "start": 204.03,
+      "end": 204.291,
+      "speaker": null,
+      "text": "I sleep.",
+      "words": [
+        {
+          "word": "I",
+          "start": 204.03,
+          "end": 204.111,
+          "speaker": null,
+          "score": 0.526
+        },
+        {
+          "word": "sleep.",
+          "start": 204.131,
+          "end": 204.291,
+          "speaker": null,
+          "score": 0.221
+        }
+      ]
+    },
+    {
+      "start": 214.038,
+      "end": 215.379,
+      "speaker": null,
+      "text": "Okay, kids, into bed.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 214.038,
+          "end": 214.358,
+          "speaker": null,
+          "score": 0.552
+        },
+        {
+          "word": "kids,",
+          "start": 214.398,
+          "end": 214.719,
+          "speaker": null,
+          "score": 0.718
+        },
+        {
+          "word": "into",
+          "start": 214.899,
+          "end": 215.079,
+          "speaker": null,
+          "score": 0.686
+        },
+        {
+          "word": "bed.",
+          "start": 215.119,
+          "end": 215.379,
+          "speaker": null,
+          "score": 0.765
+        }
+      ]
+    },
+    {
+      "start": 215.419,
+      "end": 215.82,
+      "speaker": null,
+      "text": "Come on.",
+      "words": [
+        {
+          "word": "Come",
+          "start": 215.419,
+          "end": 215.599,
+          "speaker": null,
+          "score": 0.604
+        },
+        {
+          "word": "on.",
+          "start": 215.68,
+          "end": 215.82,
+          "speaker": null,
+          "score": 0.704
+        }
+      ]
+    },
+    {
+      "start": 216.04,
+      "end": 217.421,
+      "speaker": null,
+      "text": "Big D's ready for knock-off.",
+      "words": [
+        {
+          "word": "Big",
+          "start": 216.04,
+          "end": 216.24,
+          "speaker": null,
+          "score": 0.889
+        },
+        {
+          "word": "D's",
+          "start": 216.26,
+          "end": 216.56,
+          "speaker": null,
+          "score": 0.592
+        },
+        {
+          "word": "ready",
+          "start": 216.62,
+          "end": 216.821,
+          "speaker": null,
+          "score": 0.972
+        },
+        {
+          "word": "for",
+          "start": 216.861,
+          "end": 216.961,
+          "speaker": null,
+          "score": 0.959
+        },
+        {
+          "word": "knock-off.",
+          "start": 217.001,
+          "end": 217.421,
+          "speaker": null,
+          "score": 0.815
+        }
+      ]
+    },
+    {
+      "start": 217.721,
+      "end": 219.143,
+      "speaker": null,
+      "text": "Hey, hey, hey, where are you going?",
+      "words": [
+        {
+          "word": "Hey,",
+          "start": 217.721,
+          "end": 217.801,
+          "speaker": null,
+          "score": 0.228
+        },
+        {
+          "word": "hey,",
+          "start": 217.821,
+          "end": 217.962,
+          "speaker": null,
+          "score": 0.23
+        },
+        {
+          "word": "hey,",
+          "start": 218.002,
+          "end": 218.142,
+          "speaker": null,
+          "score": 0.416
+        },
+        {
+          "word": "where",
+          "start": 218.182,
+          "end": 218.362,
+          "speaker": null,
+          "score": 0.371
+        },
+        {
+          "word": "are",
+          "start": 218.462,
+          "end": 218.602,
+          "speaker": null,
+          "score": 0.603
+        },
+        {
+          "word": "you",
+          "start": 218.642,
+          "end": 218.782,
+          "speaker": null,
+          "score": 0.953
+        },
+        {
+          "word": "going?",
+          "start": 218.822,
+          "end": 219.143,
+          "speaker": null,
+          "score": 0.871
+        }
+      ]
+    },
+    {
+      "start": 219.383,
+      "end": 220.304,
+      "speaker": null,
+      "text": "Oh, yeah, I forgot.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 219.383,
+          "end": 219.523,
+          "speaker": null,
+          "score": 0.851
+        },
+        {
+          "word": "yeah,",
+          "start": 219.563,
+          "end": 219.803,
+          "speaker": null,
+          "score": 0.718
+        },
+        {
+          "word": "I",
+          "start": 219.823,
+          "end": 219.903,
+          "speaker": null,
+          "score": 0.961
+        },
+        {
+          "word": "forgot.",
+          "start": 219.943,
+          "end": 220.304,
+          "speaker": null,
+          "score": 0.935
+        }
+      ]
+    },
+    {
+      "start": 221.505,
+      "end": 222.125,
+      "speaker": null,
+      "text": "Night, Bluey.",
+      "words": [
+        {
+          "word": "Night,",
+          "start": 221.505,
+          "end": 221.725,
+          "speaker": null,
+          "score": 0.294
+        },
+        {
+          "word": "Bluey.",
+          "start": 221.745,
+          "end": 222.125,
+          "speaker": null,
+          "score": 0.678
+        }
+      ]
+    },
+    {
+      "start": 222.406,
+      "end": 223.086,
+      "speaker": null,
+      "text": "Night, Bingo.",
+      "words": [
+        {
+          "word": "Night,",
+          "start": 222.406,
+          "end": 222.586,
+          "speaker": null,
+          "score": 0.449
+        },
+        {
+          "word": "Bingo.",
+          "start": 222.606,
+          "end": 223.086,
+          "speaker": null,
+          "score": 0.758
+        }
+      ]
+    },
+    {
+      "start": 223.947,
+      "end": 224.688,
+      "speaker": null,
+      "text": "Sleep tight.",
+      "words": [
+        {
+          "word": "Sleep",
+          "start": 223.947,
+          "end": 224.247,
+          "speaker": null,
+          "score": 0.604
+        },
+        {
+          "word": "tight.",
+          "start": 224.287,
+          "end": 224.688,
+          "speaker": null,
+          "score": 0.528
+        }
+      ]
+    },
+    {
+      "start": 225.008,
+      "end": 225.488,
+      "speaker": null,
+      "text": "You too.",
+      "words": [
+        {
+          "word": "You",
+          "start": 225.008,
+          "end": 225.168,
+          "speaker": null,
+          "score": 0.844
+        },
+        {
+          "word": "too.",
+          "start": 225.208,
+          "end": 225.488,
+          "speaker": null,
+          "score": 0.678
+        }
+      ]
+    },
+    {
+      "start": 225.829,
+      "end": 227.37,
+      "speaker": null,
+      "text": "Don't let the bed bugs bite.",
+      "words": [
+        {
+          "word": "Don't",
+          "start": 225.829,
+          "end": 226.029,
+          "speaker": null,
+          "score": 0.499
+        },
+        {
+          "word": "let",
+          "start": 226.049,
+          "end": 226.169,
+          "speaker": null,
+          "score": 0.5
+        },
+        {
+          "word": "the",
+          "start": 226.189,
+          "end": 226.309,
+          "speaker": null,
+          "score": 0.341
+        },
+        {
+          "word": "bed",
+          "start": 226.369,
+          "end": 226.569,
+          "speaker": null,
+          "score": 0.723
+        },
+        {
+          "word": "bugs",
+          "start": 226.609,
+          "end": 226.87,
+          "speaker": null,
+          "score": 0.767
+        },
+        {
+          "word": "bite.",
+          "start": 227.03,
+          "end": 227.37,
+          "speaker": null,
+          "score": 0.623
+        }
+      ]
+    },
+    {
+      "start": 227.73,
+      "end": 229.212,
+      "speaker": null,
+      "text": "Take care of Gloria.",
+      "words": [
+        {
+          "word": "Take",
+          "start": 227.73,
+          "end": 227.991,
+          "speaker": null,
+          "score": 0.759
+        },
+        {
+          "word": "care",
+          "start": 228.031,
+          "end": 228.231,
+          "speaker": null,
+          "score": 0.28
+        },
+        {
+          "word": "of",
+          "start": 228.291,
+          "end": 228.391,
+          "speaker": null,
+          "score": 0.189
+        },
+        {
+          "word": "Gloria.",
+          "start": 228.471,
+          "end": 229.212,
+          "speaker": null,
+          "score": 0.894
+        }
+      ]
+    },
+    {
+      "start": 229.552,
+      "end": 230.333,
+      "speaker": null,
+      "text": "And Lampy.",
+      "words": [
+        {
+          "word": "And",
+          "start": 229.552,
+          "end": 229.692,
+          "speaker": null,
+          "score": 0.692
+        },
+        {
+          "word": "Lampy.",
+          "start": 229.732,
+          "end": 230.333,
+          "speaker": null,
+          "score": 0.715
+        }
+      ]
+    },
+    {
+      "start": 230.453,
+      "end": 231.153,
+      "speaker": null,
+      "text": "Yes, I will.",
+      "words": [
+        {
+          "word": "Yes,",
+          "start": 230.453,
+          "end": 230.713,
+          "speaker": null,
+          "score": 0.612
+        },
+        {
+          "word": "I",
+          "start": 230.813,
+          "end": 230.893,
+          "speaker": null,
+          "score": 0.767
+        },
+        {
+          "word": "will.",
+          "start": 230.933,
+          "end": 231.153,
+          "speaker": null,
+          "score": 0.952
+        }
+      ]
+    },
+    {
+      "start": 231.454,
+      "end": 232.675,
+      "speaker": null,
+      "text": "All right, come on, come on.",
+      "words": [
+        {
+          "word": "All",
+          "start": 231.454,
+          "end": 231.574,
+          "speaker": null,
+          "score": 0.953
+        },
+        {
+          "word": "right,",
+          "start": 231.614,
+          "end": 231.834,
+          "speaker": null,
+          "score": 0.842
+        },
+        {
+          "word": "come",
+          "start": 231.874,
+          "end": 232.054,
+          "speaker": null,
+          "score": 0.726
+        },
+        {
+          "word": "on,",
+          "start": 232.114,
+          "end": 232.274,
+          "speaker": null,
+          "score": 0.855
+        },
+        {
+          "word": "come",
+          "start": 232.294,
+          "end": 232.475,
+          "speaker": null,
+          "score": 0.783
+        },
+        {
+          "word": "on.",
+          "start": 232.575,
+          "end": 232.675,
+          "speaker": null,
+          "score": 0.969
+        }
+      ]
+    },
+    {
+      "start": 235.062,
+      "end": 236.022,
+      "speaker": null,
+      "text": "You all set, Louie?",
+      "words": [
+        {
+          "word": "You",
+          "start": 235.062,
+          "end": 235.162,
+          "speaker": null,
+          "score": 0.831
+        },
+        {
+          "word": "all",
+          "start": 235.242,
+          "end": 235.382,
+          "speaker": null,
+          "score": 0.554
+        },
+        {
+          "word": "set,",
+          "start": 235.422,
+          "end": 235.622,
+          "speaker": null,
+          "score": 0.97
+        },
+        {
+          "word": "Louie?",
+          "start": 235.682,
+          "end": 236.022,
+          "speaker": null,
+          "score": 0.72
+        }
+      ]
+    },
+    {
+      "start": 236.283,
+      "end": 236.483,
+      "speaker": null,
+      "text": "Yep.",
+      "words": [
+        {
+          "word": "Yep.",
+          "start": 236.283,
+          "end": 236.483,
+          "speaker": null,
+          "score": 0.738
+        }
+      ]
+    },
+    {
+      "start": 237.403,
+      "end": 238.864,
+      "speaker": null,
+      "text": "Exciting.",
+      "words": [
+        {
+          "word": "Exciting.",
+          "start": 237.403,
+          "end": 238.864,
+          "speaker": null,
+          "score": 0.853
+        }
+      ]
+    },
+    {
+      "start": 239.364,
+      "end": 239.704,
+      "speaker": null,
+      "text": "Night.",
+      "words": [
+        {
+          "word": "Night.",
+          "start": 239.364,
+          "end": 239.704,
+          "speaker": null,
+          "score": 0.842
+        }
+      ]
+    },
+    {
+      "start": 240.064,
+      "end": 240.444,
+      "speaker": null,
+      "text": "Night.",
+      "words": [
+        {
+          "word": "Night.",
+          "start": 240.064,
+          "end": 240.444,
+          "speaker": null,
+          "score": 0.93
+        }
+      ]
+    },
+    {
+      "start": 240.825,
+      "end": 244.026,
+      "speaker": null,
+      "text": "Oh, tell Bingo to say goodnight to Malcolm for me.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 240.825,
+          "end": 240.965,
+          "speaker": null,
+          "score": 0.768
+        },
+        {
+          "word": "tell",
+          "start": 241.445,
+          "end": 241.705,
+          "speaker": null,
+          "score": 0.774
+        },
+        {
+          "word": "Bingo",
+          "start": 241.725,
+          "end": 242.105,
+          "speaker": null,
+          "score": 0.775
+        },
+        {
+          "word": "to",
+          "start": 242.125,
+          "end": 242.245,
+          "speaker": null,
+          "score": 0.822
+        },
+        {
+          "word": "say",
+          "start": 242.285,
+          "end": 242.505,
+          "speaker": null,
+          "score": 0.722
+        },
+        {
+          "word": "goodnight",
+          "start": 242.545,
+          "end": 242.966,
+          "speaker": null,
+          "score": 0.737
+        },
+        {
+          "word": "to",
+          "start": 243.006,
+          "end": 243.126,
+          "speaker": null,
+          "score": 0.855
+        },
+        {
+          "word": "Malcolm",
+          "start": 243.166,
+          "end": 243.566,
+          "speaker": null,
+          "score": 0.922
+        },
+        {
+          "word": "for",
+          "start": 243.626,
+          "end": 243.786,
+          "speaker": null,
+          "score": 0.946
+        },
+        {
+          "word": "me.",
+          "start": 243.826,
+          "end": 244.026,
+          "speaker": null,
+          "score": 0.865
+        }
+      ]
+    },
+    {
+      "start": 244.386,
+      "end": 244.806,
+      "speaker": null,
+      "text": "Okay.",
+      "words": [
+        {
+          "word": "Okay.",
+          "start": 244.386,
+          "end": 244.806,
+          "speaker": null,
+          "score": 0.636
+        }
+      ]
+    },
+    {
+      "start": 245.227,
+      "end": 245.847,
+      "speaker": null,
+      "text": "Night, Bingo.",
+      "words": [
+        {
+          "word": "Night,",
+          "start": 245.227,
+          "end": 245.407,
+          "speaker": null,
+          "score": 0.318
+        },
+        {
+          "word": "Bingo.",
+          "start": 245.427,
+          "end": 245.847,
+          "speaker": null,
+          "score": 0.753
+        }
+      ]
+    },
+    {
+      "start": 246.187,
+      "end": 246.747,
+      "speaker": null,
+      "text": "Goodnight.",
+      "words": [
+        {
+          "word": "Goodnight.",
+          "start": 246.187,
+          "end": 246.747,
+          "speaker": null,
+          "score": 0.834
+        }
+      ]
+    },
+    {
+      "start": 247.187,
+      "end": 247.668,
+      "speaker": null,
+      "text": "Claire.",
+      "words": [
+        {
+          "word": "Claire.",
+          "start": 247.187,
+          "end": 247.668,
+          "speaker": null,
+          "score": 0.646
+        }
+      ]
+    },
+    {
+      "start": 248.128,
+      "end": 251.249,
+      "speaker": null,
+      "text": "Bingo, Louie wants you to say goodnight to Malcolm for her.",
+      "words": [
+        {
+          "word": "Bingo,",
+          "start": 248.128,
+          "end": 248.588,
+          "speaker": null,
+          "score": 0.756
+        },
+        {
+          "word": "Louie",
+          "start": 248.848,
+          "end": 249.088,
+          "speaker": null,
+          "score": 0.632
+        },
+        {
+          "word": "wants",
+          "start": 249.128,
+          "end": 249.288,
+          "speaker": null,
+          "score": 0.986
+        },
+        {
+          "word": "you",
+          "start": 249.328,
+          "end": 249.429,
+          "speaker": null,
+          "score": 0.997
+        },
+        {
+          "word": "to",
+          "start": 249.469,
+          "end": 249.509,
+          "speaker": null,
+          "score": 0.99
+        },
+        {
+          "word": "say",
+          "start": 249.569,
+          "end": 249.729,
+          "speaker": null,
+          "score": 0.663
+        },
+        {
+          "word": "goodnight",
+          "start": 249.769,
+          "end": 250.129,
+          "speaker": null,
+          "score": 0.799
+        },
+        {
+          "word": "to",
+          "start": 250.169,
+          "end": 250.269,
+          "speaker": null,
+          "score": 0.885
+        },
+        {
+          "word": "Malcolm",
+          "start": 250.329,
+          "end": 250.749,
+          "speaker": null,
+          "score": 0.913
+        },
+        {
+          "word": "for",
+          "start": 250.809,
+          "end": 251.029,
+          "speaker": null,
+          "score": 0.949
+        },
+        {
+          "word": "her.",
+          "start": 251.069,
+          "end": 251.249,
+          "speaker": null,
+          "score": 0.914
+        }
+      ]
+    },
+    {
+      "start": 251.569,
+      "end": 252.19,
+      "speaker": null,
+      "text": "Oh, okay.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 251.569,
+          "end": 251.67,
+          "speaker": null,
+          "score": 0.448
+        },
+        {
+          "word": "okay.",
+          "start": 251.81,
+          "end": 252.19,
+          "speaker": null,
+          "score": 0.666
+        }
+      ]
+    },
+    {
+      "start": 252.71,
+      "end": 256.472,
+      "speaker": null,
+      "text": "Goodnight from Louie, Malcolm, because he might be wondering where I am.",
+      "words": [
+        {
+          "word": "Goodnight",
+          "start": 252.71,
+          "end": 253.07,
+          "speaker": null,
+          "score": 0.796
+        },
+        {
+          "word": "from",
+          "start": 253.11,
+          "end": 253.27,
+          "speaker": null,
+          "score": 0.755
+        },
+        {
+          "word": "Louie,",
+          "start": 253.31,
+          "end": 253.65,
+          "speaker": null,
+          "score": 0.425
+        },
+        {
+          "word": "Malcolm,",
+          "start": 253.67,
+          "end": 254.211,
+          "speaker": null,
+          "score": 0.856
+        },
+        {
+          "word": "because",
+          "start": 254.631,
+          "end": 254.931,
+          "speaker": null,
+          "score": 0.935
+        },
+        {
+          "word": "he",
+          "start": 254.971,
+          "end": 255.051,
+          "speaker": null,
+          "score": 0.752
+        },
+        {
+          "word": "might",
+          "start": 255.071,
+          "end": 255.271,
+          "speaker": null,
+          "score": 0.881
+        },
+        {
+          "word": "be",
+          "start": 255.311,
+          "end": 255.411,
+          "speaker": null,
+          "score": 0.835
+        },
+        {
+          "word": "wondering",
+          "start": 255.451,
+          "end": 255.811,
+          "speaker": null,
+          "score": 0.904
+        },
+        {
+          "word": "where",
+          "start": 255.891,
+          "end": 256.112,
+          "speaker": null,
+          "score": 0.793
+        },
+        {
+          "word": "I",
+          "start": 256.192,
+          "end": 256.212,
+          "speaker": null,
+          "score": 0.944
+        },
+        {
+          "word": "am.",
+          "start": 256.332,
+          "end": 256.472,
+          "speaker": null,
+          "score": 0.965
+        }
+      ]
+    },
+    {
+      "start": 256.772,
+      "end": 257.652,
+      "speaker": null,
+      "text": "Okay, come on.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 256.772,
+          "end": 257.172,
+          "speaker": null,
+          "score": 0.566
+        },
+        {
+          "word": "come",
+          "start": 257.212,
+          "end": 257.412,
+          "speaker": null,
+          "score": 0.926
+        },
+        {
+          "word": "on.",
+          "start": 257.532,
+          "end": 257.652,
+          "speaker": null,
+          "score": 0.896
+        }
+      ]
+    },
+    {
+      "start": 257.892,
+      "end": 258.433,
+      "speaker": null,
+      "text": "Into bed.",
+      "words": [
+        {
+          "word": "Into",
+          "start": 257.892,
+          "end": 258.092,
+          "speaker": null,
+          "score": 0.959
+        },
+        {
+          "word": "bed.",
+          "start": 258.152,
+          "end": 258.433,
+          "speaker": null,
+          "score": 0.896
+        }
+      ]
+    },
+    {
+      "start": 258.873,
+      "end": 259.613,
+      "speaker": null,
+      "text": "Night, Bingo.",
+      "words": [
+        {
+          "word": "Night,",
+          "start": 258.873,
+          "end": 259.093,
+          "speaker": null,
+          "score": 0.855
+        },
+        {
+          "word": "Bingo.",
+          "start": 259.133,
+          "end": 259.613,
+          "speaker": null,
+          "score": 0.821
+        }
+      ]
+    },
+    {
+      "start": 259.993,
+      "end": 260.393,
+      "speaker": null,
+      "text": "Night.",
+      "words": [
+        {
+          "word": "Night.",
+          "start": 259.993,
+          "end": 260.393,
+          "speaker": null,
+          "score": 0.777
+        }
+      ]
+    },
+    {
+      "start": 261.614,
+      "end": 263.135,
+      "speaker": null,
+      "text": "Now off to sleep, honey.",
+      "words": [
+        {
+          "word": "Now",
+          "start": 261.614,
+          "end": 261.834,
+          "speaker": null,
+          "score": 0.898
+        },
+        {
+          "word": "off",
+          "start": 261.954,
+          "end": 262.154,
+          "speaker": null,
+          "score": 0.871
+        },
+        {
+          "word": "to",
+          "start": 262.194,
+          "end": 262.314,
+          "speaker": null,
+          "score": 0.894
+        },
+        {
+          "word": "sleep,",
+          "start": 262.354,
+          "end": 262.654,
+          "speaker": null,
+          "score": 0.81
+        },
+        {
+          "word": "honey.",
+          "start": 262.694,
+          "end": 263.135,
+          "speaker": null,
+          "score": 0.709
+        }
+      ]
+    },
+    {
+      "start": 263.395,
+      "end": 263.795,
+      "speaker": null,
+      "text": "Okay, Mum.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 263.395,
+          "end": 263.635,
+          "speaker": null,
+          "score": 0.566
+        },
+        {
+          "word": "Mum.",
+          "start": 263.655,
+          "end": 263.795,
+          "speaker": null,
+          "score": 0.514
+        }
+      ]
+    },
+    {
+      "start": 270.056,
+      "end": 271.377,
+      "speaker": null,
+      "text": "Yeah, couch.",
+      "words": [
+        {
+          "word": "Yeah,",
+          "start": 270.056,
+          "end": 270.416,
+          "speaker": null,
+          "score": 0.397
+        },
+        {
+          "word": "couch.",
+          "start": 270.656,
+          "end": 271.377,
+          "speaker": null,
+          "score": 0.933
+        }
+      ]
+    },
+    {
+      "start": 272.757,
+      "end": 273.177,
+      "speaker": null,
+      "text": "Bags not...",
+      "words": [
+        {
+          "word": "Bags",
+          "start": 272.757,
+          "end": 272.957,
+          "speaker": null,
+          "score": 0.531
+        },
+        {
+          "word": "not...",
+          "start": 272.977,
+          "end": 273.177,
+          "speaker": null,
+          "score": 0.39
+        }
+      ]
+    },
+    {
+      "start": 273.198,
+      "end": 274.538,
+      "speaker": null,
+      "text": "Bags not... Ah, biscuits.",
+      "words": [
+        {
+          "word": "Bags",
+          "start": 273.198,
+          "end": 273.358,
+          "speaker": null,
+          "score": 0.357
+        },
+        {
+          "word": "not...",
+          "start": 273.458,
+          "end": 273.858,
+          "speaker": null,
+          "score": 0.548
+        },
+        {
+          "word": "Ah,",
+          "start": 273.878,
+          "end": 273.958,
+          "speaker": null,
+          "score": 0.353
+        },
+        {
+          "word": "biscuits.",
+          "start": 274.078,
+          "end": 274.538,
+          "speaker": null,
+          "score": 0.872
+        }
+      ]
+    },
+    {
+      "start": 275.419,
+      "end": 276.699,
+      "speaker": null,
+      "text": "Oh, careful.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 275.419,
+          "end": 275.639,
+          "speaker": null,
+          "score": 0.676
+        },
+        {
+          "word": "careful.",
+          "start": 275.739,
+          "end": 276.699,
+          "speaker": null,
+          "score": 0.711
+        }
+      ]
+    },
+    {
+      "start": 276.759,
+      "end": 277.84,
+      "speaker": null,
+      "text": "What's going on?",
+      "words": [
+        {
+          "word": "What's",
+          "start": 276.759,
+          "end": 276.979,
+          "speaker": null,
+          "score": 0.929
+        },
+        {
+          "word": "going",
+          "start": 277.019,
+          "end": 277.339,
+          "speaker": null,
+          "score": 0.779
+        },
+        {
+          "word": "on?",
+          "start": 277.66,
+          "end": 277.84,
+          "speaker": null,
+          "score": 0.807
+        }
+      ]
+    },
+    {
+      "start": 277.86,
+      "end": 278.76,
+      "speaker": null,
+      "text": "It's okay.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 277.86,
+          "end": 277.94,
+          "speaker": null,
+          "score": 0.001
+        },
+        {
+          "word": "okay.",
+          "start": 278.36,
+          "end": 278.76,
+          "speaker": null,
+          "score": 0.579
+        }
+      ]
+    },
+    {
+      "start": 278.78,
+      "end": 279.981,
+      "speaker": null,
+      "text": "Bingo said I could have them.",
+      "words": [
+        {
+          "word": "Bingo",
+          "start": 278.78,
+          "end": 279.12,
+          "speaker": null,
+          "score": 0.771
+        },
+        {
+          "word": "said",
+          "start": 279.16,
+          "end": 279.28,
+          "speaker": null,
+          "score": 0.866
+        },
+        {
+          "word": "I",
+          "start": 279.32,
+          "end": 279.38,
+          "speaker": null,
+          "score": 0.554
+        },
+        {
+          "word": "could",
+          "start": 279.4,
+          "end": 279.54,
+          "speaker": null,
+          "score": 0.307
+        },
+        {
+          "word": "have",
+          "start": 279.56,
+          "end": 279.74,
+          "speaker": null,
+          "score": 0.748
+        },
+        {
+          "word": "them.",
+          "start": 279.76,
+          "end": 279.981,
+          "speaker": null,
+          "score": 0.801
+        }
+      ]
+    },
+    {
+      "start": 280.321,
+      "end": 281.381,
+      "speaker": null,
+      "text": "It's bedtime, kids.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 280.321,
+          "end": 280.481,
+          "speaker": null,
+          "score": 0.5
+        },
+        {
+          "word": "bedtime,",
+          "start": 280.541,
+          "end": 281.061,
+          "speaker": null,
+          "score": 0.963
+        },
+        {
+          "word": "kids.",
+          "start": 281.121,
+          "end": 281.381,
+          "speaker": null,
+          "score": 0.694
+        }
+      ]
+    },
+    {
+      "start": 281.441,
+      "end": 281.981,
+      "speaker": null,
+      "text": "Come on.",
+      "words": [
+        {
+          "word": "Come",
+          "start": 281.441,
+          "end": 281.641,
+          "speaker": null,
+          "score": 0.769
+        },
+        {
+          "word": "on.",
+          "start": 281.841,
+          "end": 281.981,
+          "speaker": null,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "start": 282.042,
+      "end": 283.462,
+      "speaker": null,
+      "text": "You should have done this earlier.",
+      "words": [
+        {
+          "word": "You",
+          "start": 282.042,
+          "end": 282.162,
+          "speaker": null,
+          "score": 0.992
+        },
+        {
+          "word": "should",
+          "start": 282.202,
+          "end": 282.362,
+          "speaker": null,
+          "score": 0.881
+        },
+        {
+          "word": "have",
+          "start": 282.402,
+          "end": 282.482,
+          "speaker": null,
+          "score": 0.993
+        },
+        {
+          "word": "done",
+          "start": 282.522,
+          "end": 282.642,
+          "speaker": null,
+          "score": 0.88
+        },
+        {
+          "word": "this",
+          "start": 282.662,
+          "end": 282.802,
+          "speaker": null,
+          "score": 0.802
+        },
+        {
+          "word": "earlier.",
+          "start": 282.922,
+          "end": 283.462,
+          "speaker": null,
+          "score": 0.858
+        }
+      ]
+    },
+    {
+      "start": 283.642,
+      "end": 285.143,
+      "speaker": null,
+      "text": "But Blue needs books.",
+      "words": [
+        {
+          "word": "But",
+          "start": 283.642,
+          "end": 283.782,
+          "speaker": null,
+          "score": 0.321
+        },
+        {
+          "word": "Blue",
+          "start": 283.822,
+          "end": 284.122,
+          "speaker": null,
+          "score": 0.646
+        },
+        {
+          "word": "needs",
+          "start": 284.142,
+          "end": 284.423,
+          "speaker": null,
+          "score": 0.433
+        },
+        {
+          "word": "books.",
+          "start": 284.623,
+          "end": 285.143,
+          "speaker": null,
+          "score": 0.853
+        }
+      ]
+    },
+    {
+      "start": 286.203,
+      "end": 287.464,
+      "speaker": null,
+      "text": "Come on, hurry up.",
+      "words": [
+        {
+          "word": "Come",
+          "start": 286.203,
+          "end": 286.444,
+          "speaker": null,
+          "score": 0.86
+        },
+        {
+          "word": "on,",
+          "start": 286.624,
+          "end": 286.764,
+          "speaker": null,
+          "score": 0.865
+        },
+        {
+          "word": "hurry",
+          "start": 286.824,
+          "end": 287.164,
+          "speaker": null,
+          "score": 0.912
+        },
+        {
+          "word": "up.",
+          "start": 287.304,
+          "end": 287.464,
+          "speaker": null,
+          "score": 0.899
+        }
+      ]
+    },
+    {
+      "start": 289.765,
+      "end": 290.565,
+      "speaker": null,
+      "text": "There, done.",
+      "words": [
+        {
+          "word": "There,",
+          "start": 289.765,
+          "end": 290.085,
+          "speaker": null,
+          "score": 0.634
+        },
+        {
+          "word": "done.",
+          "start": 290.265,
+          "end": 290.565,
+          "speaker": null,
+          "score": 0.858
+        }
+      ]
+    },
+    {
+      "start": 290.806,
+      "end": 291.206,
+      "speaker": null,
+      "text": "Night.",
+      "words": [
+        {
+          "word": "Night.",
+          "start": 290.806,
+          "end": 291.206,
+          "speaker": null,
+          "score": 0.804
+        }
+      ]
+    },
+    {
+      "start": 291.466,
+      "end": 292.026,
+      "speaker": null,
+      "text": "Night.",
+      "words": [
+        {
+          "word": "Night.",
+          "start": 291.466,
+          "end": 292.026,
+          "speaker": null,
+          "score": 0.571
+        }
+      ]
+    },
+    {
+      "start": 293.687,
+      "end": 294.527,
+      "speaker": null,
+      "text": "Bingo!",
+      "words": [
+        {
+          "word": "Bingo!",
+          "start": 293.687,
+          "end": 294.527,
+          "speaker": null,
+          "score": 0.856
+        }
+      ]
+    },
+    {
+      "start": 294.707,
+      "end": 295.328,
+      "speaker": null,
+      "text": "It's okay.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 294.707,
+          "end": 294.787,
+          "speaker": null,
+          "score": 0.011
+        },
+        {
+          "word": "okay.",
+          "start": 294.907,
+          "end": 295.328,
+          "speaker": null,
+          "score": 0.704
+        }
+      ]
+    },
+    {
+      "start": 295.368,
+      "end": 296.248,
+      "speaker": null,
+      "text": "She can have it.",
+      "words": [
+        {
+          "word": "She",
+          "start": 295.368,
+          "end": 295.568,
+          "speaker": null,
+          "score": 0.526
+        },
+        {
+          "word": "can",
+          "start": 295.588,
+          "end": 295.728,
+          "speaker": null,
+          "score": 0.439
+        },
+        {
+          "word": "have",
+          "start": 295.768,
+          "end": 295.968,
+          "speaker": null,
+          "score": 0.563
+        },
+        {
+          "word": "it.",
+          "start": 296.088,
+          "end": 296.248,
+          "speaker": null,
+          "score": 0.658
+        }
+      ]
+    },
+    {
+      "start": 297.157,
+      "end": 299.239,
+      "speaker": null,
+      "text": "Okay, that's the last thing.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 297.157,
+          "end": 297.577,
+          "speaker": null,
+          "score": 0.79
+        },
+        {
+          "word": "that's",
+          "start": 297.657,
+          "end": 297.958,
+          "speaker": null,
+          "score": 0.808
+        },
+        {
+          "word": "the",
+          "start": 298.038,
+          "end": 298.178,
+          "speaker": null,
+          "score": 0.891
+        },
+        {
+          "word": "last",
+          "start": 298.258,
+          "end": 298.738,
+          "speaker": null,
+          "score": 0.865
+        },
+        {
+          "word": "thing.",
+          "start": 298.858,
+          "end": 299.239,
+          "speaker": null,
+          "score": 0.961
+        }
+      ]
+    },
+    {
+      "start": 299.259,
+      "end": 301.841,
+      "speaker": null,
+      "text": "No more leaving your rooms, okay?",
+      "words": [
+        {
+          "word": "No",
+          "start": 299.259,
+          "end": 299.299,
+          "speaker": null,
+          "score": 0.0
+        },
+        {
+          "word": "more",
+          "start": 300.239,
+          "end": 300.46,
+          "speaker": null,
+          "score": 0.461
+        },
+        {
+          "word": "leaving",
+          "start": 300.48,
+          "end": 300.74,
+          "speaker": null,
+          "score": 0.897
+        },
+        {
+          "word": "your",
+          "start": 300.78,
+          "end": 300.92,
+          "speaker": null,
+          "score": 0.846
+        },
+        {
+          "word": "rooms,",
+          "start": 300.94,
+          "end": 301.24,
+          "speaker": null,
+          "score": 0.916
+        },
+        {
+          "word": "okay?",
+          "start": 301.3,
+          "end": 301.841,
+          "speaker": null,
+          "score": 0.753
+        }
+      ]
+    },
+    {
+      "start": 301.921,
+      "end": 302.761,
+      "speaker": null,
+      "text": "It's bedtime.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 301.921,
+          "end": 302.061,
+          "speaker": null,
+          "score": 0.792
+        },
+        {
+          "word": "bedtime.",
+          "start": 302.141,
+          "end": 302.761,
+          "speaker": null,
+          "score": 0.896
+        }
+      ]
+    },
+    {
+      "start": 303.021,
+      "end": 303.682,
+      "speaker": null,
+      "text": "Okay, Mama.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 303.021,
+          "end": 303.322,
+          "speaker": null,
+          "score": 0.617
+        },
+        {
+          "word": "Mama.",
+          "start": 303.342,
+          "end": 303.682,
+          "speaker": null,
+          "score": 0.567
+        }
+      ]
+    },
+    {
+      "start": 311.368,
+      "end": 311.528,
+      "speaker": null,
+      "text": "Oh.",
+      "words": [
+        {
+          "word": "Oh.",
+          "start": 311.368,
+          "end": 311.528,
+          "speaker": null,
+          "score": 0.709
+        }
+      ]
+    },
+    {
+      "start": 318.593,
+      "end": 320.114,
+      "speaker": null,
+      "text": "Hmm?",
+      "words": [
+        {
+          "word": "Hmm?",
+          "start": 318.593,
+          "end": 320.114,
+          "speaker": null,
+          "score": 0.558
+        }
+      ]
+    },
+    {
+      "start": 323.296,
+      "end": 323.817,
+      "speaker": null,
+      "text": "Oh, yeah.",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 323.296,
+          "end": 323.417,
+          "speaker": null,
+          "score": 0.86
+        },
+        {
+          "word": "yeah.",
+          "start": 323.477,
+          "end": 323.817,
+          "speaker": null,
+          "score": 0.638
+        }
+      ]
+    },
+    {
+      "start": 329.075,
+      "end": 330.817,
+      "speaker": null,
+      "text": "Sorry, Gloria, I forgot your bottle.",
+      "words": [
+        {
+          "word": "Sorry,",
+          "start": 329.075,
+          "end": 329.355,
+          "speaker": null,
+          "score": 0.818
+        },
+        {
+          "word": "Gloria,",
+          "start": 329.395,
+          "end": 329.776,
+          "speaker": null,
+          "score": 0.697
+        },
+        {
+          "word": "I",
+          "start": 329.816,
+          "end": 329.896,
+          "speaker": null,
+          "score": 0.948
+        },
+        {
+          "word": "forgot",
+          "start": 329.936,
+          "end": 330.236,
+          "speaker": null,
+          "score": 0.558
+        },
+        {
+          "word": "your",
+          "start": 330.256,
+          "end": 330.416,
+          "speaker": null,
+          "score": 0.783
+        },
+        {
+          "word": "bottle.",
+          "start": 330.436,
+          "end": 330.817,
+          "speaker": null,
+          "score": 0.743
+        }
+      ]
+    },
+    {
+      "start": 335.04,
+      "end": 344.108,
+      "speaker": null,
+      "text": "Backs up!",
+      "words": [
+        {
+          "word": "Backs",
+          "start": 335.04,
+          "end": 338.743,
+          "speaker": null,
+          "score": 0.796
+        },
+        {
+          "word": "up!",
+          "start": 339.064,
+          "end": 344.108,
+          "speaker": null,
+          "score": 0.901
+        }
+      ]
+    },
+    {
+      "start": 346.71,
+      "end": 347.271,
+      "speaker": null,
+      "text": "Backs up!",
+      "words": [
+        {
+          "word": "Backs",
+          "start": 346.71,
+          "end": 347.091,
+          "speaker": null,
+          "score": 0.693
+        },
+        {
+          "word": "up!",
+          "start": 347.171,
+          "end": 347.271,
+          "speaker": null,
+          "score": 0.458
+        }
+      ]
+    },
+    {
+      "start": 347.691,
+      "end": 348.832,
+      "speaker": null,
+      "text": "Again!",
+      "words": [
+        {
+          "word": "Again!",
+          "start": 347.691,
+          "end": 348.832,
+          "speaker": null,
+          "score": 0.604
+        }
+      ]
+    },
+    {
+      "start": 348.872,
+      "end": 349.112,
+      "speaker": null,
+      "text": "Haha!",
+      "words": [
+        {
+          "word": "Haha!",
+          "start": 348.872,
+          "end": 349.112,
+          "speaker": null,
+          "score": 0.42
+        }
+      ]
+    },
+    {
+      "start": 349.152,
+      "end": 349.853,
+      "speaker": null,
+      "text": "Tickled!",
+      "words": [
+        {
+          "word": "Tickled!",
+          "start": 349.152,
+          "end": 349.853,
+          "speaker": null,
+          "score": 0.413
+        }
+      ]
+    },
+    {
+      "start": 355.881,
+      "end": 357.162,
+      "speaker": null,
+      "text": "What is going on here?",
+      "words": [
+        {
+          "word": "What",
+          "start": 355.881,
+          "end": 356.101,
+          "speaker": null,
+          "score": 0.628
+        },
+        {
+          "word": "is",
+          "start": 356.241,
+          "end": 356.341,
+          "speaker": null,
+          "score": 0.542
+        },
+        {
+          "word": "going",
+          "start": 356.402,
+          "end": 356.642,
+          "speaker": null,
+          "score": 0.84
+        },
+        {
+          "word": "on",
+          "start": 356.762,
+          "end": 356.862,
+          "speaker": null,
+          "score": 0.816
+        },
+        {
+          "word": "here?",
+          "start": 356.922,
+          "end": 357.162,
+          "speaker": null,
+          "score": 0.853
+        }
+      ]
+    },
+    {
+      "start": 357.442,
+      "end": 358.623,
+      "speaker": null,
+      "text": "I didn't leave the room.",
+      "words": [
+        {
+          "word": "I",
+          "start": 357.442,
+          "end": 357.502,
+          "speaker": null,
+          "score": 0.78
+        },
+        {
+          "word": "didn't",
+          "start": 357.522,
+          "end": 357.782,
+          "speaker": null,
+          "score": 0.756
+        },
+        {
+          "word": "leave",
+          "start": 357.822,
+          "end": 358.003,
+          "speaker": null,
+          "score": 0.904
+        },
+        {
+          "word": "the",
+          "start": 358.043,
+          "end": 358.123,
+          "speaker": null,
+          "score": 0.609
+        },
+        {
+          "word": "room.",
+          "start": 358.183,
+          "end": 358.623,
+          "speaker": null,
+          "score": 0.843
+        }
+      ]
+    },
+    {
+      "start": 358.923,
+      "end": 360.804,
+      "speaker": null,
+      "text": "Well, no messages either.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 358.923,
+          "end": 359.163,
+          "speaker": null,
+          "score": 0.944
+        },
+        {
+          "word": "no",
+          "start": 359.223,
+          "end": 359.444,
+          "speaker": null,
+          "score": 0.871
+        },
+        {
+          "word": "messages",
+          "start": 359.544,
+          "end": 360.144,
+          "speaker": null,
+          "score": 0.819
+        },
+        {
+          "word": "either.",
+          "start": 360.164,
+          "end": 360.804,
+          "speaker": null,
+          "score": 0.593
+        }
+      ]
+    },
+    {
+      "start": 360.844,
+      "end": 362.225,
+      "speaker": null,
+      "text": "Come on, it's bedtime.",
+      "words": [
+        {
+          "word": "Come",
+          "start": 360.844,
+          "end": 361.045,
+          "speaker": null,
+          "score": 0.916
+        },
+        {
+          "word": "on,",
+          "start": 361.125,
+          "end": 361.205,
+          "speaker": null,
+          "score": 0.918
+        },
+        {
+          "word": "it's",
+          "start": 361.265,
+          "end": 361.405,
+          "speaker": null,
+          "score": 0.63
+        },
+        {
+          "word": "bedtime.",
+          "start": 361.485,
+          "end": 362.225,
+          "speaker": null,
+          "score": 0.823
+        }
+      ]
+    },
+    {
+      "start": 362.686,
+      "end": 363.626,
+      "speaker": null,
+      "text": "Okay.",
+      "words": [
+        {
+          "word": "Okay.",
+          "start": 362.686,
+          "end": 363.626,
+          "speaker": null,
+          "score": 0.896
+        }
+      ]
+    },
+    {
+      "start": 364.907,
+      "end": 366.228,
+      "speaker": null,
+      "text": "Are you okay, sweetie?",
+      "words": [
+        {
+          "word": "Are",
+          "start": 364.907,
+          "end": 365.007,
+          "speaker": null,
+          "score": 0.874
+        },
+        {
+          "word": "you",
+          "start": 365.047,
+          "end": 365.227,
+          "speaker": null,
+          "score": 0.918
+        },
+        {
+          "word": "okay,",
+          "start": 365.267,
+          "end": 365.728,
+          "speaker": null,
+          "score": 0.604
+        },
+        {
+          "word": "sweetie?",
+          "start": 365.788,
+          "end": 366.228,
+          "speaker": null,
+          "score": 0.774
+        }
+      ]
+    },
+    {
+      "start": 366.648,
+      "end": 369.09,
+      "speaker": null,
+      "text": "I'm just not sure I've got everything I need.",
+      "words": [
+        {
+          "word": "I'm",
+          "start": 366.648,
+          "end": 366.788,
+          "speaker": null,
+          "score": 0.8
+        },
+        {
+          "word": "just",
+          "start": 366.868,
+          "end": 367.069,
+          "speaker": null,
+          "score": 0.887
+        },
+        {
+          "word": "not",
+          "start": 367.129,
+          "end": 367.309,
+          "speaker": null,
+          "score": 0.873
+        },
+        {
+          "word": "sure",
+          "start": 367.389,
+          "end": 367.609,
+          "speaker": null,
+          "score": 0.836
+        },
+        {
+          "word": "I've",
+          "start": 367.629,
+          "end": 367.769,
+          "speaker": null,
+          "score": 0.7
+        },
+        {
+          "word": "got",
+          "start": 367.789,
+          "end": 367.929,
+          "speaker": null,
+          "score": 0.656
+        },
+        {
+          "word": "everything",
+          "start": 368.009,
+          "end": 368.39,
+          "speaker": null,
+          "score": 0.92
+        },
+        {
+          "word": "I",
+          "start": 368.47,
+          "end": 368.53,
+          "speaker": null,
+          "score": 0.835
+        },
+        {
+          "word": "need.",
+          "start": 368.61,
+          "end": 369.09,
+          "speaker": null,
+          "score": 0.867
+        }
+      ]
+    },
+    {
+      "start": 369.41,
+      "end": 369.891,
+      "speaker": null,
+      "text": "What?",
+      "words": [
+        {
+          "word": "What?",
+          "start": 369.41,
+          "end": 369.891,
+          "speaker": null,
+          "score": 0.749
+        }
+      ]
+    },
+    {
+      "start": 370.431,
+      "end": 373.473,
+      "speaker": null,
+      "text": "You've got your bed, you've got your books and the rug.",
+      "words": [
+        {
+          "word": "You've",
+          "start": 370.431,
+          "end": 370.611,
+          "speaker": null,
+          "score": 0.82
+        },
+        {
+          "word": "got",
+          "start": 370.651,
+          "end": 370.771,
+          "speaker": null,
+          "score": 0.895
+        },
+        {
+          "word": "your",
+          "start": 370.811,
+          "end": 370.971,
+          "speaker": null,
+          "score": 0.776
+        },
+        {
+          "word": "bed,",
+          "start": 371.051,
+          "end": 371.492,
+          "speaker": null,
+          "score": 0.877
+        },
+        {
+          "word": "you've",
+          "start": 371.712,
+          "end": 371.872,
+          "speaker": null,
+          "score": 0.815
+        },
+        {
+          "word": "got",
+          "start": 371.892,
+          "end": 372.012,
+          "speaker": null,
+          "score": 0.737
+        },
+        {
+          "word": "your",
+          "start": 372.032,
+          "end": 372.172,
+          "speaker": null,
+          "score": 0.81
+        },
+        {
+          "word": "books",
+          "start": 372.292,
+          "end": 372.712,
+          "speaker": null,
+          "score": 0.823
+        },
+        {
+          "word": "and",
+          "start": 372.812,
+          "end": 372.893,
+          "speaker": null,
+          "score": 0.832
+        },
+        {
+          "word": "the",
+          "start": 372.933,
+          "end": 373.053,
+          "speaker": null,
+          "score": 0.878
+        },
+        {
+          "word": "rug.",
+          "start": 373.113,
+          "end": 373.473,
+          "speaker": null,
+          "score": 0.952
+        }
+      ]
+    },
+    {
+      "start": 373.793,
+      "end": 374.854,
+      "speaker": null,
+      "text": "You've even got the ladder.",
+      "words": [
+        {
+          "word": "You've",
+          "start": 373.793,
+          "end": 373.913,
+          "speaker": null,
+          "score": 0.321
+        },
+        {
+          "word": "even",
+          "start": 373.933,
+          "end": 374.113,
+          "speaker": null,
+          "score": 0.765
+        },
+        {
+          "word": "got",
+          "start": 374.153,
+          "end": 374.273,
+          "speaker": null,
+          "score": 0.824
+        },
+        {
+          "word": "the",
+          "start": 374.293,
+          "end": 374.414,
+          "speaker": null,
+          "score": 0.816
+        },
+        {
+          "word": "ladder.",
+          "start": 374.454,
+          "end": 374.854,
+          "speaker": null,
+          "score": 0.855
+        }
+      ]
+    },
+    {
+      "start": 375.534,
+      "end": 376.695,
+      "speaker": null,
+      "text": "What else do you need?",
+      "words": [
+        {
+          "word": "What",
+          "start": 375.534,
+          "end": 375.694,
+          "speaker": null,
+          "score": 0.784
+        },
+        {
+          "word": "else",
+          "start": 375.754,
+          "end": 375.915,
+          "speaker": null,
+          "score": 0.933
+        },
+        {
+          "word": "do",
+          "start": 375.955,
+          "end": 376.035,
+          "speaker": null,
+          "score": 0.957
+        },
+        {
+          "word": "you",
+          "start": 376.055,
+          "end": 376.195,
+          "speaker": null,
+          "score": 0.89
+        },
+        {
+          "word": "need?",
+          "start": 376.255,
+          "end": 376.695,
+          "speaker": null,
+          "score": 0.949
+        }
+      ]
+    },
+    {
+      "start": 381.818,
+      "end": 383.56,
+      "speaker": null,
+      "text": "How about one last message?",
+      "words": [
+        {
+          "word": "How",
+          "start": 381.818,
+          "end": 381.979,
+          "speaker": null,
+          "score": 0.95
+        },
+        {
+          "word": "about",
+          "start": 382.019,
+          "end": 382.239,
+          "speaker": null,
+          "score": 0.829
+        },
+        {
+          "word": "one",
+          "start": 382.459,
+          "end": 382.599,
+          "speaker": null,
+          "score": 0.709
+        },
+        {
+          "word": "last",
+          "start": 382.659,
+          "end": 382.999,
+          "speaker": null,
+          "score": 0.794
+        },
+        {
+          "word": "message?",
+          "start": 383.079,
+          "end": 383.56,
+          "speaker": null,
+          "score": 0.891
+        }
+      ]
+    },
+    {
+      "start": 384.987,
+      "end": 386.088,
+      "speaker": null,
+      "text": "Good night, Missy.",
+      "words": [
+        {
+          "word": "Good",
+          "start": 384.987,
+          "end": 385.167,
+          "speaker": null,
+          "score": 0.666
+        },
+        {
+          "word": "night,",
+          "start": 385.207,
+          "end": 385.448,
+          "speaker": null,
+          "score": 0.427
+        },
+        {
+          "word": "Missy.",
+          "start": 385.508,
+          "end": 386.088,
+          "speaker": null,
+          "score": 0.865
+        }
+      ]
+    },
+    {
+      "start": 386.489,
+      "end": 387.69,
+      "speaker": null,
+      "text": "Good night, Leela.",
+      "words": [
+        {
+          "word": "Good",
+          "start": 386.489,
+          "end": 386.669,
+          "speaker": null,
+          "score": 0.873
+        },
+        {
+          "word": "night,",
+          "start": 386.709,
+          "end": 386.989,
+          "speaker": null,
+          "score": 0.77
+        },
+        {
+          "word": "Leela.",
+          "start": 387.049,
+          "end": 387.69,
+          "speaker": null,
+          "score": 0.677
+        }
+      ]
+    },
+    {
+      "start": 388.05,
+      "end": 390.293,
+      "speaker": null,
+      "text": "Good night, Grandpa Bob, wherever you are.",
+      "words": [
+        {
+          "word": "Good",
+          "start": 388.05,
+          "end": 388.211,
+          "speaker": null,
+          "score": 0.871
+        },
+        {
+          "word": "night,",
+          "start": 388.251,
+          "end": 388.451,
+          "speaker": null,
+          "score": 0.939
+        },
+        {
+          "word": "Grandpa",
+          "start": 388.471,
+          "end": 388.971,
+          "speaker": null,
+          "score": 0.813
+        },
+        {
+          "word": "Bob,",
+          "start": 389.011,
+          "end": 389.332,
+          "speaker": null,
+          "score": 0.828
+        },
+        {
+          "word": "wherever",
+          "start": 389.432,
+          "end": 389.772,
+          "speaker": null,
+          "score": 0.608
+        },
+        {
+          "word": "you",
+          "start": 389.812,
+          "end": 389.952,
+          "speaker": null,
+          "score": 0.966
+        },
+        {
+          "word": "are.",
+          "start": 390.173,
+          "end": 390.293,
+          "speaker": null,
+          "score": 0.898
+        }
+      ]
+    },
+    {
+      "start": 391.754,
+      "end": 392.215,
+      "speaker": null,
+      "text": "Ooh.",
+      "words": [
+        {
+          "word": "Ooh.",
+          "start": 391.754,
+          "end": 392.215,
+          "speaker": null,
+          "score": 0.466
+        }
+      ]
+    },
+    {
+      "start": 393.536,
+      "end": 393.897,
+      "speaker": null,
+      "text": "All good?",
+      "words": [
+        {
+          "word": "All",
+          "start": 393.536,
+          "end": 393.636,
+          "speaker": null,
+          "score": 0.392
+        },
+        {
+          "word": "good?",
+          "start": 393.676,
+          "end": 393.897,
+          "speaker": null,
+          "score": 0.791
+        }
+      ]
+    },
+    {
+      "start": 394.377,
+      "end": 395.358,
+      "speaker": null,
+      "text": "All good, big fella.",
+      "words": [
+        {
+          "word": "All",
+          "start": 394.377,
+          "end": 394.537,
+          "speaker": null,
+          "score": 0.628
+        },
+        {
+          "word": "good,",
+          "start": 394.577,
+          "end": 394.758,
+          "speaker": null,
+          "score": 0.95
+        },
+        {
+          "word": "big",
+          "start": 394.778,
+          "end": 394.938,
+          "speaker": null,
+          "score": 0.983
+        },
+        {
+          "word": "fella.",
+          "start": 394.998,
+          "end": 395.358,
+          "speaker": null,
+          "score": 0.904
+        }
+      ]
+    },
+    {
+      "start": 395.739,
+      "end": 397.701,
+      "speaker": null,
+      "text": "But you'll have to move Bluey's bed back in the morning.",
+      "words": [
+        {
+          "word": "But",
+          "start": 395.739,
+          "end": 395.959,
+          "speaker": null,
+          "score": 0.659
+        },
+        {
+          "word": "you'll",
+          "start": 395.979,
+          "end": 396.139,
+          "speaker": null,
+          "score": 0.957
+        },
+        {
+          "word": "have",
+          "start": 396.159,
+          "end": 396.279,
+          "speaker": null,
+          "score": 0.758
+        },
+        {
+          "word": "to",
+          "start": 396.299,
+          "end": 396.339,
+          "speaker": null,
+          "score": 0.897
+        },
+        {
+          "word": "move",
+          "start": 396.379,
+          "end": 396.52,
+          "speaker": null,
+          "score": 0.505
+        },
+        {
+          "word": "Bluey's",
+          "start": 396.54,
+          "end": 396.82,
+          "speaker": null,
+          "score": 0.514
+        },
+        {
+          "word": "bed",
+          "start": 396.86,
+          "end": 397.02,
+          "speaker": null,
+          "score": 0.981
+        },
+        {
+          "word": "back",
+          "start": 397.06,
+          "end": 397.22,
+          "speaker": null,
+          "score": 0.902
+        },
+        {
+          "word": "in",
+          "start": 397.24,
+          "end": 397.3,
+          "speaker": null,
+          "score": 0.747
+        },
+        {
+          "word": "the",
+          "start": 397.32,
+          "end": 397.401,
+          "speaker": null,
+          "score": 0.824
+        },
+        {
+          "word": "morning.",
+          "start": 397.421,
+          "end": 397.701,
+          "speaker": null,
+          "score": 0.91
+        }
+      ]
+    },
+    {
+      "start": 398.161,
+      "end": 398.782,
+      "speaker": null,
+      "text": "Oh, what?",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 398.161,
+          "end": 398.342,
+          "speaker": null,
+          "score": 0.648
+        },
+        {
+          "word": "what?",
+          "start": 398.462,
+          "end": 398.782,
+          "speaker": null,
+          "score": 0.796
+        }
+      ]
+    },
+    {
+      "start": 399.162,
+      "end": 400.284,
+      "speaker": null,
+      "text": "Does she miss her old room?",
+      "words": [
+        {
+          "word": "Does",
+          "start": 399.162,
+          "end": 399.303,
+          "speaker": null,
+          "score": 0.861
+        },
+        {
+          "word": "she",
+          "start": 399.323,
+          "end": 399.423,
+          "speaker": null,
+          "score": 0.836
+        },
+        {
+          "word": "miss",
+          "start": 399.463,
+          "end": 399.623,
+          "speaker": null,
+          "score": 0.917
+        },
+        {
+          "word": "her",
+          "start": 399.663,
+          "end": 399.743,
+          "speaker": null,
+          "score": 0.847
+        },
+        {
+          "word": "old",
+          "start": 399.783,
+          "end": 399.943,
+          "speaker": null,
+          "score": 0.678
+        },
+        {
+          "word": "room?",
+          "start": 399.983,
+          "end": 400.284,
+          "speaker": null,
+          "score": 0.857
+        }
+      ]
+    },
+    {
+      "start": 400.804,
+      "end": 401.325,
+      "speaker": null,
+      "text": "No.",
+      "words": [
+        {
+          "word": "No.",
+          "start": 400.804,
+          "end": 401.325,
+          "speaker": null,
+          "score": 0.876
+        }
+      ]
+    },
+    {
+      "start": 403.287,
+      "end": 404.048,
+      "speaker": null,
+      "text": "It's not the room.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 403.287,
+          "end": 403.427,
+          "speaker": null,
+          "score": 0.73
+        },
+        {
+          "word": "not",
+          "start": 403.467,
+          "end": 403.607,
+          "speaker": null,
+          "score": 0.846
+        },
+        {
+          "word": "the",
+          "start": 403.647,
+          "end": 403.727,
+          "speaker": null,
+          "score": 0.874
+        },
+        {
+          "word": "room.",
+          "start": 403.767,
+          "end": 404.048,
+          "speaker": null,
+          "score": 0.779
+        }
+      ]
+    }
+  ]
+}
