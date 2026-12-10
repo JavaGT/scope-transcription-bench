@@ -1,0 +1,932 @@
+{
+  "tool": "sherpa-parakeet-v3-int8",
+  "model": "csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8 (nemo_transducer, num_threads=4)",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 54.87999923527241,
+      "speaker": null,
+      "text": "Okay, dead's in. Thanks, big fella. Don't call me big fella. Hey, Big Fella, can you move my bed? Oh man. Phew. Dad. It's dad. Hey, Bingo, you move your bed to where mine was. Yeah. Is that okay? Sure, that's fine. I did it, so he still wants Malcolm. Oh yeah, good one. What's he doing? Not much. Come on, Malcolm, do something. Oh, he heard us. Okay. These teddy's all mine, and these are all mine. Yes, now. What about Gloria? Yes, what about Gloria? She was a Christmas present to me from Grand Dad. But you didn't get a Christmas present from Grandad. Because he forgot I was born. Yes, he forgot you were born. So you said it's okay, Bingo. She can be both of us. Yes.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 0.0,
+          "end": 0.3199999928474426,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dead's",
+          "start": 0.3999999761581421,
+          "end": 0.8799999952316284,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in.",
+          "start": 0.8799999952316284,
+          "end": 1.280000001192093,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thanks,",
+          "start": 1.2799999713897705,
+          "end": 1.5999999791383743,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "big",
+          "start": 1.5999999046325684,
+          "end": 1.839999943971634,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fella.",
+          "start": 1.8399999141693115,
+          "end": 2.23999984562397,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Don't",
+          "start": 2.240000009536743,
+          "end": 2.479999855160713,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "call",
+          "start": 2.4800000190734863,
+          "end": 2.6399999409914017,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "me",
+          "start": 2.6399998664855957,
+          "end": 2.7199998646974564,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "big",
+          "start": 2.799999952316284,
+          "end": 3.03999987244606,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fella.",
+          "start": 3.0399999618530273,
+          "end": 3.359999969601631,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Hey,",
+          "start": 3.43999981880188,
+          "end": 3.679999902844429,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Big",
+          "start": 3.679999828338623,
+          "end": 3.919999986886978,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Fella,",
+          "start": 3.919999837875366,
+          "end": 4.480000093579292,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": 4.480000019073486,
+          "end": 4.720000013709068,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": 4.71999979019165,
+          "end": 4.959999784827232,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "move",
+          "start": 4.960000038146973,
+          "end": 5.279999881982803,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": 5.279999732971191,
+          "end": 5.519999727606773,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed?",
+          "start": 5.519999980926514,
+          "end": 6.240000069141388,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": 6.239999771118164,
+          "end": 6.479999765753746,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "man.",
+          "start": 6.71999979019165,
+          "end": 7.519999727606773,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Phew.",
+          "start": 8.800000190734863,
+          "end": 9.679999575018883,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Dad.",
+          "start": 9.679999351501465,
+          "end": 10.159999921917915,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "It's",
+          "start": 10.399999618530273,
+          "end": 10.799999311566353,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dad.",
+          "start": 10.960000038146973,
+          "end": 11.439999729394913,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Hey,",
+          "start": 11.4399995803833,
+          "end": 11.759999349713326,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo,",
+          "start": 11.75999927520752,
+          "end": 12.47999969124794,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": 12.479999542236328,
+          "end": 12.63999953866005,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "move",
+          "start": 12.639999389648438,
+          "end": 12.879999309778214,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "your",
+          "start": 12.880000114440918,
+          "end": 13.04000011086464,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed",
+          "start": 13.039999961853027,
+          "end": 13.27999995648861,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": 13.279999732971191,
+          "end": 13.359999731183052,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "where",
+          "start": 13.359999656677246,
+          "end": 13.599999651312828,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "mine",
+          "start": 13.59999942779541,
+          "end": 13.839999422430992,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was.",
+          "start": 13.84000015258789,
+          "end": 14.31999984383583,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yeah.",
+          "start": 14.319999694824219,
+          "end": 14.879999309778214,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Is",
+          "start": 14.880000114440918,
+          "end": 15.1200001090765,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that",
+          "start": 15.119999885559082,
+          "end": 15.359999880194664,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay?",
+          "start": 15.359999656677246,
+          "end": 15.91999927163124,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sure,",
+          "start": 16.0,
+          "end": 16.39999969303608,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that's",
+          "start": 16.399999618530273,
+          "end": 16.639999464154243,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fine.",
+          "start": 16.639999389648438,
+          "end": 17.039999157190323,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": 17.03999900817871,
+          "end": 17.279999002814293,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "did",
+          "start": 17.279998779296875,
+          "end": 17.439998775720596,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it,",
+          "start": 17.440000534057617,
+          "end": 17.680000379681587,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "so",
+          "start": 17.68000030517578,
+          "end": 17.920000299811363,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": 17.920000076293945,
+          "end": 18.080000072717667,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "still",
+          "start": 18.079999923706055,
+          "end": 18.31999984383583,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "wants",
+          "start": 18.31999969482422,
+          "end": 18.55999954044819,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Malcolm.",
+          "start": 18.719999313354492,
+          "end": 19.439998775720596,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": 19.439998626708984,
+          "end": 19.599998623132706,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yeah,",
+          "start": 19.68000030517578,
+          "end": 20.080000072717667,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "good",
+          "start": 20.079999923706055,
+          "end": 20.239999920129776,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "one.",
+          "start": 20.399999618530273,
+          "end": 20.959999233484268,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What's",
+          "start": 20.959999084472656,
+          "end": 21.43999870121479,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": 21.439998626708984,
+          "end": 21.599998623132706,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "doing?",
+          "start": 21.600000381469727,
+          "end": 22.399999916553497,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Not",
+          "start": 22.399999618530273,
+          "end": 22.719999462366104,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "much.",
+          "start": 22.719999313354492,
+          "end": 23.199999004602432,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Come",
+          "start": 23.19999885559082,
+          "end": 23.519998624920845,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on,",
+          "start": 23.51999855041504,
+          "end": 23.840000227093697,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Malcolm,",
+          "start": 23.84000015258789,
+          "end": 24.39999969303608,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "do",
+          "start": 24.399999618530273,
+          "end": 24.639999613165855,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "something.",
+          "start": 24.799999237060547,
+          "end": 26.87999938428402,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": 26.8799991607666,
+          "end": 27.27999885380268,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": 27.439998626708984,
+          "end": 27.679998621344566,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "heard",
+          "start": 27.68000030517578,
+          "end": 28.080000072717667,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "us.",
+          "start": 28.079999923706055,
+          "end": 28.799999460577965,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay.",
+          "start": 28.799999237060547,
+          "end": 29.439998775720596,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "These",
+          "start": 29.439998626708984,
+          "end": 29.759998470544815,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "teddy's",
+          "start": 29.920000076293945,
+          "end": 30.479999542236328,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "all",
+          "start": 30.559999465942383,
+          "end": 30.719999462366104,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "mine,",
+          "start": 30.8799991607666,
+          "end": 31.439998775720596,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": 31.439998626708984,
+          "end": 31.679998621344566,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "these",
+          "start": 31.67999839782715,
+          "end": 31.91999839246273,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "are",
+          "start": 32.07999801635742,
+          "end": 32.319998010993004,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "all",
+          "start": 32.31999969482422,
+          "end": 32.5599996894598,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "mine.",
+          "start": 32.55999755859375,
+          "end": 33.440000757575035,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": 33.439998626708984,
+          "end": 34.079998165369034,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "now.",
+          "start": 34.07999801635742,
+          "end": 34.79999755322933,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What",
+          "start": 34.79999923706055,
+          "end": 35.2799990773201,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "about",
+          "start": 35.279998779296875,
+          "end": 35.59999877214432,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Gloria?",
+          "start": 35.7599983215332,
+          "end": 36.79999938607216,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": 36.79999923706055,
+          "end": 37.439998775720596,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "what",
+          "start": 37.439998626708984,
+          "end": 37.679998621344566,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "about",
+          "start": 37.91999816894531,
+          "end": 38.239998161792755,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Gloria?",
+          "start": 38.23999786376953,
+          "end": 39.440000757575035,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "She",
+          "start": 39.439998626708984,
+          "end": 39.8400003015995,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was",
+          "start": 39.84000015258789,
+          "end": 40.08000014722347,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": 40.07999801635742,
+          "end": 40.15999801456928,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Christmas",
+          "start": 40.15999984741211,
+          "end": 40.71999755501747,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "present",
+          "start": 40.71999740600586,
+          "end": 41.19999907910824,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": 41.20000076293945,
+          "end": 41.440000757575035,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "me",
+          "start": 41.439998626708984,
+          "end": 41.679998621344566,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "from",
+          "start": 41.68000030517578,
+          "end": 41.92000029981136,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Grand",
+          "start": 41.91999816894531,
+          "end": 42.23999801278114,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Dad.",
+          "start": 42.39999771118164,
+          "end": 43.19999907910824,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "But",
+          "start": 43.20000076293945,
+          "end": 43.520000755786896,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": 43.68000030517578,
+          "end": 44.000000298023224,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "didn't",
+          "start": 44.0,
+          "end": 44.31999969482422,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "get",
+          "start": 44.31999969482422,
+          "end": 44.5599996894598,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": 44.55999755859375,
+          "end": 44.71999755501747,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Christmas",
+          "start": 44.71999740600586,
+          "end": 45.11999908089638,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "present",
+          "start": 45.119998931884766,
+          "end": 45.44000060856342,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "from",
+          "start": 45.439998626708984,
+          "end": 45.599998623132706,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Grandad.",
+          "start": 45.599998474121094,
+          "end": 46.39999786019325,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Because",
+          "start": 46.39999771118164,
+          "end": 46.63999953866005,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": 46.63999938964844,
+          "end": 46.79999938607216,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "forgot",
+          "start": 46.79999923706055,
+          "end": 47.1999970972538,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": 47.20000076293945,
+          "end": 47.360000759363174,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was",
+          "start": 47.36000061035156,
+          "end": 47.520000606775284,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "born.",
+          "start": 47.52000045776367,
+          "end": 48.079998165369034,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": 48.07999801635742,
+          "end": 48.4799977093935,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": 48.47999954223633,
+          "end": 48.63999953866005,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "forgot",
+          "start": 48.63999938964844,
+          "end": 48.95999923348427,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": 48.959999084472656,
+          "end": 49.19999907910824,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "were",
+          "start": 49.20000076293945,
+          "end": 49.360000759363174,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "born.",
+          "start": 49.36000061035156,
+          "end": 50.08000014722347,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "So",
+          "start": 50.07999801635742,
+          "end": 50.399998009204865,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": 50.39999771118164,
+          "end": 50.71999770402908,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "said",
+          "start": 51.03999710083008,
+          "end": 51.35999709367752,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": 51.599998474121094,
+          "end": 51.839998319745064,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay,",
+          "start": 51.91999816894531,
+          "end": 52.31999786198139,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo.",
+          "start": 52.31999969482422,
+          "end": 53.1999970972538,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "She",
+          "start": 53.19999694824219,
+          "end": 53.44000060856342,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": 53.439998626708984,
+          "end": 53.679998621344566,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": 53.68000030517578,
+          "end": 53.8400003015995,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "both",
+          "start": 53.84000015258789,
+          "end": 54.079998165369034,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": 54.07999801635742,
+          "end": 54.23999801278114,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "us.",
+          "start": 54.23999786376953,
+          "end": 54.55999954044819,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes.",
+          "start": 54.55999755859375,
+          "end": 54.87999923527241,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    }
+  ]
+}
