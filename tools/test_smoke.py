@@ -47,6 +47,30 @@ def test_one_wrong_word_and_swapped_speakers():
     assert out["word_start_error"]["n"] == 4, out  # 'friend' unmatched
 
 
+def test_sung_dialogue_only():
+    ref = {"segments": [
+        {"start": 0.0, "end": 2.0, "speaker": "A", "sung": True,
+         "text": "Bom be dom bum bongos",
+         "words": [{"word": w, "start": i * 0.4, "end": i * 0.4 + 0.3, "speaker": "A"}
+                   for i, w in enumerate(["Bom", "be", "dom", "bum", "bongos"]) ]},
+        {"start": 2.5, "end": 4.0, "speaker": "A", "sung": False,
+         "text": "Hello there",
+         "words": [{"word": "Hello", "start": 2.5, "end": 3.0, "speaker": "A"},
+                   {"word": "there", "start": 3.0, "end": 3.5, "speaker": "A"}]},
+    ]}
+    hyp = {"segments": [
+        {"start": 0.0, "end": 2.0, "speaker": None, "text": "Bumbadumbadum",
+         "words": [{"word": "Bumbadumbadum", "start": 0.2, "end": 1.8, "speaker": None}]},
+        {"start": 2.5, "end": 4.0, "speaker": None, "text": "Hello there",
+         "words": [{"word": "Hello", "start": 2.5, "end": 3.0, "speaker": None},
+                   {"word": "there", "start": 3.0, "end": 3.5, "speaker": None}]},
+    ]}
+    out = score_mod.score_docs(ref, hyp)
+    assert out["wer"] > 0, out
+    assert out["wer_dialogue_only"] == 0.0, out
+    assert out["dialogue_only_counts"]["sung_reference_segments_excluded"] == 1, out
+
+
 def test_embeddings():
     payload = {
         "speakers_detected": 2,
@@ -66,5 +90,6 @@ def test_embeddings():
 if __name__ == "__main__":
     test_perfect()
     test_one_wrong_word_and_swapped_speakers()
+    test_sung_dialogue_only()
     test_embeddings()
     print("SMOKE OK")

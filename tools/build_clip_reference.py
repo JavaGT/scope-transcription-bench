@@ -46,26 +46,35 @@ def parse_srt(path):
 
 
 def clean_cue(raw):
-    """Return (text, speaker_label_or_None) after SDH cleaning."""
+    """Return (text, speaker_label_or_None, sung) after SDH cleaning.
+
+    Sung lines are marked with #...# in these subtitles (measured on Bluey
+    S01E01: scat/song syllables like '# Bom-be-dom-de-dom, bum bongos. #').
+    They are flagged, not deleted: word scores are reported dialogue-only
+    alongside all-in, because syllable slicing of singing is arbitrary.
+    """
+    sung = bool(re.search(r"#[^#]*#", TAG.sub("", raw)) or TAG.sub("", raw).strip().startswith("#"))
     t = TAG.sub("", raw)
     t = SDH.sub(" ", t)
+    t = t.replace("#", " ")
     t = " ".join(t.split())
     t = t.lstrip("-* ").strip()
     if not t or t == "seg 1":
-        return "", None
+        return "", None, sung
     m = LABEL.match(t)
     if m and len(m.group(1).split()) <= 3:
         speaker = re.sub(r"[^A-Z0-9]+", "_", m.group(1).strip().upper()).strip("_")
-        return m.group(2).strip(), speaker
-    return t, None
+        return m.group(2).strip(), speaker, sung
+    return t, None, sung
 
 
 def cleaned_cues(path):
     out = []
     for c in parse_srt(path):
-        text, speaker = clean_cue(c["raw"])
+        text, speaker, sung = clean_cue(c["raw"])
         if text:
-            out.append({"start": c["start"], "end": c["end"], "text": text, "speaker": speaker})
+            out.append({"start": c["start"], "end": c["end"], "text": text,
+                        "speaker": speaker, "sung": sung})
     return out
 
 
@@ -75,7 +84,8 @@ def pick_window(cues, duration, search_after, search_span=300):
     last_start = search_after + search_span
     while t <= last_start:
         window = [c for c in cues if c["end"] > t and c["start"] < t + duration]
-        chars = sum(len(c["text"]) for c in window)
+        # Speech density only: sung/chorus chars do not make a good test window.
+        chars = sum(len(c["text"]) for c in window if not c.get("sung"))
         score = chars
         if best is None or score > best[0]:
             best = (score, t, window)
@@ -127,6 +137,7 @@ def main() -> int:
             "start": round(max(0.0, c["start"] - start), 3),
             "end": round(min(a.duration, c["end"] - start), 3),
             "speaker": c["speaker"],
+            "sung": bool(c.get("sung")),
             "text": c["text"],
             "words": [],
         })
@@ -140,8 +151,10 @@ def main() -> int:
             "subrip) of the episode: colour tags removed, parenthesised SDH sound "
             "descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue "
             "marks removed, 'NAME:' speaker labels kept as speaker fields where present. "
-            "Window chosen as the most dialogue-dense 55 s after the intro. Cue times "
-            "are subtitle times rebased to the clip; word times are absent (null), not guessed."
+            "Window chosen as the most dialogue-dense 55 s after the intro "
+            "(sung/chorus cue characters do not count toward density). Cue times "
+            "are subtitle times rebased to the clip; word times are absent (null), not guessed. "
+            "Sung cue segments are flagged sung=true and also scored dialogue-only (see score.py)."
         ),
         "checked_by": "subtitle-derived draft 2026-12-10, ASR-cross-checked in scoring; HUMAN EAR-CHECK STILL PENDING (owner/listener must listen and correct before any accuracy claim is treated as final)",
         "checked_on": "2026-12-10 (draft)",

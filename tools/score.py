@@ -198,6 +198,31 @@ def score_docs(ref, hyp):
         out["wer_cer_reason"] = "hypothesis carries no words (diarization-only run); word scores come from the ASR tool runs"
     if cer_reason:
         out["cer_reason"] = cer_reason
+    # Dialogue-only scores: sung (chorus/scat) reference segments excluded.
+    # Subtitle syllable slicing of singing is arbitrary ("Bom-be-dom" vs
+    # "Bumbadumbadum"), so all-in WER alone would mostly measure that.
+    sung_segs = [s for s in (ref.get("segments") or []) if s.get("sung")]
+    if sung_segs:
+        intervals = [(float(s["start"]), float(s["end"]))
+                     for s in sung_segs if s.get("start") is not None and s.get("end") is not None]
+        def in_sung(t):
+            return t is not None and any(a <= t <= b for a, b in intervals)
+        ref_d = {"segments": [s for s in (ref.get("segments") or []) if not s.get("sung")]}
+        hyp_d = {"segments": [s for s in (hyp.get("segments") or [])
+                              if not (s.get("start") is not None and s.get("end") is not None
+                                      and in_sung((float(s["start"]) + float(s["end"])) / 2))]}
+        rw_d, hw_d = words_of(ref_d), words_of(hyp_d)
+        wer_d, cer_d, _ = wer_cer(rw_d, hw_d) if hw_d else (None, None, None)
+        out["wer_dialogue_only"] = wer_d
+        out["cer_dialogue_only"] = cer_d
+        out["dialogue_only_counts"] = {"reference_words": len(rw_d),
+                                       "hypothesis_words": len(hw_d),
+                                       "sung_reference_segments_excluded": len(sung_segs)}
+        out["dialogue_only_note"] = "hypothesis segments whose midpoint falls inside a sung reference segment are excluded"
+    else:
+        out["wer_dialogue_only"] = out["wer"]
+        out["cer_dialogue_only"] = out["cer"]
+        out["dialogue_only_note"] = "no sung segments in reference; dialogue-only equals all-in"
     out.update(timing_errors(rw, hw))
     # segment timing: ref segments matched to best-overlapping hyp segment
     start_errs, end_errs = [], []
