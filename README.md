@@ -216,9 +216,11 @@ fixes applied (`what about Gloria?`, `So you said,`), ASR improves too:
 turbo best at **10.6% WER** (medium/whisper.cpp/Qwen-1.7B 11.4%).
 
 **Hand-checked update — S02E01 clip-01 (owner ear-check, 2026-12-10):**
-reference hand-checked (speakers incl. UNKNOWN for the counter clerk,
-kept as-is). Rescored: Senko diarization accuracy **50.0%** (frame
-error 54.7%, 6 speakers found) vs sherpa-diarize **19.2%** (84.7%,
+reference hand-checked (speakers incl. CLERK for the counter clerk,
+renamed from UNKNOWN at owner request, plus the unambiguous Bluey
+pleading lines; two lines remain UNKNOWN: “Oh, music!” and
+“Dance mode!”). Rescored: Senko diarization accuracy **57.7%** (frame
+error 53.4%, 6 speakers found) vs sherpa-diarize **30.8%** (73.4%,
 7 speakers). ASR scores unchanged from draft (whisper.cpp best at
 19.2% WER). **All three clip-01 references are now hand-checked;**
 full-episode references remain subtitle drafts pending the same pass.

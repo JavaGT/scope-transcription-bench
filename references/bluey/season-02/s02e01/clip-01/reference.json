@@ -15,7 +15,7 @@
     {
       "start": 0.0,
       "end": 0.68,
-      "speaker": "UNKNOWN",
+      "speaker": "BLUEY",
       "sung": false,
       "text": "Are you gonna use your dance mode in here, Bingo?",
       "words": []
@@ -55,7 +55,7 @@
     {
       "start": 8.72,
       "end": 10.48,
-      "speaker": "UNKNOWN",
+      "speaker": "CLERK",
       "sung": false,
       "text": "Next please.",
       "words": []
@@ -63,7 +63,7 @@
     {
       "start": 10.48,
       "end": 11.68,
-      "speaker": "UNKNOWN",
+      "speaker": "CLERK",
       "sung": false,
       "text": "How can I help?",
       "words": []
@@ -79,7 +79,7 @@
     {
       "start": 13.68,
       "end": 16.48,
-      "speaker": "UNKNOWN",
+      "speaker": "CLERK",
       "sung": false,
       "text": "OK, I'll need to see two forms of ID please.",
       "words": []
@@ -111,7 +111,7 @@
     {
       "start": 23.08,
       "end": 26.88,
-      "speaker": "UNKNOWN",
+      "speaker": "BLUEY",
       "sung": false,
       "text": "Bingo, can I please use dance mode on your dad?",
       "words": []
@@ -127,7 +127,7 @@
     {
       "start": 28.68,
       "end": 29.8,
-      "speaker": "UNKNOWN",
+      "speaker": "BLUEY",
       "sung": false,
       "text": "Pretty please!",
       "words": []
@@ -143,7 +143,7 @@
     {
       "start": 32.88,
       "end": 34.56,
-      "speaker": "UNKNOWN",
+      "speaker": "BLUEY",
       "sung": false,
       "text": "Oh, thank you, thank you, thank you.",
       "words": []
@@ -159,7 +159,7 @@
     {
       "start": 37.64,
       "end": 40.08,
-      "speaker": "UNKNOWN",
+      "speaker": "CLERK",
       "sung": false,
       "text": "Uh, no, I can't use a gym card, mate.",
       "words": []
@@ -183,7 +183,7 @@
     {
       "start": 46.12,
       "end": 48.08,
-      "speaker": "UNKNOWN",
+      "speaker": "CLERK",
       "sung": false,
       "text": "Er, are you OK?",
       "words": []
@@ -207,7 +207,7 @@
     {
       "start": 51.12,
       "end": 54.2,
-      "speaker": "UNKNOWN",
+      "speaker": "CLERK",
       "sung": false,
       "text": "Oh, I'm sorry, we can only accept...",
       "words": []
@@ -215,7 +215,7 @@
     {
       "start": 54.32,
       "end": 55.0,
-      "speaker": "UNKNOWN",
+      "speaker": "CLERK",
       "sung": false,
       "text": "If you just stop dancing for a moment.",
       "words": []

@@ -152,7 +152,7 @@ Edit the line in the box — spelling and word changes here are the hand-check.<
 <pre id="out" hidden></pre>
 <script>
 const DATA = __DATA_JSON__;
-const SPEAKERS = ["BLUEY","BINGO","DAD","MUM","OTHER","BOTH","UNKNOWN"];
+const SPEAKERS = ["BLUEY","BINGO","DAD","MUM","CLERK","OTHER","BOTH","UNKNOWN"];
 let cur = 0, edits = {};
 function fmt(t){const m=Math.floor(t/60),s=Math.floor(t%60);return m+":"+(s<10?"0":"")+s;}
 function clipState(c){
