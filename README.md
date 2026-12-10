@@ -108,6 +108,24 @@ assign speakers per cue (existing Senko/sherpa turns can then be graded
 without re-running anything). The synthetic clip (known speakers A/B)
 is the interim scoreable diarization test.
 
+### Wave 6 — Hex Qwen3-ASR 0.6B + Hex Parakeet v3 (Server Mac mini)
+
+| Episode | Hex Qwen3-ASR 0.6B WER | Hex Parakeet v3 WER |
+| --- | --- | --- |
+| S01E01 | **41.3% all-in** (best all-in yet on this sung clip; dialogue-only n/a, untimed) | 44.0% all-in (n/a) |
+| S02E01 | 25.3% | 24.0% |
+| S03E01 | 16.8% | 19.7% |
+
+Both models were already installed in Hex’s store on Bard (549 GiB free
+there — rotation pressure on the mini is only its home disk), so no
+downloads were needed and nothing was removed. Elapsed 5–90 s (first
+run per model includes load); Hex RSS remains wrapper-only, not measured.
+
+Synthetic-grid note: regenerating the synthetic clip on the Mac mini
+produced **different audio** (voice timing differs by machine; SHA
+differs), so it runs as its own labelled variant `clip-01-srv` with its
+own generated reference — same script text, machine-specific rendition.
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
