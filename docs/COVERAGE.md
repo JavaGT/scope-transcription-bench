@@ -22,20 +22,20 @@ Admin runs are labelled too. “Clips” = 3 hand-checked Bluey clip-01s
 
 | Tool/model | Mac mini (M4) | Admin MacBook (M1/8GB) |
 | --- | --- | --- |
-| whispermlx medium-4bit | clips ✔ | synthetic ✔, Bluey clips queued (wave below) |
-| whispermlx large-v3-turbo | clips + full + synthetic-srv ✔ | synthetic no; Bluey queued (1.5 GB download rotation) |
-| whispermlx large-v3 (full) | not run (2.9 GB model) | not run (RAM-risky) |
-| whispermlx + pyannote `--diarize` | not run (no HF token there) | **probe queued** below (token in local Scope `.env`) |
-| mlx-whisper (plain CLI) | not run | not run (adapter + shared turbo cache; queued) |
+| whispermlx medium-4bit | clips ✔ | synthetic ✔, **Bluey clips ✔ (WERs identical to Mac mini)** |
+| whispermlx large-v3-turbo | clips + full + synthetic-srv ✔ | **Bluey clips ✔** (S03 10.6% / S02 33.6% / S01 dialogue 24.4%; 1.5 GB download once) |
+| whispermlx large-v3 (full) | not run (2.9 GB model) | not run (RAM-risky on 8 GB) |
+| whispermlx + pyannote `--diarize` | not run (no HF token there) | **probed 2026-12-11: GatedRepoError 401** — token from local Scope `.env` used env-only; account has not accepted pyannote agreement. Receipt recorded. Owner action: accept agreement at huggingface.co/pyannote/speaker-diarization-community-1, then re-probe. |
+| mlx-whisper (plain CLI) | not run | **Bluey clips ✔** (S02 19.2% ties best, S03 11.4%, S01 dialogue 40.2%; timestamp-token word times, no forced alignment) |
 | insanely-fast-whisper large-v3 MPS | not run | synthetic **timeout 900 s recorded**; Bluey not attempted (same combo) |
-| whisper.cpp turbo-q5_0 (token + seg) | clips + full (seg) ✔ | not installed — queued (brew + 547 MB, one-at-a-time rotation) |
-| sherpa-onnx Parakeet int8 | clips ✔ (models deleted after, rotation) | queued (venv + 640 MB rotation) |
-| sherpa-onnx Moonshine int8 | clips ✔ (deleted after) | queued (274 MB rotation) after Parakeet |
+| whisper.cpp turbo-q5_0 (token + seg) | clips + full (seg) ✔ | **seg clips ✔** (S01 dialogue 30.5% — better than Mac mini seg run, version/thread variance; S02 20.6%, S03 12.1%; brew + 547 MB model, sha matches Mac mini) |
+| sherpa-onnx Parakeet int8 | clips ✔ (models deleted after, rotation) | **clips ✔** (17.7/34.3/54.1% WER; 5–7 s/clip on M1; hashes identical to Mac mini download; cache deleted after) |
+| sherpa-onnx Moonshine int8 | clips ✔ (deleted after) | **clips ✔** (S03 78.0% — repetition loop on M1 vs 37.2% on Mac mini, same model hashes: decoding instability datapoint; deleted after) |
 | sherpa-onnx SenseVoice / Canary | not run (Hex SenseVoice covers SenseVoice weights) | not run |
 | Hex (13 models) | clips ✔ all 13; full ✔ Qwen3-0.6B + Parakeet Unified | not installed (44 MB app + ~700 MB/model rotation; dictation-shortcut clash caution — only if wanted) |
 | Handy app itself | absent | installed 0.10.3, **no file CLI exists** (models benched via equivalents) |
-| Senko diarization+embeddings | clips + full + synthetic ✔ | synthetic ✔ (100%), S03 clip ✔ (65.4%, identical to Mac mini), S01/S02 clips queued |
-| sherpa-diarize | clips + full + synthetic ✔ | not run (26 MB models, easy add) |
+| Senko diarization+embeddings | clips + full + synthetic ✔ | synthetic ✔ (100%), **Bluey clips ✔ all 3 (62.5/57.7/65.4% — identical to Mac mini)** |
+| sherpa-diarize | clips + full + synthetic ✔ | not run (26 MB models in venv already present — trivial add if wanted) |
 | pyannote diarization | blocked (gated/token) | probe queued (below) |
 | DiariZen / Sortformer / NeMo | skipped: NC weights / GPU-class installs (recorded in RESEARCH) | skipped |
 | Vosk | skipped: no macOS wheel | skipped |
@@ -43,33 +43,23 @@ Admin runs are labelled too. “Clips” = 3 hand-checked Bluey clip-01s
 | Voxtral / Kyutai / Seamless | skipped: streaming/no CLI, 2.3–8.8 GB, NC licence | skipped |
 | WhisperX / OpenAI-whisper | skipped: dominated by whispermlx/whisper.cpp on Mac | skipped |
 
-## Admin wave queue (exact, resume when this Mac is calm — guard decides)
+## Admin wave — DONE 2026-12-11 (except pyannote gate above)
 
-Full Bluey WAVs are already on Admin (`work/bluey-from-server/`, git-ignored,
-hash-verified) and clip slices at `work/bluey/season-XX/sXXeYY/clip-01.wav`.
-Episode label for Admin receipts: `bluey/season-XX/sXXeYY/clip-01-admin`;
-score vs the hand-checked `references/bluey/season-XX/sXXeYY/clip-01/reference.json`.
-S03 Senko already done (65.4%, matches Mac mini exactly).
+Completed on Admin MacBook Air (M1/8 GB), receipts under
+`results/bluey/season-XX/sXXeYY/clip-01-admin/`: Senko clips (identical
+scores to Mac mini), whispermlx medium + turbo (WERs match Mac mini;
+turbo S01 dialogue 24.4% vs 25.6% — tiny nondeterminism), whisper.cpp-seg
+(model sha identical; S01 sung clip much better than Mac mini seg run),
+sherpa Parakeet + Moonshine (models downloaded, run, deleted — hashes
+match Mac mini downloads; Moonshine S03 looped repetitions on M1),
+plain mlx-whisper turbo (new adapter). Machine load from other owner
+work caused several guard pauses; every run still executed only on GO.
+Left deliberately: Hex on Admin (dictation-shortcut clash risk; server
+covers all 13 Hex models), parakeet-mlx bf16 (2.4 GB; sherpa int8 covers
+the weights), sherpa SenseVoice/Canary ASR (Hex SenseVoice covered;
+Canary is the one small remaining ASR gap), faster-whisper (dominated
+by whisper.cpp), whispermlx large-v3 full model (RAM-risky on 8 GB).
 
-```bash
-cd ~/Development/scope-transcription-bench
-# 1. Senko remaining clips (venv already on Admin)
-for spec in "season-01 s01e01" "season-02 s02e01"; do set -- $spec
-  python3 tools/run_one.py --tool senko-diarize --episode bluey/$1/$2/clip-01-admin \
-    --audio work/bluey/$1/$2/clip-01.wav --timeout 600; done
-# 2. whispermlx medium clips (model cached), then turbo clips (1.5 GB download once)
-for spec in "season-03 s03e01" "season-01 s01e01" "season-02 s02e01"; do set -- $spec
-  python3 tools/run_one.py --tool whispermlx-medium-mlx-4bit --episode bluey/$1/$2/clip-01-admin \
-    --audio work/bluey/$1/$2/clip-01.wav --timeout 600; done
-# 3. pyannote probe (token from local Scope .env into env only; receipt never stores it)
-set -a; . ~/scope-transcription/.env; set +a
-python3 tools/run_one.py --tool whispermlx-large-v3-turbo-diarized \
-  --episode bluey/season-03/s03e01/clip-01-admin --audio work/bluey/season-03/s03e01/clip-01.wav --timeout 900
-#    ^ if gated/403 in run.log: record + stop; if done: run other clips + synthetic.
-# 4. whisper.cpp (brew install whisper-cpp; model 547MB to work/models/; seg variant)
-# 5. sherpa venv ~/Development/bench-venv-sherpa + Parakeet 640MB (run, delete), Moonshine 274MB (run, delete)
-# 6. mlx-whisper adapter (tools/run_one.py new branch) + turbo clips (shares HF cache)
-```
-
-Each step: `machine_guard.py` GO first (run_one enforces), commit receipts
-per tool, check `df -h ~` before each download (one large model at a time).
+Admin receipts live under `results/bluey/season-XX/sXXeYY/clip-01-admin/`
+scored vs the hand-checked clip references. The exact commands used are
+the `tools/run_one.py` invocations recorded in each `run.json`.

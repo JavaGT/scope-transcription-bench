@@ -227,6 +227,21 @@ error 47.2%, 6 speakers found) vs sherpa-diarize **34.6%** (61.7%,
 19.2% WER). **All three clip-01 references are now hand-checked;**
 full-episode references remain subtitle drafts pending the same pass.
 
+### Wave 11 — Admin MacBook wave (M1/8 GB, clips, hand-checked refs)
+
+Same clips on this smaller machine (receipts in `clip-01-admin/`):
+Senko diarization identical to Mac mini (62.5/57.7/65.4%); Whisper
+medium identical WERs; Whisper-turbo S03 10.6% / S02 33.6% / S01
+dialogue 24.4%; whisper.cpp-seg S03 12.1% / S02 20.6% / S01 dialogue
+30.5% (better than its Mac-mini seg run on the sung clip); sherpa
+Parakeet 17.7% (S03) in 5–7 s/clip; plain mlx-whisper ties best on
+S02 (19.2%). Two Admin-specific findings: Moonshine fell into a
+repetition loop on S03 (78% WER, 207 heard words vs 104 on Mac mini —
+same model hashes, decoding instability), and the pyannote diarization
+probe failed with **401 gated** (token account hasn’t accepted the
+pyannote agreement — one owner click on its HF page unblocks it).
+Full coverage audit: `docs/COVERAGE.md`.
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
