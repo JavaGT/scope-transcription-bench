@@ -1,0 +1,78 @@
+{
+  "tool": "apple-speech-analyzer-en",
+  "episode": "bluey/season-02/s02e01/clip-01-admin",
+  "audio": "work/bluey/season-02/s02e01/clip-01.wav",
+  "audio_sha256": "fc228e92eeb702621ace4956de55137c0fd1f90e5709e3fcce37f64602204bf8",
+  "status": "done",
+  "started_at": "2026-12-10T23:48:36.037705+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        1.98,
+        2.04,
+        2.27
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 85.1,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 900,
+  "nice": 10,
+  "command": [
+    "/Users/admin/Development/scope-transcription-bench/work/apple-speech-analyzer/transcribe",
+    "work/bluey/season-02/s02e01/clip-01.wav",
+    "--lang",
+    "en-US",
+    "--out",
+    "/Users/admin/Development/scope-transcription-bench/results/bluey/season-02/s02e01/clip-01-admin/apple-speech-analyzer-en/clip-01.applesa.json"
+  ],
+  "finished_at": "2026-12-10T23:48:36.950306+00:00",
+  "elapsed_seconds": 0.9,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      1.982421875,
+      2.04052734375,
+      2.2734375
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 20791296,
+    "peak_rss_mb": 19.8,
+    "peak_memory_footprint_bytes": 7210560,
+    "peak_memory_footprint_mb": 6.9,
+    "elapsed_real_s": 0.88,
+    "time_l_real_seconds": 0.88,
+    "cpu_user_s": 0.08,
+    "cpu_sys_s": 0.01,
+    "cpu_total_s": 0.09,
+    "page_faults": 3,
+    "instructions_retired": 1109174106,
+    "cycles_elapsed": 275937771
+  },
+  "gpu": {
+    "samples_n": 1,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-02/s02e01/clip-01-admin/apple-speech-analyzer-en/clip-01.applesa.json",
+  "log": "results/bluey/season-02/s02e01/clip-01-admin/apple-speech-analyzer-en/run.log",
+  "normalized_output": "results/bluey/season-02/s02e01/clip-01-admin/apple-speech-analyzer-en/transcript.normalized.json",
+  "segments": 26
+}

@@ -1,0 +1,818 @@
+{
+  "language" : "en-US",
+  "segments" : [
+    {
+      "end" : 3.3,
+      "start" : 0,
+      "text" : "No, I want to save it for somewhere special.",
+      "words" : [
+        {
+          "end" : 0.96,
+          "start" : 0,
+          "word" : "No,"
+        },
+        {
+          "end" : 1.14,
+          "start" : 0.96,
+          "word" : " I"
+        },
+        {
+          "end" : 1.32,
+          "start" : 1.14,
+          "word" : " want"
+        },
+        {
+          "end" : 1.44,
+          "start" : 1.32,
+          "word" : " to"
+        },
+        {
+          "end" : 1.56,
+          "start" : 1.44,
+          "word" : " save"
+        },
+        {
+          "end" : 1.8,
+          "start" : 1.56,
+          "word" : " it"
+        },
+        {
+          "end" : 2.04,
+          "start" : 1.8,
+          "word" : " for"
+        },
+        {
+          "end" : 2.28,
+          "start" : 2.04,
+          "word" : " somewhere"
+        },
+        {
+          "end" : 3.24,
+          "start" : 2.28,
+          "word" : " special."
+        }
+      ]
+    },
+    {
+      "end" : 5.34,
+      "start" : 3.3,
+      "text" : " Plus, there's no music here.",
+      "words" : [
+        {
+          "end" : 4.14,
+          "start" : 3.3,
+          "word" : " Plus,"
+        },
+        {
+          "end" : 4.44,
+          "start" : 4.14,
+          "word" : " there's"
+        },
+        {
+          "end" : 4.56,
+          "start" : 4.44,
+          "word" : " no"
+        },
+        {
+          "end" : 4.74,
+          "start" : 4.56,
+          "word" : " music"
+        },
+        {
+          "end" : 5.22,
+          "start" : 4.74,
+          "word" : " here."
+        }
+      ]
+    },
+    {
+      "end" : 6.66,
+      "start" : 5.34,
+      "text" : " Oh, yeah.",
+      "words" : [
+        {
+          "end" : 6.24,
+          "start" : 5.34,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 6.54,
+          "start" : 6.24,
+          "word" : " yeah."
+        }
+      ]
+    },
+    {
+      "end" : 8.22,
+      "start" : 6.66,
+      "text" : " Ah, what a shame.",
+      "words" : [
+        {
+          "end" : 7.44,
+          "start" : 6.66,
+          "word" : " Ah,"
+        },
+        {
+          "end" : 7.62,
+          "start" : 7.44,
+          "word" : " what"
+        },
+        {
+          "end" : 7.86,
+          "start" : 7.62,
+          "word" : " a"
+        },
+        {
+          "end" : 8.16,
+          "start" : 7.86,
+          "word" : " shame."
+        }
+      ]
+    },
+    {
+      "end" : 9.48,
+      "start" : 8.22,
+      "text" : " Next, please.",
+      "words" : [
+        {
+          "end" : 8.94,
+          "start" : 8.22,
+          "word" : " Next,"
+        },
+        {
+          "end" : 9.42,
+          "start" : 8.94,
+          "word" : " please."
+        }
+      ]
+    },
+    {
+      "end" : 11.1,
+      "start" : 9.48,
+      "text" : " How can I help?",
+      "words" : [
+        {
+          "end" : 10.38,
+          "start" : 9.48,
+          "word" : " How"
+        },
+        {
+          "end" : 10.62,
+          "start" : 10.38,
+          "word" : " can"
+        },
+        {
+          "end" : 10.74,
+          "start" : 10.62,
+          "word" : " I"
+        },
+        {
+          "end" : 11.04,
+          "start" : 10.74,
+          "word" : " help?"
+        }
+      ]
+    },
+    {
+      "end" : 13.02,
+      "start" : 11.1,
+      "text" : " I just need to change the address on this.",
+      "words" : [
+        {
+          "end" : 11.7,
+          "start" : 11.1,
+          "word" : " I"
+        },
+        {
+          "end" : 11.82,
+          "start" : 11.7,
+          "word" : " just"
+        },
+        {
+          "end" : 11.94,
+          "start" : 11.82,
+          "word" : " need"
+        },
+        {
+          "end" : 12.06,
+          "start" : 11.94,
+          "word" : " to"
+        },
+        {
+          "end" : 12.18,
+          "start" : 12.06,
+          "word" : " change"
+        },
+        {
+          "end" : 12.36,
+          "start" : 12.18,
+          "word" : " the"
+        },
+        {
+          "end" : 12.54,
+          "start" : 12.36,
+          "word" : " address"
+        },
+        {
+          "end" : 12.78,
+          "start" : 12.54,
+          "word" : " on"
+        },
+        {
+          "end" : 12.9,
+          "start" : 12.78,
+          "word" : " this."
+        }
+      ]
+    },
+    {
+      "end" : 13.8,
+      "start" : 13.02,
+      "text" : " Okay.",
+      "words" : [
+        {
+          "end" : 13.74,
+          "start" : 13.02,
+          "word" : " Okay."
+        }
+      ]
+    },
+    {
+      "end" : 15.96,
+      "start" : 13.8,
+      "text" : " I'll need to see two forms of ID, please.",
+      "words" : [
+        {
+          "end" : 14.28,
+          "start" : 13.8,
+          "word" : " I'll"
+        },
+        {
+          "end" : 14.34,
+          "start" : 14.28,
+          "word" : " need"
+        },
+        {
+          "end" : 14.46,
+          "start" : 14.34,
+          "word" : " to"
+        },
+        {
+          "end" : 14.58,
+          "start" : 14.46,
+          "word" : " see"
+        },
+        {
+          "end" : 14.88,
+          "start" : 14.58,
+          "word" : " two"
+        },
+        {
+          "end" : 15.18,
+          "start" : 14.88,
+          "word" : " forms"
+        },
+        {
+          "end" : 15.42,
+          "start" : 15.18,
+          "word" : " of"
+        },
+        {
+          "end" : 15.72,
+          "start" : 15.42,
+          "word" : " ID,"
+        },
+        {
+          "end" : 15.9,
+          "start" : 15.72,
+          "word" : " please."
+        }
+      ]
+    },
+    {
+      "end" : 17.34,
+      "start" : 15.96,
+      "text" : " Two?",
+      "words" : [
+        {
+          "end" : 16.98,
+          "start" : 15.96,
+          "word" : " Two?"
+        }
+      ]
+    },
+    {
+      "end" : 18.78,
+      "start" : 17.34,
+      "text" : " Oh, hang on, let me have a look.",
+      "words" : [
+        {
+          "end" : 17.58,
+          "start" : 17.34,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 17.82,
+          "start" : 17.58,
+          "word" : " hang"
+        },
+        {
+          "end" : 18.06,
+          "start" : 17.82,
+          "word" : " on,"
+        },
+        {
+          "end" : 18.24,
+          "start" : 18.06,
+          "word" : " let"
+        },
+        {
+          "end" : 18.36,
+          "start" : 18.24,
+          "word" : " me"
+        },
+        {
+          "end" : 18.48,
+          "start" : 18.36,
+          "word" : " have"
+        },
+        {
+          "end" : 18.54,
+          "start" : 18.48,
+          "word" : " a"
+        },
+        {
+          "end" : 18.72,
+          "start" : 18.54,
+          "word" : " look."
+        }
+      ]
+    },
+    {
+      "end" : 22.2,
+      "start" : 20.16,
+      "text" : " Ooh, music.",
+      "words" : [
+        {
+          "end" : 21.66,
+          "start" : 20.16,
+          "word" : " Ooh,"
+        },
+        {
+          "end" : 22.08,
+          "start" : 21.66,
+          "word" : " music."
+        }
+      ]
+    },
+    {
+      "end" : 25.38,
+      "start" : 22.2,
+      "text" : " Bingo, can I please use dance mode on your dad?",
+      "words" : [
+        {
+          "end" : 23.4,
+          "start" : 22.2,
+          "word" : " Bingo,"
+        },
+        {
+          "end" : 23.58,
+          "start" : 23.4,
+          "word" : " can"
+        },
+        {
+          "end" : 23.7,
+          "start" : 23.58,
+          "word" : " I"
+        },
+        {
+          "end" : 23.88,
+          "start" : 23.7,
+          "word" : " please"
+        },
+        {
+          "end" : 24.18,
+          "start" : 23.88,
+          "word" : " use"
+        },
+        {
+          "end" : 24.48,
+          "start" : 24.18,
+          "word" : " dance"
+        },
+        {
+          "end" : 24.78,
+          "start" : 24.48,
+          "word" : " mode"
+        },
+        {
+          "end" : 25.02,
+          "start" : 24.78,
+          "word" : " on"
+        },
+        {
+          "end" : 25.08,
+          "start" : 25.02,
+          "word" : " your"
+        },
+        {
+          "end" : 25.26,
+          "start" : 25.08,
+          "word" : " dad?"
+        }
+      ]
+    },
+    {
+      "end" : 29.16,
+      "start" : 25.38,
+      "text" : " Uh, well, it's just three, please.",
+      "words" : [
+        {
+          "end" : 27,
+          "start" : 25.38,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 27.42,
+          "start" : 27,
+          "word" : " well,"
+        },
+        {
+          "end" : 27.78,
+          "start" : 27.42,
+          "word" : " it's"
+        },
+        {
+          "end" : 27.96,
+          "start" : 27.78,
+          "word" : " just"
+        },
+        {
+          "end" : 28.8,
+          "start" : 27.96,
+          "word" : " three,"
+        },
+        {
+          "end" : 29.04,
+          "start" : 28.8,
+          "word" : " please."
+        }
+      ]
+    },
+    {
+      "end" : 32.16,
+      "start" : 30.06,
+      "text" : " Okay, yes.",
+      "words" : [
+        {
+          "end" : 31.56,
+          "start" : 30.06,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 32.1,
+          "start" : 31.56,
+          "word" : " yes."
+        }
+      ]
+    },
+    {
+      "end" : 34.02,
+      "start" : 32.16,
+      "text" : " Thank you, thank you, thank you.",
+      "words" : [
+        {
+          "end" : 33.12,
+          "start" : 32.16,
+          "word" : " Thank"
+        },
+        {
+          "end" : 33.36,
+          "start" : 33.12,
+          "word" : " you,"
+        },
+        {
+          "end" : 33.48,
+          "start" : 33.36,
+          "word" : " thank"
+        },
+        {
+          "end" : 33.66,
+          "start" : 33.48,
+          "word" : " you,"
+        },
+        {
+          "end" : 33.78,
+          "start" : 33.66,
+          "word" : " thank"
+        },
+        {
+          "end" : 33.9,
+          "start" : 33.78,
+          "word" : " you."
+        }
+      ]
+    },
+    {
+      "end" : 35.52,
+      "start" : 34.02,
+      "text" : " Well, I've got my gym card.",
+      "words" : [
+        {
+          "end" : 34.68,
+          "start" : 34.02,
+          "word" : " Well,"
+        },
+        {
+          "end" : 34.86,
+          "start" : 34.68,
+          "word" : " I've"
+        },
+        {
+          "end" : 34.92,
+          "start" : 34.86,
+          "word" : " got"
+        },
+        {
+          "end" : 34.98,
+          "start" : 34.92,
+          "word" : " my"
+        },
+        {
+          "end" : 35.1,
+          "start" : 34.98,
+          "word" : " gym"
+        },
+        {
+          "end" : 35.46,
+          "start" : 35.1,
+          "word" : " card."
+        }
+      ]
+    },
+    {
+      "end" : 37.08,
+      "start" : 35.52,
+      "text" : " I sort of got my picture on it.",
+      "words" : [
+        {
+          "end" : 35.7,
+          "start" : 35.52,
+          "word" : " I"
+        },
+        {
+          "end" : 36.06,
+          "start" : 35.7,
+          "word" : " sort"
+        },
+        {
+          "end" : 36.24,
+          "start" : 36.06,
+          "word" : " of"
+        },
+        {
+          "end" : 36.42,
+          "start" : 36.24,
+          "word" : " got"
+        },
+        {
+          "end" : 36.54,
+          "start" : 36.42,
+          "word" : " my"
+        },
+        {
+          "end" : 36.6,
+          "start" : 36.54,
+          "word" : " picture"
+        },
+        {
+          "end" : 36.84,
+          "start" : 36.6,
+          "word" : " on"
+        },
+        {
+          "end" : 36.96,
+          "start" : 36.84,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 39.6,
+      "start" : 37.08,
+      "text" : " Uh, no, I can't use a gym card, mate.",
+      "words" : [
+        {
+          "end" : 37.74,
+          "start" : 37.08,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 38.1,
+          "start" : 37.74,
+          "word" : " no,"
+        },
+        {
+          "end" : 38.28,
+          "start" : 38.1,
+          "word" : " I"
+        },
+        {
+          "end" : 38.64,
+          "start" : 38.28,
+          "word" : " can't"
+        },
+        {
+          "end" : 38.7,
+          "start" : 38.64,
+          "word" : " use"
+        },
+        {
+          "end" : 38.82,
+          "start" : 38.7,
+          "word" : " a"
+        },
+        {
+          "end" : 39,
+          "start" : 38.82,
+          "word" : " gym"
+        },
+        {
+          "end" : 39.3,
+          "start" : 39,
+          "word" : " card,"
+        },
+        {
+          "end" : 39.54,
+          "start" : 39.3,
+          "word" : " mate."
+        }
+      ]
+    },
+    {
+      "end" : 41.1,
+      "start" : 39.6,
+      "text" : " Oh, no.",
+      "words" : [
+        {
+          "end" : 40.68,
+          "start" : 39.6,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 40.98,
+          "start" : 40.68,
+          "word" : " no."
+        }
+      ]
+    },
+    {
+      "end" : 42.84,
+      "start" : 41.1,
+      "text" : " Dance mode.",
+      "words" : [
+        {
+          "end" : 42.36,
+          "start" : 41.1,
+          "word" : " Dance"
+        },
+        {
+          "end" : 42.72,
+          "start" : 42.36,
+          "word" : " mode."
+        }
+      ]
+    },
+    {
+      "end" : 47.22,
+      "start" : 45.84,
+      "text" : " Are you OK?",
+      "words" : [
+        {
+          "end" : 46.62,
+          "start" : 45.84,
+          "word" : " Are"
+        },
+        {
+          "end" : 46.74,
+          "start" : 46.62,
+          "word" : " you"
+        },
+        {
+          "end" : 47.16,
+          "start" : 46.74,
+          "word" : " OK?"
+        }
+      ]
+    },
+    {
+      "end" : 48.12,
+      "start" : 47.22,
+      "text" : " I'm fine.",
+      "words" : [
+        {
+          "end" : 47.82,
+          "start" : 47.22,
+          "word" : " I'm"
+        },
+        {
+          "end" : 48.06,
+          "start" : 47.82,
+          "word" : " fine."
+        }
+      ]
+    },
+    {
+      "end" : 49.02,
+      "start" : 48.12,
+      "text" : " Just ignore this.",
+      "words" : [
+        {
+          "end" : 48.3,
+          "start" : 48.12,
+          "word" : " Just"
+        },
+        {
+          "end" : 48.72,
+          "start" : 48.3,
+          "word" : " ignore"
+        },
+        {
+          "end" : 48.96,
+          "start" : 48.72,
+          "word" : " this."
+        }
+      ]
+    },
+    {
+      "end" : 50.94,
+      "start" : 49.02,
+      "text" : " No, How about my?",
+      "words" : [
+        {
+          "end" : 49.68,
+          "start" : 49.02,
+          "word" : " No,"
+        },
+        {
+          "end" : 49.98,
+          "start" : 49.68,
+          "word" : " How"
+        },
+        {
+          "end" : 50.16,
+          "start" : 49.98,
+          "word" : " about"
+        },
+        {
+          "end" : 50.88,
+          "start" : 50.16,
+          "word" : " my?"
+        }
+      ]
+    },
+    {
+      "end" : 53.76,
+      "start" : 50.94,
+      "text" : " Oh, I'm sorry, we can only accept.",
+      "words" : [
+        {
+          "end" : 51.42,
+          "start" : 50.94,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 51.78,
+          "start" : 51.42,
+          "word" : " I'm"
+        },
+        {
+          "end" : 52.02,
+          "start" : 51.78,
+          "word" : " sorry,"
+        },
+        {
+          "end" : 52.32,
+          "start" : 52.02,
+          "word" : " we"
+        },
+        {
+          "end" : 52.62,
+          "start" : 52.32,
+          "word" : " can"
+        },
+        {
+          "end" : 52.74,
+          "start" : 52.62,
+          "word" : " only"
+        },
+        {
+          "end" : 53.46,
+          "start" : 52.74,
+          "word" : " accept."
+        }
+      ]
+    }
+  ],
+  "text" : "No, I want to save it for somewhere special. Plus, there's no music here. Oh, yeah. Ah, what a shame. Next, please. How can I help? I just need to change the address on this. Okay. I'll need to see two forms of ID, please. Two? Oh, hang on, let me have a look. Ooh, music. Bingo, can I please use dance mode on your dad? Uh, well, it's just three, please. Okay, yes. Thank you, thank you, thank you. Well, I've got my gym card. I sort of got my picture on it. Uh, no, I can't use a gym card, mate. Oh, no. Dance mode. Are you OK? I'm fine. Just ignore this. No, How about my? Oh, I'm sorry, we can only accept."
+}
