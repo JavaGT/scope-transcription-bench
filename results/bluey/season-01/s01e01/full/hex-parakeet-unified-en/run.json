@@ -1,0 +1,62 @@
+{
+  "tool": "hex-parakeet-unified-en",
+  "episode": "bluey/season-01/s01e01/full",
+  "audio": "work/bluey/season-01/s01e01/full.wav",
+  "audio_sha256": "11d002a31dd5face5879fb632d4193be8a1938cc46e3d6c7e49eed64345ad3da",
+  "status": "done",
+  "started_at": "2026-12-10T15:56:41.411629+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        6.17,
+        4.29,
+        5.96
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 44.2,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 900,
+  "nice": 10,
+  "command": [
+    "bash",
+    "-c",
+    "hex transcribe --model parakeet_unified_en --json work/bluey/season-01/s01e01/full.wav > /Users/server/Development/scope-transcription-bench/results/bluey/season-01/s01e01/full/hex-parakeet-unified-en/full.hex.json"
+  ],
+  "finished_at": "2026-12-10T15:57:15.994676+00:00",
+  "elapsed_seconds": 34.54,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      7.55517578125,
+      4.8818359375,
+      6.10693359375
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 36257792,
+    "peak_rss_mb": 34.6,
+    "peak_memory_footprint_bytes": 1196344,
+    "peak_memory_footprint_mb": 1.1,
+    "time_l_real_seconds": 0.36
+  },
+  "raw_output": "results/bluey/season-01/s01e01/full/hex-parakeet-unified-en/full.hex.json",
+  "log": "results/bluey/season-01/s01e01/full/hex-parakeet-unified-en/run.log",
+  "normalized_output": "results/bluey/season-01/s01e01/full/hex-parakeet-unified-en/transcript.normalized.json",
+  "segments": 1
+}
