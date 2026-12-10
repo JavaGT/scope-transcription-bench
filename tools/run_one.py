@@ -83,10 +83,10 @@ def build_command(tool, audio, out_dir):
         return cmd, prefix + ".json"
     if tool.startswith("hex-"):
         hex_models = {
-            "hex-parakeet-unified-en": "parakeet-unified-en-0.6b",
-            "hex-granite-speech-5.0": "granite-speech-5.0-470m",
-            "hex-sensevoice-small": "sensevoice-small",
-            "hex-cohere-transcribe": "cohere-transcribe",
+            "hex-parakeet-unified-en": "parakeet_unified_en",
+            "hex-granite-speech-5.0": "granite_speech_5",
+            "hex-sensevoice-small": "sense_voice_small",
+            "hex-cohere-transcribe": "cohere_transcribe",
         }
         if tool not in hex_models:
             raise ValueError(f"unknown hex tool {tool!r} (see HEX_MODELS in run_one.py)")
