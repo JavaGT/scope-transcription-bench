@@ -1,0 +1,1056 @@
+{
+  "episode": "bluey/season-03/s03e01/clip-01",
+  "kind": "bluey-subtitle-derived",
+  "method": "Built automatically from the plain English subtitle track (stream 3, subrip) of the episode: colour tags removed, parenthesised SDH sound descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue marks removed, 'NAME:' speaker labels kept as speaker fields where present. Window chosen as the most dialogue-dense 55 s after the intro (sung/chorus cue characters do not count toward density). Cue times are subtitle times rebased to the clip; word times are absent (null), not guessed. Sung cue segments are flagged sung=true and also scored dialogue-only (see score.py).",
+  "checked_by": "subtitle-derived draft 2026-12-10, ASR-cross-checked in scoring; HUMAN EAR-CHECK STILL PENDING (owner/listener must listen and correct before any accuracy claim is treated as final)",
+  "checked_on": "2026-12-10 (draft)",
+  "window_start_seconds_in_episode": 0.0,
+  "window_duration_seconds": 420.0,
+  "source_srt_file_name": "bluey-s03e01-stream3.srt",
+  "source_srt_sha256": "00abfdd3bbe2510e700a7796f0cfefc056d35caf1a1788285f7671fc9756dc66",
+  "source_wav_file_name": "bluey-s03e01.wav",
+  "source_wav_sha256": "a19c18400088f92b9799f50429dfbdded94f92d2e7140fa402eb3e460039e0ed",
+  "subtitle_speakers_detected_in_cue_labels": [],
+  "segments": [
+    {
+      "start": 6.28,
+      "end": 8.28,
+      "speaker": null,
+      "sung": false,
+      "text": "Mum!",
+      "words": []
+    },
+    {
+      "start": 11.8,
+      "end": 13.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Dad!",
+      "words": []
+    },
+    {
+      "start": 17.76,
+      "end": 19.76,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo!",
+      "words": []
+    },
+    {
+      "start": 22.84,
+      "end": 25.2,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey!",
+      "words": []
+    },
+    {
+      "start": 27.08,
+      "end": 28.12,
+      "speaker": null,
+      "sung": false,
+      "text": "That one can go.",
+      "words": []
+    },
+    {
+      "start": 28.12,
+      "end": 29.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes, boss.",
+      "words": []
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Thanks, babe.",
+      "words": []
+    },
+    {
+      "start": 35.32,
+      "end": 36.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Why are you crying?",
+      "words": []
+    },
+    {
+      "start": 36.8,
+      "end": 39.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, it's just this room, sweetheart.",
+      "words": []
+    },
+    {
+      "start": 39.96,
+      "end": 45.04,
+      "speaker": null,
+      "sung": false,
+      "text": "How does a room make you cry? - Well, I guess it's not the room.",
+      "words": []
+    },
+    {
+      "start": 45.2,
+      "end": 47.4,
+      "speaker": null,
+      "sung": false,
+      "text": "It's who's been in it. - Oh.",
+      "words": []
+    },
+    {
+      "start": 48.0,
+      "end": 51.96,
+      "speaker": null,
+      "sung": false,
+      "text": "This was your first bed. - Yeah, then I moved into my room.",
+      "words": []
+    },
+    {
+      "start": 51.96,
+      "end": 57.04,
+      "speaker": null,
+      "sung": false,
+      "text": "And then it was Bingo's first bed. - Then she moved into my room?",
+      "words": []
+    },
+    {
+      "start": 57.04,
+      "end": 59.2,
+      "speaker": null,
+      "sung": false,
+      "text": "And now it's no one's.",
+      "words": []
+    },
+    {
+      "start": 60.56,
+      "end": 62.6,
+      "speaker": null,
+      "sung": false,
+      "text": "All right, so we're dumping the cot?",
+      "words": []
+    },
+    {
+      "start": 66.96,
+      "end": 69.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Mum, what's this room going to be now?",
+      "words": []
+    },
+    {
+      "start": 69.84,
+      "end": 73.8,
+      "speaker": null,
+      "sung": false,
+      "text": "It'll just be a spare room. - Can it bemybedroom?",
+      "words": []
+    },
+    {
+      "start": 73.8,
+      "end": 75.76,
+      "speaker": null,
+      "sung": false,
+      "text": "What, you two wanna change bedrooms?",
+      "words": []
+    },
+    {
+      "start": 75.76,
+      "end": 77.12,
+      "speaker": null,
+      "sung": false,
+      "text": "No, no, just me.",
+      "words": []
+    },
+    {
+      "start": 77.12,
+      "end": 81.28,
+      "speaker": null,
+      "sung": false,
+      "text": "I'll move into this room, and Bingo will stay in that room.",
+      "words": []
+    },
+    {
+      "start": 81.28,
+      "end": 84.0,
+      "speaker": null,
+      "sung": false,
+      "text": "Then we'll each have our own bedroom.",
+      "words": []
+    },
+    {
+      "start": 84.0,
+      "end": 86.12,
+      "speaker": null,
+      "sung": false,
+      "text": "Well, okay. - Hooray!",
+      "words": []
+    },
+    {
+      "start": 86.12,
+      "end": 89.04,
+      "speaker": null,
+      "sung": false,
+      "text": "As long as you're sure. - Okay, done.",
+      "words": []
+    },
+    {
+      "start": 89.04,
+      "end": 91.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Dad, can you move Bluey's bed into here, please?",
+      "words": []
+    },
+    {
+      "start": 91.56,
+      "end": 92.72,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, what?",
+      "words": []
+    },
+    {
+      "start": 92.72,
+      "end": 95.52,
+      "speaker": null,
+      "sung": false,
+      "text": "This episode of \"Bluey\" is called \"Bedroom\".",
+      "words": []
+    },
+    {
+      "start": 95.52,
+      "end": 97.2,
+      "speaker": null,
+      "sung": false,
+      "text": "Come on!",
+      "words": []
+    },
+    {
+      "start": 97.2,
+      "end": 100.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, can the watermelon rug go in my room?",
+      "words": []
+    },
+    {
+      "start": 100.68,
+      "end": 104.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Um, okay, but can we have a rug race first?",
+      "words": []
+    },
+    {
+      "start": 104.68,
+      "end": 106.64,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah! - Ready, set, go!",
+      "words": []
+    },
+    {
+      "start": 108.8,
+      "end": 110.04,
+      "speaker": null,
+      "sung": false,
+      "text": "I'm in the lead! I'm in the lead!",
+      "words": []
+    },
+    {
+      "start": 110.04,
+      "end": 111.6,
+      "speaker": null,
+      "sung": false,
+      "text": "Change! - Ah, no!",
+      "words": []
+    },
+    {
+      "start": 114.92,
+      "end": 116.32,
+      "speaker": null,
+      "sung": false,
+      "text": "Okay, bed's in.",
+      "words": []
+    },
+    {
+      "start": 116.32,
+      "end": 118.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Thanks, big fella. - Don't call me big fella.",
+      "words": []
+    },
+    {
+      "start": 118.56,
+      "end": 121.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, big fella, can you move my bed?",
+      "words": []
+    },
+    {
+      "start": 121.24,
+      "end": 122.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Aw, man!",
+      "words": []
+    },
+    {
+      "start": 124.0,
+      "end": 126.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Phew, done! - Thanks, Dad.",
+      "words": []
+    },
+    {
+      "start": 126.64,
+      "end": 129.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, Bingo, you moved your bed to where mine was.",
+      "words": []
+    },
+    {
+      "start": 129.44,
+      "end": 131.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Yeah, is that okay?",
+      "words": []
+    },
+    {
+      "start": 131.16,
+      "end": 132.24,
+      "speaker": null,
+      "sung": false,
+      "text": "Sure, that's fine.",
+      "words": []
+    },
+    {
+      "start": 132.24,
+      "end": 134.72,
+      "speaker": null,
+      "sung": false,
+      "text": "I did it, so we can still watch Malcolm.",
+      "words": []
+    },
+    {
+      "start": 134.72,
+      "end": 137.6,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, yeah. Good one. What's he doing?",
+      "words": []
+    },
+    {
+      "start": 137.6,
+      "end": 141.28,
+      "speaker": null,
+      "sung": false,
+      "text": "Not much. - Come on, Malcolm. Do something.",
+      "words": []
+    },
+    {
+      "start": 142.52,
+      "end": 144.0,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh, he heard us!",
+      "words": []
+    },
+    {
+      "start": 144.0,
+      "end": 148.48,
+      "speaker": null,
+      "sung": false,
+      "text": "Okay, these teddies are all mine. - And these are all mine.",
+      "words": []
+    },
+    {
+      "start": 148.48,
+      "end": 151.36,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes. Now, what about Gloria?",
+      "words": []
+    },
+    {
+      "start": 151.92,
+      "end": 154.0,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes, whataboutGloria?",
+      "words": []
+    },
+    {
+      "start": 154.52,
+      "end": 158.12,
+      "speaker": null,
+      "sung": false,
+      "text": "She was a Christmas present to me from Grandad,",
+      "words": []
+    },
+    {
+      "start": 158.12,
+      "end": 161.48,
+      "speaker": null,
+      "sung": false,
+      "text": "but you didn't get a Christmas present from Granddad.",
+      "words": []
+    },
+    {
+      "start": 161.48,
+      "end": 165.0,
+      "speaker": null,
+      "sung": false,
+      "text": "'Cause he forgot I was born. - Yes, he forgot you were born.",
+      "words": []
+    },
+    {
+      "start": 165.0,
+      "end": 169.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Soyousaid, \"It's okay, Bingo. She can be both of ours.\"",
+      "words": []
+    },
+    {
+      "start": 169.96,
+      "end": 173.36,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes, that's right. - So, whose room should she go in?",
+      "words": []
+    },
+    {
+      "start": 173.36,
+      "end": 175.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Hmm, she can go to yours.",
+      "words": []
+    },
+    {
+      "start": 176.08,
+      "end": 180.36,
+      "speaker": null,
+      "sung": false,
+      "text": "Thanks, Bluey, but how about she sleeps over at yours tonight?",
+      "words": []
+    },
+    {
+      "start": 180.36,
+      "end": 181.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, okay!",
+      "words": []
+    },
+    {
+      "start": 183.8,
+      "end": 185.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Bluey!",
+      "words": []
+    },
+    {
+      "start": 185.92,
+      "end": 189.52,
+      "speaker": null,
+      "sung": false,
+      "text": "Who keeps Lampy? - Oh, um, you can keep her.",
+      "words": []
+    },
+    {
+      "start": 190.24,
+      "end": 192.48,
+      "speaker": null,
+      "sung": false,
+      "text": "No, it's okay. You take Lampy.",
+      "words": []
+    },
+    {
+      "start": 192.48,
+      "end": 195.48,
+      "speaker": null,
+      "sung": false,
+      "text": "Thanks! - But can we play asleep/awake?",
+      "words": []
+    },
+    {
+      "start": 195.48,
+      "end": 196.64,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, okay!",
+      "words": []
+    },
+    {
+      "start": 196.64,
+      "end": 197.88,
+      "speaker": null,
+      "sung": false,
+      "text": "Asleep.",
+      "words": []
+    },
+    {
+      "start": 199.0,
+      "end": 200.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Awake. - Ah!",
+      "words": []
+    },
+    {
+      "start": 200.44,
+      "end": 201.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Asleep.",
+      "words": []
+    },
+    {
+      "start": 201.84,
+      "end": 202.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Awake. - Ah!",
+      "words": []
+    },
+    {
+      "start": 202.92,
+      "end": 204.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Asleep! Awake! Asleep!",
+      "words": []
+    },
+    {
+      "start": 204.4,
+      "end": 207.52,
+      "speaker": null,
+      "sung": false,
+      "text": "Awake! Asleep! Awake! Asleep! Awake!",
+      "words": []
+    },
+    {
+      "start": 214.0,
+      "end": 217.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Okay, kids. Into bed. Come on. Big D's ready for knock off.",
+      "words": []
+    },
+    {
+      "start": 217.92,
+      "end": 219.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Hey, hey, hey! Where are you going?",
+      "words": []
+    },
+    {
+      "start": 219.44,
+      "end": 221.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh yeah, I forgot.",
+      "words": []
+    },
+    {
+      "start": 221.68,
+      "end": 223.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Night, Bluey. - Night, Bingo!",
+      "words": []
+    },
+    {
+      "start": 223.96,
+      "end": 225.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Sleep tight. - You too.",
+      "words": []
+    },
+    {
+      "start": 225.84,
+      "end": 230.48,
+      "speaker": null,
+      "sung": false,
+      "text": "Don't let the bed bugs bite. Take care of Gloria and Lampy.",
+      "words": []
+    },
+    {
+      "start": 230.48,
+      "end": 231.52,
+      "speaker": null,
+      "sung": false,
+      "text": "Yes, I will, and...",
+      "words": []
+    },
+    {
+      "start": 231.52,
+      "end": 233.04,
+      "speaker": null,
+      "sung": false,
+      "text": "All right, come on. Come on.",
+      "words": []
+    },
+    {
+      "start": 235.0,
+      "end": 236.32,
+      "speaker": null,
+      "sung": false,
+      "text": "You all set, Bluey?",
+      "words": []
+    },
+    {
+      "start": 236.32,
+      "end": 237.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Yep.",
+      "words": []
+    },
+    {
+      "start": 237.4,
+      "end": 239.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Exciting!",
+      "words": []
+    },
+    {
+      "start": 239.44,
+      "end": 240.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Night. - Night!",
+      "words": []
+    },
+    {
+      "start": 240.96,
+      "end": 244.44,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh, tell Bingo to say good night to Malcolm for me.",
+      "words": []
+    },
+    {
+      "start": 244.44,
+      "end": 246.24,
+      "speaker": null,
+      "sung": false,
+      "text": "Okay. - G'night, Bingo.",
+      "words": []
+    },
+    {
+      "start": 246.24,
+      "end": 247.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Good night.",
+      "words": []
+    },
+    {
+      "start": 247.16,
+      "end": 248.12,
+      "speaker": null,
+      "sung": false,
+      "text": "Clear!",
+      "words": []
+    },
+    {
+      "start": 248.12,
+      "end": 251.6,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, Bluey wants you to say good night to Malcolm for her.",
+      "words": []
+    },
+    {
+      "start": 251.6,
+      "end": 252.88,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh, okay.",
+      "words": []
+    },
+    {
+      "start": 252.88,
+      "end": 254.4,
+      "speaker": null,
+      "sung": false,
+      "text": "Good night from Bluey, Malcolm!",
+      "words": []
+    },
+    {
+      "start": 254.4,
+      "end": 256.84,
+      "speaker": null,
+      "sung": false,
+      "text": "Because he might be wondering where I am.",
+      "words": []
+    },
+    {
+      "start": 256.84,
+      "end": 258.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Okay, come on. Into bed.",
+      "words": []
+    },
+    {
+      "start": 258.96,
+      "end": 260.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Night, Bingo. - Night.",
+      "words": []
+    },
+    {
+      "start": 261.72,
+      "end": 264.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Now, off to sleep, honey. - Okay, Mum.",
+      "words": []
+    },
+    {
+      "start": 269.12,
+      "end": 271.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Aw, yeah.",
+      "words": []
+    },
+    {
+      "start": 271.08,
+      "end": 272.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Couch.",
+      "words": []
+    },
+    {
+      "start": 272.92,
+      "end": 273.76,
+      "speaker": null,
+      "sung": false,
+      "text": "Bags-not! - Bags-not!",
+      "words": []
+    },
+    {
+      "start": 273.76,
+      "end": 275.04,
+      "speaker": null,
+      "sung": false,
+      "text": "Aw, biscuits!",
+      "words": []
+    },
+    {
+      "start": 275.04,
+      "end": 276.32,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, careful.",
+      "words": []
+    },
+    {
+      "start": 276.32,
+      "end": 278.32,
+      "speaker": null,
+      "sung": false,
+      "text": "Ah! - What's going on?",
+      "words": []
+    },
+    {
+      "start": 278.32,
+      "end": 280.28,
+      "speaker": null,
+      "sung": false,
+      "text": "It's okay. Bingo said I can have them.",
+      "words": []
+    },
+    {
+      "start": 280.28,
+      "end": 283.76,
+      "speaker": null,
+      "sung": false,
+      "text": "It's bedtime, kids. Come on. You should've done this earlier.",
+      "words": []
+    },
+    {
+      "start": 283.76,
+      "end": 285.72,
+      "speaker": null,
+      "sung": false,
+      "text": "But Bluey needs books.",
+      "words": []
+    },
+    {
+      "start": 285.72,
+      "end": 288.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Come on, hurry up.",
+      "words": []
+    },
+    {
+      "start": 289.88,
+      "end": 292.28,
+      "speaker": null,
+      "sung": false,
+      "text": "There, done. Night. - Night!",
+      "words": []
+    },
+    {
+      "start": 293.68,
+      "end": 296.96,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo! - It's okay. She can have it.",
+      "words": []
+    },
+    {
+      "start": 297.04,
+      "end": 301.88,
+      "speaker": null,
+      "sung": false,
+      "text": "Okay, that's the last thing. No more leaving your rooms, okay?",
+      "words": []
+    },
+    {
+      "start": 301.88,
+      "end": 304.92,
+      "speaker": null,
+      "sung": false,
+      "text": "It's bedtime. - Okay, Mama.",
+      "words": []
+    },
+    {
+      "start": 311.28,
+      "end": 313.28,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh!",
+      "words": []
+    },
+    {
+      "start": 318.52,
+      "end": 320.12,
+      "speaker": null,
+      "sung": false,
+      "text": "Huh?",
+      "words": []
+    },
+    {
+      "start": 323.16,
+      "end": 324.92,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, yeah!",
+      "words": []
+    },
+    {
+      "start": 329.32,
+      "end": 331.76,
+      "speaker": null,
+      "sung": false,
+      "text": "Sorry, Gloria. I forgot your bottle.",
+      "words": []
+    },
+    {
+      "start": 346.88,
+      "end": 348.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Bags-not! - Bags-not!",
+      "words": []
+    },
+    {
+      "start": 348.16,
+      "end": 350.48,
+      "speaker": null,
+      "sung": false,
+      "text": "Again! - Too good.",
+      "words": []
+    },
+    {
+      "start": 355.88,
+      "end": 357.48,
+      "speaker": null,
+      "sung": false,
+      "text": "What is going on here?",
+      "words": []
+    },
+    {
+      "start": 357.48,
+      "end": 358.92,
+      "speaker": null,
+      "sung": false,
+      "text": "I didn't leave the room.",
+      "words": []
+    },
+    {
+      "start": 358.92,
+      "end": 362.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Well, no messages either. Come on, it's bedtime.",
+      "words": []
+    },
+    {
+      "start": 362.56,
+      "end": 364.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Okay.",
+      "words": []
+    },
+    {
+      "start": 365.0,
+      "end": 366.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Are you okay, sweetie?",
+      "words": []
+    },
+    {
+      "start": 366.68,
+      "end": 369.48,
+      "speaker": null,
+      "sung": false,
+      "text": "I'm just not sure I've got everything I need.",
+      "words": []
+    },
+    {
+      "start": 369.48,
+      "end": 370.52,
+      "speaker": null,
+      "sung": false,
+      "text": "What?",
+      "words": []
+    },
+    {
+      "start": 370.52,
+      "end": 374.04,
+      "speaker": null,
+      "sung": false,
+      "text": "You've got your bed. You've got your books and a rug.",
+      "words": []
+    },
+    {
+      "start": 374.04,
+      "end": 375.6,
+      "speaker": null,
+      "sung": false,
+      "text": "You've even got the ladder.",
+      "words": []
+    },
+    {
+      "start": 375.6,
+      "end": 377.6,
+      "speaker": null,
+      "sung": false,
+      "text": "What else do you need?",
+      "words": []
+    },
+    {
+      "start": 381.8,
+      "end": 384.08,
+      "speaker": null,
+      "sung": false,
+      "text": "How about one last message?",
+      "words": []
+    },
+    {
+      "start": 385.0,
+      "end": 388.04,
+      "speaker": null,
+      "sung": false,
+      "text": "Good night, Missy. Good night, Leila.",
+      "words": []
+    },
+    {
+      "start": 388.04,
+      "end": 390.76,
+      "speaker": null,
+      "sung": false,
+      "text": "Good night, Grandpa Bob, wherever you are.",
+      "words": []
+    },
+    {
+      "start": 391.8,
+      "end": 393.48,
+      "speaker": null,
+      "sung": false,
+      "text": "Ooh!",
+      "words": []
+    },
+    {
+      "start": 393.48,
+      "end": 395.92,
+      "speaker": null,
+      "sung": false,
+      "text": "All good? - All good, big fella.",
+      "words": []
+    },
+    {
+      "start": 395.92,
+      "end": 398.08,
+      "speaker": null,
+      "sung": false,
+      "text": "But you'll have to move Bluey's bed back in the morning.",
+      "words": []
+    },
+    {
+      "start": 398.08,
+      "end": 400.76,
+      "speaker": null,
+      "sung": false,
+      "text": "Aw, what? Does she miss her old room?",
+      "words": []
+    },
+    {
+      "start": 400.76,
+      "end": 402.76,
+      "speaker": null,
+      "sung": false,
+      "text": "No.",
+      "words": []
+    },
+    {
+      "start": 403.24,
+      "end": 405.24,
+      "speaker": null,
+      "sung": false,
+      "text": "It's not the room.",
+      "words": []
+    },
+    {
+      "start": 407.6,
+      "end": 411.6,
+      "speaker": null,
+      "sung": false,
+      "text": "Captions were made with the support of NZ On Air.",
+      "words": []
+    },
+    {
+      "start": 411.6,
+      "end": 414.68,
+      "speaker": null,
+      "sung": false,
+      "text": "www.able.co.nz Copyright Able 2021",
+      "words": []
+    }
+  ]
+}
