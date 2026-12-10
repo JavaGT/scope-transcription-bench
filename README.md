@@ -74,6 +74,23 @@ whisper.cpp took 17–46 s/clip at ~850–880 MB real peak RSS.
 Hex SenseVoice/Cohere elapsed 3–128 s (warm service); Hex RSS remains
 wrapper-only, not measured (see Wave 2 note).
 
+### Wave 4 — whisper.cpp segment mode + sherpa-onnx (Server Mac mini)
+
+| Episode | whisper.cpp seg-mode dialogue WER | sherpa Parakeet v3 int8 WER | sherpa Moonshine Base WER |
+| --- | --- | --- | --- |
+| S01E01 | 46.0% (64.2% all-in; loops on songs) | 53.2% all-in (dialogue n/a: one whole-clip segment) | 68.8% all-in |
+| S02E01 | **19.2%** (same as token mode) | 35.6% | 71.2% |
+| S03E01 | 16.1% (same as token mode) | 21.9% | 37.2% |
+
+Segment mode confirms token-mode whisper.cpp scores (differences are
+segmentation, not words). Sherpa Parakeet took ~15 s/clip but ~1.9 GB
+RSS as run here; Moonshine is the weakest English option in this wave.
+Sherpa model files (913 MiB total) were **deleted after the runs** per
+rotation policy — sizes/hashes/URLs are in the stage receipts if a
+re-run is ever needed. Next: sherpa diarization (token-free second
+diarizer vs Senko), label-window clip-02s for scoreable who-spoke-when,
+and the gated pyannote run once an HF token exists on the Mac mini.
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
