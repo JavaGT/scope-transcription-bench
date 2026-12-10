@@ -27,15 +27,15 @@
     "best_speaker_mapping_hyp_to_ref": {
       "SPEAKER_01": "CLERK",
       "SPEAKER_02": "DAD",
-      "SPEAKER_03": "UNKNOWN",
-      "SPEAKER_04": "BINGO",
+      "SPEAKER_03": "BINGO",
+      "SPEAKER_04": "BLUEY",
       "SPEAKER_05": null,
-      "SPEAKER_06": "BLUEY"
+      "SPEAKER_06": null
     },
-    "ref_speaker_count": 5,
+    "ref_speaker_count": 4,
     "hyp_speaker_count": 6,
-    "speaker_count_error": 1,
-    "frame_speaker_error_0.1s": 0.5338,
+    "speaker_count_error": 2,
+    "frame_speaker_error_0.1s": 0.4913,
     "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
   }
 }

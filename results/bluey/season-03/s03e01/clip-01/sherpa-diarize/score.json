@@ -29,9 +29,9 @@
       "1": "BLUEY",
       "2": "BINGO"
     },
-    "ref_speaker_count": 5,
+    "ref_speaker_count": 4,
     "hyp_speaker_count": 3,
-    "speaker_count_error": -2,
+    "speaker_count_error": -1,
     "frame_speaker_error_0.1s": 0.5333,
     "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
   }
