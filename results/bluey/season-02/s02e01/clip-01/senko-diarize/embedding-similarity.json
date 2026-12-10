@@ -1,0 +1,35 @@
+{
+  "vector_dim": 192,
+  "centroid_cosine_between_speakers": {
+    "SPEAKER_01 vs SPEAKER_02": 0.5193,
+    "SPEAKER_01 vs SPEAKER_03": 0.5672,
+    "SPEAKER_01 vs SPEAKER_04": 0.5217,
+    "SPEAKER_01 vs SPEAKER_05": 0.4969,
+    "SPEAKER_01 vs SPEAKER_06": 0.5823,
+    "SPEAKER_02 vs SPEAKER_03": 0.6337,
+    "SPEAKER_02 vs SPEAKER_04": 0.5807,
+    "SPEAKER_02 vs SPEAKER_05": 0.7775,
+    "SPEAKER_02 vs SPEAKER_06": 0.5126,
+    "SPEAKER_03 vs SPEAKER_04": 0.7855,
+    "SPEAKER_03 vs SPEAKER_05": 0.5964,
+    "SPEAKER_03 vs SPEAKER_06": 0.5894,
+    "SPEAKER_04 vs SPEAKER_05": 0.5491,
+    "SPEAKER_04 vs SPEAKER_06": 0.548,
+    "SPEAKER_05 vs SPEAKER_06": 0.4626
+  },
+  "turn_cosine_same_speaker": {
+    "n": 22,
+    "mean": 0.6134,
+    "min": 0.4248,
+    "max": 0.7392
+  },
+  "turn_cosine_different_speakers": {
+    "n": 114,
+    "mean": 0.4472,
+    "min": 0.2897,
+    "max": 0.6981
+  },
+  "note": "null/empty means the payload carried no vectors for that group; nothing was invented",
+  "speakers_detected": 6,
+  "turns_with_vectors": 17
+}
