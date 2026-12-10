@@ -1,0 +1,163 @@
+{
+  "episode": "bluey/season-01/s01e01/clip-01",
+  "kind": "bluey-subtitle-derived",
+  "method": "Built automatically from the plain English subtitle track (stream 3, subrip) of the episode: colour tags removed, parenthesised SDH sound descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue marks removed, 'NAME:' speaker labels kept as speaker fields where present. Window chosen as the most dialogue-dense 55 s after the intro. Cue times are subtitle times rebased to the clip; word times are absent (null), not guessed.",
+  "checked_by": "subtitle-derived draft 2026-12-10, ASR-cross-checked in scoring; HUMAN EAR-CHECK STILL PENDING (owner/listener must listen and correct before any accuracy claim is treated as final)",
+  "checked_on": "2026-12-10 (draft)",
+  "window_start_seconds_in_episode": 45.0,
+  "window_duration_seconds": 55,
+  "source_srt_file_name": "bluey-s01e01-stream3.srt",
+  "source_srt_sha256": "a2ed32983f289ea5da87e2c5857799a4392391b3960ca1a163cbf98b50199667",
+  "source_wav_file_name": "bluey-s01e01.wav",
+  "source_wav_sha256": "11d002a31dd5face5879fb632d4193be8a1938cc46e3d6c7e49eed64345ad3da",
+  "subtitle_speakers_detected_in_cue_labels": [],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.52,
+      "speaker": null,
+      "text": "# Da-da-da-da, da-da-da-da, da-da-da-da-da-da! #",
+      "words": []
+    },
+    {
+      "start": 0.52,
+      "end": 2.96,
+      "speaker": null,
+      "text": "Hey, piano!",
+      "words": []
+    },
+    {
+      "start": 2.96,
+      "end": 5.64,
+      "speaker": null,
+      "text": "Ladies and gentlemen, I'm terribly sorry.",
+      "words": []
+    },
+    {
+      "start": 5.64,
+      "end": 9.44,
+      "speaker": null,
+      "text": "I seem to be having a little bit of trouble with my piano.",
+      "words": []
+    },
+    {
+      "start": 9.44,
+      "end": 10.96,
+      "speaker": null,
+      "text": "# Daddle-daddle-da, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 10.96,
+      "end": 14.64,
+      "speaker": null,
+      "text": "# Daddle-daddle, daddle-daddle, daddle-daddle-da! Dad, I want to be the piano.",
+      "words": []
+    },
+    {
+      "start": 14.64,
+      "end": 16.64,
+      "speaker": null,
+      "text": "No, it's still my turn.",
+      "words": []
+    },
+    {
+      "start": 16.72,
+      "end": 19.04,
+      "speaker": null,
+      "text": "Taking turns can be difficult.",
+      "words": []
+    },
+    {
+      "start": 19.04,
+      "end": 22.0,
+      "speaker": null,
+      "text": "Dad, he's had this many turns.",
+      "words": []
+    },
+    {
+      "start": 22.32,
+      "end": 24.36,
+      "speaker": null,
+      "text": "You can be the bum bongos.",
+      "words": []
+    },
+    {
+      "start": 24.36,
+      "end": 26.08,
+      "speaker": null,
+      "text": "# Bom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 26.08,
+      "end": 29.72,
+      "speaker": null,
+      "text": "# Bom-be-dom-de-dom, bum bongos. Bom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 29.72,
+      "end": 31.56,
+      "speaker": null,
+      "text": "# Dom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 31.56,
+      "end": 33.68,
+      "speaker": null,
+      "text": "# Bom-be-dom-de-dom, bum bongos. Ooh!",
+      "words": []
+    },
+    {
+      "start": 33.68,
+      "end": 35.56,
+      "speaker": null,
+      "text": "Island rhythms!",
+      "words": []
+    },
+    {
+      "start": 35.56,
+      "end": 38.04,
+      "speaker": null,
+      "text": "# Bom-be-dom-de-dom, bom-be-dom-de-dom, bum bongos.",
+      "words": []
+    },
+    {
+      "start": 38.04,
+      "end": 42.4,
+      "speaker": null,
+      "text": "This episode of Bluey is called The Magic Xylophone.",
+      "words": []
+    },
+    {
+      "start": 46.4,
+      "end": 48.6,
+      "speaker": null,
+      "text": "Where are the real bongos?",
+      "words": []
+    },
+    {
+      "start": 51.16,
+      "end": 52.72,
+      "speaker": null,
+      "text": "Bluey, look!",
+      "words": []
+    },
+    {
+      "start": 52.72,
+      "end": 54.6,
+      "speaker": null,
+      "text": "Huh? Oh no!",
+      "words": []
+    },
+    {
+      "start": 54.6,
+      "end": 55,
+      "speaker": null,
+      "text": "Quick, Bingo! Get the dinger thing! Let me up! Ahh!",
+      "words": []
+    }
+  ]
+}
