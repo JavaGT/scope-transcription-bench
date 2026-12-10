@@ -91,6 +91,9 @@ def build_command(tool, audio, out_dir):
             "hex-cohere-transcribe": "cohere_transcribe",
             "hex-qwen3-asr-0-6b": "qwen3_asr06_b",
             "hex-parakeet-v3": "parakeet_v3",
+            "hex-whisper-large-v3-turbo": "whisper_large_v3_turbo",
+            "hex-nemotron-3-5": "nemotron_3_5_asr",
+            "hex-qwen3-asr-1-7b": "qwen3_asr_1_7b",
         }
         if tool not in hex_models:
             raise ValueError(f"unknown hex tool {tool!r} (see HEX_MODELS in run_one.py)")
