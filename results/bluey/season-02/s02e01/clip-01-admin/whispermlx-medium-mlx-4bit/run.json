@@ -62,10 +62,18 @@
     "peak_rss_mb": 1426.7,
     "peak_memory_footprint_bytes": 5028272832,
     "peak_memory_footprint_mb": 4795.3,
-    "time_l_real_seconds": 7.96
+    "time_l_real_seconds": 18.02,
+    "elapsed_real_s": 18.02,
+    "cpu_user_s": 7.96,
+    "cpu_sys_s": 3.38,
+    "cpu_total_s": 11.34,
+    "page_faults": 11045,
+    "instructions_retired": 62895136846,
+    "cycles_elapsed": 32662913282
   },
   "raw_output": "results/bluey/season-02/s02e01/clip-01-admin/whispermlx-medium-mlx-4bit/clip-01.json",
   "log": "results/bluey/season-02/s02e01/clip-01-admin/whispermlx-medium-mlx-4bit/run.log",
   "normalized_output": "results/bluey/season-02/s02e01/clip-01-admin/whispermlx-medium-mlx-4bit/transcript.normalized.json",
-  "segments": 21
+  "segments": 21,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

@@ -3457,10 +3457,10 @@
   },
   "timing_stats": {
     "vad_time": 0.04,
-    "fbank_time": 0.04,
-    "embeddings_time": 0.07,
-    "clustering_time": 0.11,
-    "total_time": 0.26
+    "fbank_time": 0.03,
+    "embeddings_time": 0.05,
+    "clustering_time": 0.07,
+    "total_time": 0.19
   },
   "vad": [
     [

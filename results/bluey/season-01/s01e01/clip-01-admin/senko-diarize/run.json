@@ -59,11 +59,19 @@
     "peak_rss_mb": 392.0,
     "peak_memory_footprint_bytes": 281250304,
     "peak_memory_footprint_mb": 268.2,
-    "time_l_real_seconds": 3.71
+    "time_l_real_seconds": 8.69,
+    "elapsed_real_s": 8.69,
+    "cpu_user_s": 3.71,
+    "cpu_sys_s": 1.13,
+    "cpu_total_s": 4.84,
+    "page_faults": 7713,
+    "instructions_retired": 34163034800,
+    "cycles_elapsed": 13604099952
   },
   "raw_output": "results/bluey/season-01/s01e01/clip-01-admin/senko-diarize/clip-01.senko.json",
   "log": "results/bluey/season-01/s01e01/clip-01-admin/senko-diarize/run.log",
   "senko_payload": "results/bluey/season-01/s01e01/clip-01-admin/senko-diarize/senko.json",
   "normalized_output": "results/bluey/season-01/s01e01/clip-01-admin/senko-diarize/transcript.normalized.json",
-  "segments": 14
+  "segments": 14,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

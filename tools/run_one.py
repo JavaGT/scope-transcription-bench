@@ -20,6 +20,7 @@ import shlex
 import signal
 import subprocess
 import sys
+import threading
 import time
 from datetime import datetime, timezone
 
@@ -145,6 +146,22 @@ def build_command(tool, audio, out_dir):
     raise ValueError(f"unknown tool {tool!r} (see configs/tools.json)")
 
 
+def gpu_util_percent():
+    """System GPU 'Device Utilization %' from ioreg (unprivileged).
+
+    System-wide, not per-process: attributable to the bench run only
+    because runs are one-at-a-time. ANE utilization has no equivalent
+    unprivileged counter found (powermetrics needs sudo) — not faked.
+    """
+    try:
+        out = subprocess.run(["ioreg", "-r", "-c", "IOAccelerator", "-l"],
+                             capture_output=True, text=True, timeout=5).stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    m = re.search(r'"Device Utilization %"\s*=\s*(\d+)', out)
+    return int(m.group(1)) if m else None
+
+
 def parse_time_l(path):
     info = {"peak_rss_bytes": None, "peak_rss_mb": None}
     try:
@@ -161,9 +178,20 @@ def parse_time_l(path):
     if m:
         info["peak_memory_footprint_bytes"] = int(m.group(1))
         info["peak_memory_footprint_mb"] = round(int(m.group(1)) / (1024 * 1024), 1)
-    m = re.search(r"real\s+([0-9.]+)", text)
+    m = re.search(r"([0-9.]+)\s+real\s+([0-9.]+)\s+user\s+([0-9.]+)\s+sys", text)
     if m:
-        info["time_l_real_seconds"] = float(m.group(1))
+        real, user, sys_s = float(m.group(1)), float(m.group(2)), float(m.group(3))
+        info["elapsed_real_s"] = real
+        info["time_l_real_seconds"] = real  # corrected: older receipts held user time here
+        info["cpu_user_s"] = user
+        info["cpu_sys_s"] = sys_s
+        info["cpu_total_s"] = round(user + sys_s, 2)
+    for key, pat in (("page_faults", r"(\d+)\s+page faults"),
+                     ("instructions_retired", r"(\d+)\s+instructions retired"),
+                     ("cycles_elapsed", r"(\d+)\s+cycles elapsed")):
+        mm = re.search(pat, text)
+        if mm:
+            info[key] = int(mm.group(1))
     return info
 
 
@@ -231,6 +259,16 @@ def main() -> int:
             # tree (time -> nice -> tool), not just the /usr/bin/time wrapper.
             proc = subprocess.Popen(wrapped, stdout=log, stderr=subprocess.STDOUT,
                                     start_new_session=True)
+            gpu_samples = []
+            stop_evt = threading.Event()
+            def _sample_gpu():
+                while not stop_evt.is_set():
+                    v = gpu_util_percent()
+                    if v is not None:
+                        gpu_samples.append(v)
+                    stop_evt.wait(1.0)
+            sampler = threading.Thread(target=_sample_gpu, daemon=True)
+            sampler.start()
             try:
                 rc = proc.wait(timeout=timeout_s)
             except subprocess.TimeoutExpired:
@@ -240,6 +278,9 @@ def main() -> int:
                     pass
                 proc.wait(timeout=15)
                 raise
+            finally:
+                stop_evt.set()
+                sampler.join(timeout=6)
         status = "done" if rc == 0 and os.path.exists(raw_out) else "error"
     except subprocess.TimeoutExpired:
         status = "timeout"
@@ -250,6 +291,10 @@ def main() -> int:
         "elapsed_seconds": elapsed, "returncode": rc,
         "guard_after": {"loadavg": list(os.getloadavg())},
         "time_l": parse_time_l(timing_path),
+        "gpu": ({"samples_n": len(gpu_samples),
+                 "util_mean_pct": round(sum(gpu_samples) / len(gpu_samples), 1) if gpu_samples else None,
+                 "util_max_pct": max(gpu_samples) if gpu_samples else None,
+                 "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"} if 'gpu_samples' in dir() else {"samples_n": 0}),
         "raw_output": os.path.relpath(raw_out, REPO),
         "log": os.path.relpath(log_path, REPO),
     })

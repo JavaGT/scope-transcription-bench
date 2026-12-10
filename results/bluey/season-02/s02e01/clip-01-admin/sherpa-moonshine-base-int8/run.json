@@ -60,10 +60,18 @@
     "peak_rss_mb": 1303.2,
     "peak_memory_footprint_bytes": 1339593344,
     "peak_memory_footprint_mb": 1277.5,
-    "time_l_real_seconds": 23.7
+    "time_l_real_seconds": 7.2,
+    "elapsed_real_s": 7.2,
+    "cpu_user_s": 23.7,
+    "cpu_sys_s": 0.33,
+    "cpu_total_s": 24.03,
+    "page_faults": 13,
+    "instructions_retired": 182059225259,
+    "cycles_elapsed": 52043824251
   },
   "raw_output": "results/bluey/season-02/s02e01/clip-01-admin/sherpa-moonshine-base-int8/clip-01.sherpa.json",
   "log": "results/bluey/season-02/s02e01/clip-01-admin/sherpa-moonshine-base-int8/run.log",
   "normalized_output": "results/bluey/season-02/s02e01/clip-01-admin/sherpa-moonshine-base-int8/transcript.normalized.json",
-  "segments": 1
+  "segments": 1,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

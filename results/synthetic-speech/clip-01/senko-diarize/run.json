@@ -59,11 +59,19 @@
     "peak_rss_mb": 292.3,
     "peak_memory_footprint_bytes": 260278784,
     "peak_memory_footprint_mb": 248.2,
-    "time_l_real_seconds": 3.38
+    "time_l_real_seconds": 13.16,
+    "elapsed_real_s": 13.16,
+    "cpu_user_s": 3.38,
+    "cpu_sys_s": 1.14,
+    "cpu_total_s": 4.52,
+    "page_faults": 3604,
+    "instructions_retired": 32988686985,
+    "cycles_elapsed": 12840123791
   },
   "raw_output": "results/synthetic-speech/clip-01/senko-diarize/audio-16k.senko.json",
   "log": "results/synthetic-speech/clip-01/senko-diarize/run.log",
   "senko_payload": "results/synthetic-speech/clip-01/senko-diarize/senko.json",
   "normalized_output": "results/synthetic-speech/clip-01/senko-diarize/transcript.normalized.json",
-  "segments": 6
+  "segments": 6,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

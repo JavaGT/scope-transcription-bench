@@ -62,10 +62,18 @@
     "peak_rss_mb": 1422.2,
     "peak_memory_footprint_bytes": 4653685120,
     "peak_memory_footprint_mb": 4438.1,
-    "time_l_real_seconds": 6.32
+    "time_l_real_seconds": 12.88,
+    "elapsed_real_s": 12.88,
+    "cpu_user_s": 6.32,
+    "cpu_sys_s": 2.78,
+    "cpu_total_s": 9.1,
+    "page_faults": 10752,
+    "instructions_retired": 56382943987,
+    "cycles_elapsed": 26658678385
   },
   "raw_output": "results/synthetic-speech/clip-01/whispermlx-medium-mlx-4bit/audio-16k.json",
   "log": "results/synthetic-speech/clip-01/whispermlx-medium-mlx-4bit/run.log",
   "normalized_output": "results/synthetic-speech/clip-01/whispermlx-medium-mlx-4bit/transcript.normalized.json",
-  "segments": 6
+  "segments": 6,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }
