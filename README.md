@@ -144,6 +144,19 @@ Bluey clips, remaining installed Hex models (dialogue WER; S01 = all-in):
 | S02E01 | 31.5% | 42.5% | 21.2% |
 | S03E01 | 19.7% | 21.2% | **16.1%** (ties best) |
 
+### Wave 8 — last installed Hex models (Server Mac mini)
+
+| Episode | Orukeet | Fluid Speech Pro | Parakeet Ultra | Underdog Bark 3 Pro |
+| --- | --- | --- | --- | --- |
+| S01E01 | 45.9% all-in | error: `Hex timed out reading the audio` (receipt kept, retry queued) | 45.0% all-in | 46.8% all-in |
+| S02E01 | 26.0% | not run (error stop) | 24.0% | 24.7% |
+| S03E01 | 19.7% | error (first clip) | 19.0% | 19.0% |
+
+All four were already installed in Hex’s store (~740 MB each); nothing
+downloaded or removed. The Hex family clusters tightly (S02 24–26%,
+S03 19–20% for these four) — model choice inside Hex matters less than
+clip difficulty. Full-episode runs for the best tools are next.
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
