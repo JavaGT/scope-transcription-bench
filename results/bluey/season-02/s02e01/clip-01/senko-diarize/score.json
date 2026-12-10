@@ -30,12 +30,12 @@
       "SPEAKER_03": "BINGO",
       "SPEAKER_04": "BLUEY",
       "SPEAKER_05": null,
-      "SPEAKER_06": null
+      "SPEAKER_06": "UNKNOWN"
     },
-    "ref_speaker_count": 4,
+    "ref_speaker_count": 5,
     "hyp_speaker_count": 6,
-    "speaker_count_error": 2,
-    "frame_speaker_error_0.1s": 0.4913,
+    "speaker_count_error": 1,
+    "frame_speaker_error_0.1s": 0.472,
     "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
   }
 }

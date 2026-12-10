@@ -21,19 +21,19 @@
     "note": "matched by maximum overlap; null when no overlapping segments carry times"
   },
   "diarization": {
-    "speaker_label_accuracy": 0.3077,
+    "speaker_label_accuracy": 0.3462,
     "speaker_label_accuracy_reason": null,
     "segments_compared": 26,
     "best_speaker_mapping_hyp_to_ref": {
       "3": "DAD",
-      "0": "BLUEY",
+      "0": "BINGO",
       "2": "CLERK",
-      "8": "BINGO"
+      "5": "UNKNOWN"
     },
-    "ref_speaker_count": 4,
+    "ref_speaker_count": 5,
     "hyp_speaker_count": 7,
-    "speaker_count_error": 3,
-    "frame_speaker_error_0.1s": 0.7336,
+    "speaker_count_error": 2,
+    "frame_speaker_error_0.1s": 0.6165,
     "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
   }
 }
