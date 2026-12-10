@@ -1,0 +1,69 @@
+{
+  "tool": "sherpa-parakeet-v3-int8",
+  "episode": "bluey/season-03/s03e01/clip-01",
+  "audio": "work/bluey/season-03/s03e01/clip-01.wav",
+  "audio_sha256": "1ed338402a0823f841892ac934c1830bc87fe1a5d19b08c20203d5d7ec9f8c84",
+  "status": "done",
+  "started_at": "2026-12-10T14:33:22.721703+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        9.01,
+        10.15,
+        10.69
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 43.0,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/server/Development/bench-venv-sherpa/bin/python",
+    "/Users/server/Development/scope-transcription-bench/tools/sherpa_transcribe.py",
+    "--kind",
+    "parakeet",
+    "--model-dir",
+    "/Users/server/Development/scope-transcription-bench/work/models/sherpa-parakeet-v3-int8",
+    "--audio",
+    "work/bluey/season-03/s03e01/clip-01.wav",
+    "--out",
+    "/Users/server/Development/scope-transcription-bench/results/bluey/season-03/s03e01/clip-01/sherpa-parakeet-v3-int8/clip-01.sherpa.json"
+  ],
+  "finished_at": "2026-12-10T14:33:39.416368+00:00",
+  "elapsed_seconds": 16.65,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      8.31494140625,
+      9.91064453125,
+      10.5888671875
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 2024898560,
+    "peak_rss_mb": 1931.1,
+    "peak_memory_footprint_bytes": 2524515448,
+    "peak_memory_footprint_mb": 2407.6,
+    "time_l_real_seconds": 36.46
+  },
+  "raw_output": "results/bluey/season-03/s03e01/clip-01/sherpa-parakeet-v3-int8/clip-01.sherpa.json",
+  "log": "results/bluey/season-03/s03e01/clip-01/sherpa-parakeet-v3-int8/run.log",
+  "normalized_output": "results/bluey/season-03/s03e01/clip-01/sherpa-parakeet-v3-int8/transcript.normalized.json",
+  "segments": 1
+}
