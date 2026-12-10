@@ -137,11 +137,26 @@ def test_sherpa_normalizers():
     assert out2["segments"][0]["words"][0]["start"] is None, out2
 
 
+def test_sherpa_diarize_normalizer():
+    raw = {"segments": [
+        {"start": 0.0, "end": 1.5, "speaker": 0},
+        {"start": 1.5, "end": 3.0, "speaker": 1},
+        {"start": 3.0, "end": 4.0, "speaker": 0}],
+        "num_speakers": 2, "num_segments": 3}
+    out = normalize_mod.normalize("sherpa-diarize", raw)
+    assert out["kind"] == "diarization", out
+    assert out["speakers_detected"] == 2, out
+    assert [s["speaker"] for s in out["segments"]] == ["0", "1", "0"], out
+    assert all(s["text"] == "" and s["words"] == [] for s in out["segments"]), out
+    assert out["segments"][1]["start"] == 1.5 and out["segments"][1]["end"] == 3.0, out
+
+
 if __name__ == "__main__":
     test_perfect()
     test_one_wrong_word_and_swapped_speakers()
     test_sung_dialogue_only()
     test_whispercpp_and_hex_normalizers()
     test_sherpa_normalizers()
+    test_sherpa_diarize_normalizer()
     test_embeddings()
     print("SMOKE OK")

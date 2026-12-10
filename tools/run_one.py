@@ -111,6 +111,16 @@ def build_command(tool, audio, out_dir):
         cmd = [sherpa_py, script, "--kind", kind, "--model-dir", model_dir,
                "--audio", audio, "--out", out]
         return cmd, out
+    if tool == "sherpa-diarize":
+        sherpa_py = os.path.expanduser(os.environ.get(
+            "SHERPA_PYTHON", "~/Development/bench-venv-sherpa/bin/python"))
+        model_dir = os.path.join(REPO, "work", "models", "sherpa-diarize")
+        out = os.path.join(out_dir, stem + ".sherpa-diarize.json")
+        cmd = [sherpa_py, os.path.join(REPO, "tools", "sherpa_diarize.py"),
+               "--seg-model", os.path.join(model_dir, "model.int8.onnx"),
+               "--emb-model", os.path.join(model_dir, "wespeaker_en_voxceleb_resnet34_LM.onnx"),
+               "--audio", audio, "--out", out]
+        return cmd, out
     if tool == "senko-diarize":
         py = os.path.expanduser(os.environ.get(
             "SENKO_PYTHON", "~/scope-transcription/.venv-senko/bin/python"))

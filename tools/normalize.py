@@ -74,6 +74,22 @@ def from_senko(data, tool, model):
             "segments": segments}
 
 
+def from_sherpa_diarize(data, tool, model):
+    # sherpa-onnx segment speaker ids are ints (0-based); stringify so a
+    # speaker 0 label stays truthy downstream (score.py drops falsy labels).
+    segments = []
+    for s in (data.get("segments") or []):
+        spk = s.get("speaker")
+        segments.append({
+            "start": _f(s.get("start")), "end": _f(s.get("end")),
+            "speaker": str(spk) if spk is not None else None,
+            "text": "", "words": [],
+        })
+    return {"tool": tool, "model": model, "kind": "diarization",
+            "speakers_detected": data.get("num_speakers"),
+            "segments": segments}
+
+
 def from_whispercpp(data, tool, model):
     # whisper-cli -ojf (full JSON): {"transcription": [{"timestamps": {...},
     # "offsets": {"from": ms, "to": ms}, "text": "...", "tokens": [...]}]}
@@ -231,6 +247,7 @@ NORMALIZERS = {
     "hex-cohere-transcribe": from_hex,
     "insanely-fast-whisper-large-v3": from_insanely_fast,
     "senko-diarize": from_senko,
+    "sherpa-diarize": from_sherpa_diarize,
     "sherpa-parakeet-v3-int8": from_sherpa,
     "sherpa-moonshine-base-int8": from_sherpa,
 }
@@ -246,6 +263,7 @@ MODELS = {
     "hex-cohere-transcribe": "hex: cohere-transcribe (verify via hex model list)",
     "insanely-fast-whisper-large-v3": "openai/whisper-large-v3",
     "senko-diarize": "senko (CAM++, per-turn embeddings)",
+    "sherpa-diarize": "csukuangfj/sherpa-onnx-pyannote-segmentation-3-0 model.int8.onnx + wespeaker_en_voxceleb_resnet34_LM.onnx (FastClustering num_clusters=-1 threshold=0.5)",
     "sherpa-parakeet-v3-int8": "csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8 (nemo_transducer, num_threads=4)",
     "sherpa-moonshine-base-int8": "csukuangfj/sherpa-onnx-moonshine-base-en-int8",
 }
