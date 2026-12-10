@@ -1,13 +1,13 @@
 {
   "reference_words": 109,
-  "hypothesis_words": 233,
-  "wer": 1.7706,
-  "cer": 0.7622,
-  "wer_dialogue_only": 1.9459,
-  "cer_dialogue_only": 1.0773,
+  "hypothesis_words": 109,
+  "wer": 0.6422,
+  "cer": 0.5313,
+  "wer_dialogue_only": 0.7027,
+  "cer_dialogue_only": 0.6827,
   "dialogue_only_counts": {
     "reference_words": 74,
-    "hypothesis_words": 179,
+    "hypothesis_words": 86,
     "sung_reference_segments_excluded": 8
   },
   "dialogue_only_note": "hypothesis segments whose midpoint falls inside a sung reference segment are excluded",
@@ -15,12 +15,12 @@
   "word_start_error_reason": "reference or hypothesis has no matched word times",
   "segment_timing": {
     "start_error": {
-      "n": 20,
-      "mean_seconds": 2.0395
+      "n": 15,
+      "mean_seconds": 1.0447
     },
     "end_error": {
-      "n": 20,
-      "mean_seconds": 1.1265
+      "n": 15,
+      "mean_seconds": 1.1067
     },
     "note": "matched by maximum overlap; null when no overlapping segments carry times"
   },

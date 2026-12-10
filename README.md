@@ -55,6 +55,25 @@ work happens in the running Hex app, so treat Hex elapsed time as real
 and Hex RSS as not measured.** Turbo gains over medium-4bit are small
 on these draft references (better on S01, similar elsewhere).
 
+### Wave 3 — whisper.cpp q5_0 turbo + Hex SenseVoice/Cohere (Server Mac mini)
+
+Dialogue words wrong (draft references):
+
+| Episode | whisper.cpp turbo-q5_0 (token mode, rescored*) | Hex Cohere Transcribe | Hex SenseVoice Small |
+| --- | --- | --- | --- |
+| S01E01 | 70.3% dialogue (64.2% all-in) — loops on the sung clip | 53.2% all-in (dialogue n/a, untimed) | 56.0% all-in (n/a) |
+| S02E01 | **19.2% — best on this clip so far** | 22.6% | 42.5% |
+| S03E01 | 16.1% | 16.8% | 30.7% |
+
+\* whisper.cpp initially scored 48–177% wrong because its `-ml 1` output
+counts BPE sub-tokens and special tokens (`[_BEG_]`…) as words. The
+normaliser now merges sub-tokens into words and drops specials; the
+rescored receipts replaced the first scores (raw outputs unchanged,
+segment-mode variant queued as a separate configured run).
+whisper.cpp took 17–46 s/clip at ~850–880 MB real peak RSS.
+Hex SenseVoice/Cohere elapsed 3–128 s (warm service); Hex RSS remains
+wrapper-only, not measured (see Wave 2 note).
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:

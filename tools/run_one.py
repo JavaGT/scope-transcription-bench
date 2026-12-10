@@ -74,12 +74,14 @@ def build_command(tool, audio, out_dir):
                "--output_dir", out_dir, "--output_format", "json",
                "--language", "en", "--verbose", "False", "--diarize"]
         return cmd, os.path.join(out_dir, stem + ".json")
-    if tool == "whispercpp-large-v3-turbo-q5_0":
+    if tool.startswith("whispercpp-"):
         model = os.environ.get("BENCH_WHISPERCPP_MODEL",
                                os.path.join(REPO, "work", "models", "ggml-large-v3-turbo-q5_0.bin"))
         prefix = os.path.join(out_dir, stem + ".whispercpp")
-        cmd = ["whisper-cli", "-m", model, "-f", audio, "-l", "en",
-               "-ojf", "-ml", "1", "-of", prefix]
+        cmd = ["whisper-cli", "-m", model, "-f", audio, "-l", "en", "-ojf"]
+        if not tool.endswith("-seg"):
+            cmd += ["-ml", "1"]  # token mode; -seg variant = natural phrase segments
+        cmd += ["-of", prefix]
         return cmd, prefix + ".json"
     if tool.startswith("hex-"):
         hex_models = {

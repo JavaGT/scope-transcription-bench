@@ -1,47 +1,17 @@
 {
   "tool": "whispercpp-large-v3-turbo-q5_0",
-  "model": "ggml-large-v3-turbo-q5_0",
+  "model": "ggml-large-v3-turbo-q5_0 (token mode -ml 1)",
   "kind": "asr",
   "segments": [
     {
       "start": 0.0,
-      "end": 0.0,
-      "speaker": null,
-      "text": "[_BEG_]",
-      "words": [
-        {
-          "word": "[_BEG_]",
-          "start": 0.0,
-          "end": 0.0,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 0.0,
       "end": 0.2,
       "speaker": null,
-      "text": "No",
+      "text": "No,",
       "words": [
         {
-          "word": "No",
+          "word": "No,",
           "start": 0.0,
-          "end": 0.2,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 0.2,
-      "end": 0.4,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 0.2,
           "end": 0.35,
           "speaker": null,
           "score": null
@@ -157,33 +127,11 @@
       "start": 2.48,
       "end": 2.9,
       "speaker": null,
-      "text": "special",
+      "text": "special.",
       "words": [
         {
-          "word": "special",
+          "word": "special.",
           "start": 2.48,
-          "end": 2.9,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 2.9,
-      "end": 3.1,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 2.9,
-          "end": 3.1,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_155]",
-          "start": 3.1,
           "end": 3.1,
           "speaker": null,
           "score": null
@@ -194,25 +142,10 @@
       "start": 3.68,
       "end": 3.68,
       "speaker": null,
-      "text": "Plus",
+      "text": "Plus,",
       "words": [
         {
-          "word": "Plus",
-          "start": 3.68,
-          "end": 3.41,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 3.68,
-      "end": 3.68,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Plus,",
           "start": 3.68,
           "end": 3.56,
           "speaker": null,
@@ -224,26 +157,11 @@
       "start": 3.68,
       "end": 3.93,
       "speaker": null,
-      "text": "there",
+      "text": "there's",
       "words": [
         {
-          "word": "there",
+          "word": "there's",
           "start": 3.68,
-          "end": 3.89,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 3.93,
-      "end": 4.09,
-      "speaker": null,
-      "text": "'s",
-      "words": [
-        {
-          "word": "'s",
-          "start": 3.93,
           "end": 4.09,
           "speaker": null,
           "score": null
@@ -284,33 +202,11 @@
       "start": 4.63,
       "end": 4.93,
       "speaker": null,
-      "text": "here",
+      "text": "here.",
       "words": [
         {
-          "word": "here",
+          "word": "here.",
           "start": 4.63,
-          "end": 4.92,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 4.93,
-      "end": 5.2,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 4.93,
-          "end": 5.2,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_260]",
-          "start": 5.2,
           "end": 5.2,
           "speaker": null,
           "score": null
@@ -321,25 +217,10 @@
       "start": 5.96,
       "end": 5.96,
       "speaker": null,
-      "text": "Oh",
+      "text": "Oh,",
       "words": [
         {
-          "word": "Oh",
-          "start": 5.96,
-          "end": 5.43,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 5.96,
-      "end": 5.96,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Oh,",
           "start": 5.96,
           "end": 5.66,
           "speaker": null,
@@ -351,36 +232,14 @@
       "start": 5.96,
       "end": 6.12,
       "speaker": null,
-      "text": "yeah",
+      "text": "yeah.",
       "words": [
         {
-          "word": "yeah",
+          "word": "yeah.",
           "start": 5.96,
-          "end": 6.12,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 6.12,
-      "end": 6.48,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 6.12,
           "end": 6.42,
           "speaker": null,
           "score": null
-        },
-        {
-          "word": "[_TT_324]",
-          "start": 6.48,
-          "end": 6.48,
-          "speaker": null,
-          "score": null
         }
       ]
     },
@@ -388,25 +247,10 @@
       "start": 7.06,
       "end": 7.06,
       "speaker": null,
-      "text": "Ah",
+      "text": "Ah,",
       "words": [
         {
-          "word": "Ah",
-          "start": 7.06,
-          "end": 6.66,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 7.06,
-      "end": 7.06,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Ah,",
           "start": 7.06,
           "end": 6.84,
           "speaker": null,
@@ -448,36 +292,14 @@
       "start": 7.29,
       "end": 7.74,
       "speaker": null,
-      "text": "shame",
+      "text": "shame.",
       "words": [
         {
-          "word": "shame",
+          "word": "shame.",
           "start": 7.29,
-          "end": 7.74,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 7.74,
-      "end": 8.02,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 7.74,
           "end": 8.01,
           "speaker": null,
           "score": null
-        },
-        {
-          "word": "[_TT_401]",
-          "start": 8.02,
-          "end": 8.02,
-          "speaker": null,
-          "score": null
         }
       ]
     },
@@ -485,25 +307,10 @@
       "start": 8.62,
       "end": 8.62,
       "speaker": null,
-      "text": "Next",
+      "text": "Next,",
       "words": [
         {
-          "word": "Next",
-          "start": 8.62,
-          "end": 8.4,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 8.62,
-      "end": 8.62,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Next,",
           "start": 8.62,
           "end": 8.59,
           "speaker": null,
@@ -515,33 +322,11 @@
       "start": 8.62,
       "end": 9.17,
       "speaker": null,
-      "text": "please",
+      "text": "please.",
       "words": [
         {
-          "word": "please",
+          "word": "please.",
           "start": 8.62,
-          "end": 9.15,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 9.17,
-      "end": 9.46,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 9.17,
-          "end": 9.46,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_473]",
-          "start": 9.46,
           "end": 9.46,
           "speaker": null,
           "score": null
@@ -597,33 +382,11 @@
       "start": 10.3,
       "end": 10.78,
       "speaker": null,
-      "text": "help",
+      "text": "help?",
       "words": [
         {
-          "word": "help",
+          "word": "help?",
           "start": 10.3,
-          "end": 10.78,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 10.78,
-      "end": 11.16,
-      "speaker": null,
-      "text": "?",
-      "words": [
-        {
-          "word": "?",
-          "start": 10.78,
-          "end": 11.16,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_558]",
-          "start": 11.16,
           "end": 11.16,
           "speaker": null,
           "score": null
@@ -754,36 +517,14 @@
       "start": 12.87,
       "end": 13.0,
       "speaker": null,
-      "text": "this",
+      "text": "this.",
       "words": [
         {
-          "word": "this",
+          "word": "this.",
           "start": 12.87,
-          "end": 13.0,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 13.0,
-      "end": 13.22,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 13.0,
           "end": 13.21,
           "speaker": null,
           "score": null
-        },
-        {
-          "word": "[_TT_661]",
-          "start": 13.22,
-          "end": 13.22,
-          "speaker": null,
-          "score": null
         }
       ]
     },
@@ -791,25 +532,10 @@
       "start": 13.52,
       "end": 13.52,
       "speaker": null,
-      "text": "OK",
+      "text": "OK,",
       "words": [
         {
-          "word": "OK",
-          "start": 13.52,
-          "end": 13.36,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 13.52,
-      "end": 13.52,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "OK,",
           "start": 13.52,
           "end": 13.5,
           "speaker": null,
@@ -821,26 +547,11 @@
       "start": 13.52,
       "end": 13.57,
       "speaker": null,
-      "text": "I",
+      "text": "I'll",
       "words": [
         {
-          "word": "I",
+          "word": "I'll",
           "start": 13.52,
-          "end": 13.57,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 13.57,
-      "end": 13.77,
-      "speaker": null,
-      "text": "'ll",
-      "words": [
-        {
-          "word": "'ll",
-          "start": 13.57,
           "end": 13.73,
           "speaker": null,
           "score": null
@@ -941,26 +652,11 @@
       "start": 15.13,
       "end": 15.27,
       "speaker": null,
-      "text": "ID",
+      "text": "ID,",
       "words": [
         {
-          "word": "ID",
+          "word": "ID,",
           "start": 15.13,
-          "end": 15.27,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 15.27,
-      "end": 15.41,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 15.27,
           "end": 15.41,
           "speaker": null,
           "score": null
@@ -971,34 +667,12 @@
       "start": 15.41,
       "end": 15.84,
       "speaker": null,
-      "text": "please",
+      "text": "please.",
       "words": [
         {
-          "word": "please",
+          "word": "please.",
           "start": 15.41,
-          "end": 15.84,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 15.84,
-      "end": 16.14,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 15.84,
           "end": 16.11,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_807]",
-          "start": 16.14,
-          "end": 16.14,
           "speaker": null,
           "score": null
         }
@@ -1008,36 +682,14 @@
       "start": 16.44,
       "end": 16.53,
       "speaker": null,
-      "text": "Two",
+      "text": "Two?",
       "words": [
         {
-          "word": "Two",
+          "word": "Two?",
           "start": 16.44,
-          "end": 16.53,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 16.53,
-      "end": 16.92,
-      "speaker": null,
-      "text": "?",
-      "words": [
-        {
-          "word": "?",
-          "start": 16.53,
           "end": 16.9,
           "speaker": null,
           "score": null
-        },
-        {
-          "word": "[_TT_846]",
-          "start": 16.92,
-          "end": 16.92,
-          "speaker": null,
-          "score": null
         }
       ]
     },
@@ -1045,25 +697,10 @@
       "start": 17.22,
       "end": 17.22,
       "speaker": null,
-      "text": "Oh",
+      "text": "Oh,",
       "words": [
         {
-          "word": "Oh",
-          "start": 17.22,
-          "end": 17.05,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 17.22,
-      "end": 17.22,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Oh,",
           "start": 17.22,
           "end": 17.18,
           "speaker": null,
@@ -1090,26 +727,11 @@
       "start": 17.43,
       "end": 17.57,
       "speaker": null,
-      "text": "on",
+      "text": "on,",
       "words": [
         {
-          "word": "on",
+          "word": "on,",
           "start": 17.43,
-          "end": 17.49,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 17.57,
-      "end": 17.75,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 17.57,
           "end": 17.7,
           "speaker": null,
           "score": null
@@ -1180,36 +802,14 @@
       "start": 18.35,
       "end": 18.65,
       "speaker": null,
-      "text": "look",
+      "text": "look.",
       "words": [
         {
-          "word": "look",
+          "word": "look.",
           "start": 18.35,
-          "end": 18.54,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 18.65,
-      "end": 18.86,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 18.65,
           "end": 18.85,
           "speaker": null,
           "score": null
-        },
-        {
-          "word": "[_TT_943]",
-          "start": 18.86,
-          "end": 18.86,
-          "speaker": null,
-          "score": null
         }
       ]
     },
@@ -1217,25 +817,10 @@
       "start": 21.18,
       "end": 21.18,
       "speaker": null,
-      "text": "Oh",
+      "text": "Oh,",
       "words": [
         {
-          "word": "Oh",
-          "start": 21.18,
-          "end": 19.41,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 21.18,
-      "end": 21.18,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Oh,",
           "start": 21.18,
           "end": 19.96,
           "speaker": null,
@@ -1247,33 +832,11 @@
       "start": 21.18,
       "end": 21.34,
       "speaker": null,
-      "text": "music",
+      "text": "music!",
       "words": [
         {
-          "word": "music",
+          "word": "music!",
           "start": 21.18,
-          "end": 21.34,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 21.34,
-      "end": 22.18,
-      "speaker": null,
-      "text": "!",
-      "words": [
-        {
-          "word": "!",
-          "start": 21.34,
-          "end": 22.18,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_1109]",
-          "start": 22.18,
           "end": 22.18,
           "speaker": null,
           "score": null
@@ -1284,40 +847,10 @@
       "start": 22.84,
       "end": 22.84,
       "speaker": null,
-      "text": "B",
+      "text": "Bingo,",
       "words": [
         {
-          "word": "B",
-          "start": 22.84,
-          "end": 22.26,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 22.84,
-      "end": 22.84,
-      "speaker": null,
-      "text": "ingo",
-      "words": [
-        {
-          "word": "ingo",
-          "start": 22.84,
-          "end": 22.59,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 22.84,
-      "end": 22.84,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Bingo,",
           "start": 22.84,
           "end": 22.75,
           "speaker": null,
@@ -1449,33 +982,11 @@
       "start": 25.06,
       "end": 25.29,
       "speaker": null,
-      "text": "dad",
+      "text": "dad?",
       "words": [
         {
-          "word": "dad",
+          "word": "dad?",
           "start": 25.06,
-          "end": 25.27,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 25.29,
-      "end": 25.6,
-      "speaker": null,
-      "text": "?",
-      "words": [
-        {
-          "word": "?",
-          "start": 25.29,
-          "end": 25.6,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_1280]",
-          "start": 25.6,
           "end": 25.6,
           "speaker": null,
           "score": null
@@ -1486,25 +997,10 @@
       "start": 26.44,
       "end": 26.44,
       "speaker": null,
-      "text": "Uh",
+      "text": "Uh,",
       "words": [
         {
-          "word": "Uh",
-          "start": 26.44,
-          "end": 25.81,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 26.44,
-      "end": 26.44,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Uh,",
           "start": 26.44,
           "end": 26.02,
           "speaker": null,
@@ -1516,25 +1012,10 @@
       "start": 26.44,
       "end": 26.44,
       "speaker": null,
-      "text": "well",
+      "text": "well,",
       "words": [
         {
-          "word": "well",
-          "start": 26.44,
-          "end": 26.44,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 26.44,
-      "end": 26.65,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "well,",
           "start": 26.44,
           "end": 26.65,
           "speaker": null,
@@ -1546,26 +1027,11 @@
       "start": 26.65,
       "end": 26.88,
       "speaker": null,
-      "text": "it",
+      "text": "it's",
       "words": [
         {
-          "word": "it",
+          "word": "it's",
           "start": 26.65,
-          "end": 26.84,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 26.88,
-      "end": 27.07,
-      "speaker": null,
-      "text": "'s",
-      "words": [
-        {
-          "word": "'s",
-          "start": 26.88,
           "end": 27.07,
           "speaker": null,
           "score": null
@@ -1576,34 +1042,12 @@
       "start": 27.07,
       "end": 27.49,
       "speaker": null,
-      "text": "just",
+      "text": "just...",
       "words": [
         {
-          "word": "just",
+          "word": "just...",
           "start": 27.07,
-          "end": 27.49,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 27.49,
-      "end": 28.46,
-      "speaker": null,
-      "text": "...",
-      "words": [
-        {
-          "word": "...",
-          "start": 27.49,
           "end": 28.4,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_1423]",
-          "start": 28.46,
-          "end": 28.46,
           "speaker": null,
           "score": null
         }
@@ -1613,26 +1057,11 @@
       "start": 28.46,
       "end": 28.71,
       "speaker": null,
-      "text": "Honey",
+      "text": "Honey,",
       "words": [
         {
-          "word": "Honey",
+          "word": "Honey,",
           "start": 28.46,
-          "end": 28.67,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 28.71,
-      "end": 28.81,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 28.71,
           "end": 28.76,
           "speaker": null,
           "score": null
@@ -1643,33 +1072,11 @@
       "start": 28.81,
       "end": 29.11,
       "speaker": null,
-      "text": "please",
+      "text": "please.",
       "words": [
         {
-          "word": "please",
+          "word": "please.",
           "start": 28.81,
-          "end": 29.11,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 29.11,
-      "end": 29.28,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 29.11,
-          "end": 29.28,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_1464]",
-          "start": 29.28,
           "end": 29.28,
           "speaker": null,
           "score": null
@@ -1680,25 +1087,10 @@
       "start": 31.0,
       "end": 31.0,
       "speaker": null,
-      "text": "OK",
+      "text": "OK,",
       "words": [
         {
-          "word": "OK",
-          "start": 31.0,
-          "end": 29.94,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 31.0,
-      "end": 31.0,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "OK,",
           "start": 31.0,
           "end": 30.59,
           "speaker": null,
@@ -1710,33 +1102,11 @@
       "start": 31.0,
       "end": 31.58,
       "speaker": null,
-      "text": "yes",
+      "text": "yes.",
       "words": [
         {
-          "word": "yes",
+          "word": "yes.",
           "start": 31.0,
-          "end": 31.57,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 31.58,
-      "end": 32.58,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 31.58,
-          "end": 32.58,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_129]",
-          "start": 32.58,
           "end": 32.58,
           "speaker": null,
           "score": null
@@ -1762,26 +1132,11 @@
       "start": 32.84,
       "end": 32.93,
       "speaker": null,
-      "text": "you",
+      "text": "you,",
       "words": [
         {
-          "word": "you",
+          "word": "you,",
           "start": 32.84,
-          "end": 32.93,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 32.93,
-      "end": 33.02,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 32.93,
           "end": 33.02,
           "speaker": null,
           "score": null
@@ -1807,26 +1162,11 @@
       "start": 33.24,
       "end": 33.37,
       "speaker": null,
-      "text": "you",
+      "text": "you,",
       "words": [
         {
-          "word": "you",
+          "word": "you,",
           "start": 33.24,
-          "end": 33.37,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 33.37,
-      "end": 33.46,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 33.37,
           "end": 33.46,
           "speaker": null,
           "score": null
@@ -1852,33 +1192,11 @@
       "start": 33.68,
       "end": 33.81,
       "speaker": null,
-      "text": "you",
+      "text": "you.",
       "words": [
         {
-          "word": "you",
+          "word": "you.",
           "start": 33.68,
-          "end": 33.81,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 33.81,
-      "end": 33.98,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 33.81,
-          "end": 33.98,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_199]",
-          "start": 33.98,
           "end": 33.98,
           "speaker": null,
           "score": null
@@ -1889,25 +1207,10 @@
       "start": 34.4,
       "end": 34.4,
       "speaker": null,
-      "text": "Well",
+      "text": "Well,",
       "words": [
         {
-          "word": "Well",
-          "start": 34.4,
-          "end": 34.22,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 34.4,
-      "end": 34.4,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Well,",
           "start": 34.4,
           "end": 34.34,
           "speaker": null,
@@ -1919,25 +1222,10 @@
       "start": 34.4,
       "end": 34.4,
       "speaker": null,
-      "text": "I",
+      "text": "I've",
       "words": [
         {
-          "word": "I",
-          "start": 34.4,
-          "end": 34.4,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 34.4,
-      "end": 34.58,
-      "speaker": null,
-      "text": "'ve",
-      "words": [
-        {
-          "word": "'ve",
+          "word": "I've",
           "start": 34.4,
           "end": 34.58,
           "speaker": null,
@@ -1994,33 +1282,11 @@
       "start": 35.06,
       "end": 35.35,
       "speaker": null,
-      "text": "card",
+      "text": "card.",
       "words": [
         {
-          "word": "card",
+          "word": "card.",
           "start": 35.06,
-          "end": 35.29,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 35.35,
-      "end": 35.54,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 35.35,
-          "end": 35.54,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_277]",
-          "start": 35.54,
           "end": 35.54,
           "speaker": null,
           "score": null
@@ -2031,25 +1297,10 @@
       "start": 35.72,
       "end": 35.72,
       "speaker": null,
-      "text": "It",
+      "text": "It's",
       "words": [
         {
-          "word": "It",
-          "start": 35.72,
-          "end": 35.65,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 35.72,
-      "end": 35.76,
-      "speaker": null,
-      "text": "'s",
-      "words": [
-        {
-          "word": "'s",
+          "word": "It's",
           "start": 35.72,
           "end": 35.76,
           "speaker": null,
@@ -2151,33 +1402,11 @@
       "start": 36.89,
       "end": 37.0,
       "speaker": null,
-      "text": "it",
+      "text": "it.",
       "words": [
         {
-          "word": "it",
+          "word": "it.",
           "start": 36.89,
-          "end": 37.0,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 37.0,
-      "end": 37.22,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 37.0,
-          "end": 37.22,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_361]",
-          "start": 37.22,
           "end": 37.22,
           "speaker": null,
           "score": null
@@ -2188,25 +1417,10 @@
       "start": 37.44,
       "end": 37.44,
       "speaker": null,
-      "text": "Uh",
+      "text": "Uh,",
       "words": [
         {
-          "word": "Uh",
-          "start": 37.44,
-          "end": 37.36,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 37.44,
-      "end": 37.5,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Uh,",
           "start": 37.44,
           "end": 37.5,
           "speaker": null,
@@ -2218,26 +1432,11 @@
       "start": 37.5,
       "end": 37.64,
       "speaker": null,
-      "text": "no",
+      "text": "no,",
       "words": [
         {
-          "word": "no",
+          "word": "no,",
           "start": 37.5,
-          "end": 37.64,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 37.64,
-      "end": 37.77,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 37.64,
           "end": 37.71,
           "speaker": null,
           "score": null
@@ -2263,26 +1462,11 @@
       "start": 37.88,
       "end": 38.07,
       "speaker": null,
-      "text": "can",
+      "text": "can't",
       "words": [
         {
-          "word": "can",
+          "word": "can't",
           "start": 37.88,
-          "end": 38.07,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 38.07,
-      "end": 38.21,
-      "speaker": null,
-      "text": "'t",
-      "words": [
-        {
-          "word": "'t",
-          "start": 38.07,
           "end": 38.21,
           "speaker": null,
           "score": null
@@ -2338,26 +1522,11 @@
       "start": 38.72,
       "end": 39.01,
       "speaker": null,
-      "text": "card",
+      "text": "card,",
       "words": [
         {
-          "word": "card",
+          "word": "card,",
           "start": 38.72,
-          "end": 39.01,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 39.01,
-      "end": 39.15,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 39.01,
           "end": 39.14,
           "speaker": null,
           "score": null
@@ -2368,33 +1537,11 @@
       "start": 39.15,
       "end": 39.5,
       "speaker": null,
-      "text": "mate",
+      "text": "mate.",
       "words": [
         {
-          "word": "mate",
+          "word": "mate.",
           "start": 39.15,
-          "end": 39.42,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 39.5,
-      "end": 39.72,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 39.5,
-          "end": 39.72,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_486]",
-          "start": 39.72,
           "end": 39.72,
           "speaker": null,
           "score": null
@@ -2405,25 +1552,10 @@
       "start": 40.5,
       "end": 40.5,
       "speaker": null,
-      "text": "Oh",
+      "text": "Oh,",
       "words": [
         {
-          "word": "Oh",
-          "start": 40.5,
-          "end": 40.09,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 40.5,
-      "end": 40.5,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Oh,",
           "start": 40.5,
           "end": 40.46,
           "speaker": null,
@@ -2435,34 +1567,12 @@
       "start": 40.5,
       "end": 41.03,
       "speaker": null,
-      "text": "no",
+      "text": "no!",
       "words": [
         {
-          "word": "no",
+          "word": "no!",
           "start": 40.5,
-          "end": 40.71,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 41.03,
-      "end": 41.42,
-      "speaker": null,
-      "text": "!",
-      "words": [
-        {
-          "word": "!",
-          "start": 41.03,
           "end": 41.39,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_571]",
-          "start": 41.42,
-          "end": 41.42,
           "speaker": null,
           "score": null
         }
@@ -2487,33 +1597,11 @@
       "start": 41.98,
       "end": 42.33,
       "speaker": null,
-      "text": "mode",
+      "text": "mode!",
       "words": [
         {
-          "word": "mode",
+          "word": "mode!",
           "start": 41.98,
-          "end": 42.19,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 42.33,
-      "end": 42.64,
-      "speaker": null,
-      "text": "!",
-      "words": [
-        {
-          "word": "!",
-          "start": 42.33,
-          "end": 42.64,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_632]",
-          "start": 42.64,
           "end": 42.64,
           "speaker": null,
           "score": null
@@ -2524,25 +1612,10 @@
       "start": 45.54,
       "end": 45.54,
       "speaker": null,
-      "text": "Uh",
+      "text": "Uh,",
       "words": [
         {
-          "word": "Uh",
-          "start": 45.54,
-          "end": 43.24,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 45.54,
-      "end": 45.54,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Uh,",
           "start": 45.54,
           "end": 43.84,
           "speaker": null,
@@ -2584,33 +1657,11 @@
       "start": 45.66,
       "end": 46.26,
       "speaker": null,
-      "text": "OK",
+      "text": "OK?",
       "words": [
         {
-          "word": "OK",
+          "word": "OK?",
           "start": 45.66,
-          "end": 46.26,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 46.26,
-      "end": 47.2,
-      "speaker": null,
-      "text": "?",
-      "words": [
-        {
-          "word": "?",
-          "start": 46.26,
-          "end": 47.2,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_860]",
-          "start": 47.2,
           "end": 47.2,
           "speaker": null,
           "score": null
@@ -2621,25 +1672,10 @@
       "start": 47.66,
       "end": 47.66,
       "speaker": null,
-      "text": "I",
+      "text": "I'm",
       "words": [
         {
-          "word": "I",
-          "start": 47.66,
-          "end": 47.26,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 47.66,
-      "end": 47.66,
-      "speaker": null,
-      "text": "'m",
-      "words": [
-        {
-          "word": "'m",
+          "word": "I'm",
           "start": 47.66,
           "end": 47.39,
           "speaker": null,
@@ -2651,25 +1687,10 @@
       "start": 47.66,
       "end": 47.66,
       "speaker": null,
-      "text": "fine",
+      "text": "fine,",
       "words": [
         {
-          "word": "fine",
-          "start": 47.66,
-          "end": 47.66,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 47.66,
-      "end": 47.79,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "fine,",
           "start": 47.66,
           "end": 47.79,
           "speaker": null,
@@ -2711,33 +1732,11 @@
       "start": 48.46,
       "end": 48.73,
       "speaker": null,
-      "text": "this",
+      "text": "this.",
       "words": [
         {
-          "word": "this",
+          "word": "this.",
           "start": 48.46,
-          "end": 48.73,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 48.73,
-      "end": 48.96,
-      "speaker": null,
-      "text": ".",
-      "words": [
-        {
-          "word": ".",
-          "start": 48.73,
-          "end": 48.96,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_948]",
-          "start": 48.96,
           "end": 48.96,
           "speaker": null,
           "score": null
@@ -2748,26 +1747,11 @@
       "start": 49.12,
       "end": 49.14,
       "speaker": null,
-      "text": "Now",
+      "text": "Now,",
       "words": [
         {
-          "word": "Now",
+          "word": "Now,",
           "start": 49.12,
-          "end": 49.14,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 49.14,
-      "end": 49.26,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 49.14,
           "end": 49.26,
           "speaker": null,
           "score": null
@@ -2823,26 +1807,11 @@
       "start": 49.93,
       "end": 50.11,
       "speaker": null,
-      "text": "lip",
+      "text": "lipid",
       "words": [
         {
-          "word": "lip",
+          "word": "lipid",
           "start": 49.93,
-          "end": 50.11,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 50.11,
-      "end": 50.23,
-      "speaker": null,
-      "text": "id",
-      "words": [
-        {
-          "word": "id",
-          "start": 50.11,
           "end": 50.23,
           "speaker": null,
           "score": null
@@ -2853,33 +1822,11 @@
       "start": 50.23,
       "end": 50.55,
       "speaker": null,
-      "text": "card",
+      "text": "card?",
       "words": [
         {
-          "word": "card",
+          "word": "card?",
           "start": 50.23,
-          "end": 50.44,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 50.55,
-      "end": 50.7,
-      "speaker": null,
-      "text": "?",
-      "words": [
-        {
-          "word": "?",
-          "start": 50.55,
-          "end": 50.7,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_1035]",
-          "start": 50.7,
           "end": 50.7,
           "speaker": null,
           "score": null
@@ -2890,25 +1837,10 @@
       "start": 51.04,
       "end": 51.04,
       "speaker": null,
-      "text": "Oh",
+      "text": "Oh,",
       "words": [
         {
-          "word": "Oh",
-          "start": 51.04,
-          "end": 50.86,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 51.04,
-      "end": 51.04,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
+          "word": "Oh,",
           "start": 51.04,
           "end": 51.02,
           "speaker": null,
@@ -2920,26 +1852,11 @@
       "start": 51.04,
       "end": 51.1,
       "speaker": null,
-      "text": "I",
+      "text": "I'm",
       "words": [
         {
-          "word": "I",
+          "word": "I'm",
           "start": 51.04,
-          "end": 51.1,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 51.1,
-      "end": 51.25,
-      "speaker": null,
-      "text": "'m",
-      "words": [
-        {
-          "word": "'m",
-          "start": 51.1,
           "end": 51.25,
           "speaker": null,
           "score": null
@@ -2950,26 +1867,11 @@
       "start": 51.25,
       "end": 51.66,
       "speaker": null,
-      "text": "sorry",
+      "text": "sorry,",
       "words": [
         {
-          "word": "sorry",
+          "word": "sorry,",
           "start": 51.25,
-          "end": 51.66,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 51.66,
-      "end": 51.82,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 51.66,
           "end": 51.82,
           "speaker": null,
           "score": null
@@ -3025,33 +1927,11 @@
       "start": 52.54,
       "end": 53.1,
       "speaker": null,
-      "text": "accept",
+      "text": "accept...",
       "words": [
         {
-          "word": "accept",
+          "word": "accept...",
           "start": 52.54,
-          "end": 53.01,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 53.1,
-      "end": 53.78,
-      "speaker": null,
-      "text": "...",
-      "words": [
-        {
-          "word": "...",
-          "start": 53.1,
-          "end": 53.78,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_1189]",
-          "start": 53.78,
           "end": 53.78,
           "speaker": null,
           "score": null
@@ -3062,26 +1942,11 @@
       "start": 53.78,
       "end": 53.87,
       "speaker": null,
-      "text": "Oh",
+      "text": "Oh,",
       "words": [
         {
-          "word": "Oh",
+          "word": "Oh,",
           "start": 53.78,
-          "end": 53.87,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 53.87,
-      "end": 53.96,
-      "speaker": null,
-      "text": ",",
-      "words": [
-        {
-          "word": ",",
-          "start": 53.87,
           "end": 53.96,
           "speaker": null,
           "score": null
@@ -3137,33 +2002,11 @@
       "start": 54.37,
       "end": 54.55,
       "speaker": null,
-      "text": "just",
+      "text": "just...",
       "words": [
         {
-          "word": "just",
+          "word": "just...",
           "start": 54.37,
-          "end": 54.55,
-          "speaker": null,
-          "score": null
-        }
-      ]
-    },
-    {
-      "start": 54.55,
-      "end": 55.0,
-      "speaker": null,
-      "text": "...",
-      "words": [
-        {
-          "word": "...",
-          "start": 54.55,
-          "end": 55.0,
-          "speaker": null,
-          "score": null
-        },
-        {
-          "word": "[_TT_1250]",
-          "start": 55.0,
           "end": 55.0,
           "speaker": null,
           "score": null

@@ -1,21 +1,21 @@
 {
   "reference_words": 146,
-  "hypothesis_words": 171,
-  "wer": 0.4795,
-  "cer": 0.4562,
-  "wer_dialogue_only": 0.4795,
-  "cer_dialogue_only": 0.4562,
+  "hypothesis_words": 134,
+  "wer": 0.1918,
+  "cer": 0.1495,
+  "wer_dialogue_only": 0.1918,
+  "cer_dialogue_only": 0.1495,
   "dialogue_only_note": "no sung segments in reference; dialogue-only equals all-in",
   "word_start_error": null,
   "word_start_error_reason": "reference or hypothesis has no matched word times",
   "segment_timing": {
     "start_error": {
       "n": 26,
-      "mean_seconds": 0.585
+      "mean_seconds": 0.7004
     },
     "end_error": {
       "n": 26,
-      "mean_seconds": 0.8431
+      "mean_seconds": 0.8642
     },
     "note": "matched by maximum overlap; null when no overlapping segments carry times"
   },

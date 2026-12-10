@@ -96,13 +96,20 @@ def test_embeddings():
 
 def test_whispercpp_and_hex_normalizers():
     wc = {"transcription": [
+        {"offsets": {"from": 0, "to": 100}, "text": "",
+         "tokens": [{"text": "[_BEG_]", "offsets": {"from": 0, "to": 100}}]},
         {"offsets": {"from": 0, "to": 1200}, "text": " Hello",
          "tokens": [{"text": " Hello", "offsets": {"from": 0, "to": 1200}}]},
         {"offsets": {"from": 1200, "to": 2000}, "text": " there",
          "tokens": [{"text": " there", "offsets": {"from": 1200, "to": 2000}}]},
+        {"offsets": {"from": 2000, "to": 2400}, "text": " bed",
+         "tokens": [{"text": " bed", "offsets": {"from": 2000, "to": 2400}}]},
+        {"offsets": {"from": 2400, "to": 2600}, "text": "'s",
+         "tokens": [{"text": "'s", "offsets": {"from": 2400, "to": 2600}}]},
     ]}
     out = normalize_mod.normalize("whispercpp-large-v3-turbo-q5_0", wc)
-    assert [w["word"] for s in out["segments"] for w in s["words"]] == ["Hello", "there"], out
+    words_flat = [w["word"] for s in out["segments"] for w in s["words"]]
+    assert words_flat == ["Hello", "there", "bed's"], words_flat
     assert out["segments"][0]["words"][0]["start"] == 0.0, out
     hx = {"_plain_text": "hello there friend"}
     out2 = normalize_mod.normalize("hex-parakeet-unified-en", hx)

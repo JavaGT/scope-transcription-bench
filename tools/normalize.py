@@ -77,33 +77,57 @@ def from_senko(data, tool, model):
 def from_whispercpp(data, tool, model):
     # whisper-cli -ojf (full JSON): {"transcription": [{"timestamps": {...},
     # "offsets": {"from": ms, "to": ms}, "text": "...", "tokens": [...]}]}
-    # With -ml 1 each transcription entry is a single token/word.
-    segments = []
-    for seg in data.get("transcription") or []:
+    # Tokens are BPE subwords (e.g. " bed" + "'s"), and -ml 1 puts one token
+    # per entry. Words are reconstructed GLOBALLY: a token starting with a
+    # space starts a new word, otherwise it continues the previous word.
+    # Special tokens ([_BEG_], [_TT_52], ...) are dropped entirely.
+    import re as _re
+    entries = data.get("transcription") or []
+    seg_words = {i: [] for i in range(len(entries))}
+    seg_meta = []
+    cur = None  # {word, start, end, speaker, seg}
+    def flush():
+        nonlocal cur
+        if cur and cur["word"].strip():
+            seg_words[cur["seg"]].append({"word": cur["word"], "start": cur["start"],
+                                          "end": cur["end"], "speaker": cur["speaker"],
+                                          "score": cur["score"]})
+        cur = None
+    for idx, seg in enumerate(entries):
         off = seg.get("offsets") or {}
-        start = _f(off.get("from"))
-        start = start / 1000 if start is not None else None
-        end = _f(off.get("to"))
-        end = end / 1000 if end is not None else None
-        words = []
+        s0 = _f(off.get("from")); e0 = _f(off.get("to"))
+        seg_meta.append({"start": s0 / 1000 if s0 is not None else None,
+                         "end": e0 / 1000 if e0 is not None else None,
+                         "speaker": seg.get("speaker")})
         for tok in seg.get("tokens") or []:
+            raw_tok = str(tok.get("text", ""))
+            if _re.fullmatch(r"\[.*_.*\]", raw_tok.strip()):
+                continue  # special token: [_BEG_], [_TT_52], ...
+            if not raw_tok.strip():
+                continue
             toff = tok.get("offsets") or {}
-            ts = _f(toff.get("from"))
-            te = _f(toff.get("to"))
-            words.append({
-                "word": str(tok.get("text", "")).strip(),
-                "start": ts / 1000 if ts is not None else start,
-                "end": te / 1000 if te is not None else end,
-                "speaker": tok.get("speaker") or seg.get("speaker"),
-                "score": _f(tok.get("score")),
-            })
-        words = [w for w in words if w["word"]]
-        text = str(seg.get("text", "")).strip() or " ".join(w["word"] for w in words)
-        if not words and text:
-            words = [{"word": text, "start": start, "end": end,
-                      "speaker": seg.get("speaker"), "score": None}]
-        segments.append({"start": start, "end": end,
-                         "speaker": seg.get("speaker"), "text": text, "words": words})
+            ts = _f(toff.get("from")); te = _f(toff.get("to"))
+            t_start = ts / 1000 if ts is not None else seg_meta[idx]["start"]
+            t_end = te / 1000 if te is not None else seg_meta[idx]["end"]
+            if cur is None or raw_tok.startswith(" "):
+                flush()
+                cur = {"word": raw_tok.strip(), "start": t_start, "end": t_end,
+                       "speaker": tok.get("speaker") or seg.get("speaker"),
+                       "score": _f(tok.get("score")), "seg": idx}
+            else:
+                cur["word"] += raw_tok.strip()
+                if t_end is not None:
+                    cur["end"] = t_end
+    flush()
+    segments = []
+    for idx, meta in enumerate(seg_meta):
+        words = seg_words.get(idx) or []
+        text = " ".join(w["word"] for w in words).strip()
+        if not text and not words:
+            continue
+        segments.append({"start": meta["start"] if meta["start"] is not None else (words[0]["start"] if words else None),
+                         "end": meta["end"] if meta["end"] is not None else (words[-1]["end"] if words else None),
+                         "speaker": meta["speaker"], "text": text, "words": words})
     return {"tool": tool, "model": model, "kind": "asr", "segments": segments}
 
 
@@ -155,6 +179,7 @@ NORMALIZERS = {
     "whispermlx-large-v3-turbo": from_whispermlx,
     "whispermlx-large-v3-turbo-diarized": from_whispermlx,
     "whispercpp-large-v3-turbo-q5_0": from_whispercpp,
+    "whispercpp-large-v3-turbo-q5_0-seg": from_whispercpp,
     "hex-parakeet-unified-en": from_hex,
     "hex-granite-speech-5.0": from_hex,
     "hex-sensevoice-small": from_hex,
@@ -166,7 +191,8 @@ MODELS = {
     "whispermlx-medium-mlx-4bit": "mlx-community/whisper-medium-mlx-4bit",
     "whispermlx-large-v3-turbo": "mlx-community/whisper-large-v3-turbo",
     "whispermlx-large-v3-turbo-diarized": "mlx-community/whisper-large-v3-turbo + pyannote/speaker-diarization-community-1",
-    "whispercpp-large-v3-turbo-q5_0": "ggml-large-v3-turbo-q5_0",
+    "whispercpp-large-v3-turbo-q5_0": "ggml-large-v3-turbo-q5_0 (token mode -ml 1)",
+    "whispercpp-large-v3-turbo-q5_0-seg": "ggml-large-v3-turbo-q5_0 (segment mode, no -ml)",
     "hex-parakeet-unified-en": "hex: parakeet-unified-en-0.6b (verify via hex model list)",
     "hex-granite-speech-5.0": "hex: granite-speech-5.0-470m (verify via hex model list)",
     "hex-sensevoice-small": "hex: sensevoice-small (verify via hex model list)",
