@@ -1,10 +1,10 @@
 {
   "episode": "bluey/season-01/s01e01/clip-01",
-  "kind": "bluey-subtitle-derived",
-  "method": "Built automatically from the plain English subtitle track (stream 3, subrip) of the episode: colour tags removed, parenthesised SDH sound descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue marks removed, 'NAME:' speaker labels kept as speaker fields where present. Window chosen as the most dialogue-dense 55 s after the intro (sung/chorus cue characters do not count toward density). Cue times are subtitle times rebased to the clip; word times are absent (null), not guessed. Sung cue segments are flagged sung=true and also scored dialogue-only (see score.py).",
-  "checked_by": "subtitle-derived draft 2026-12-10, ASR-cross-checked in scoring; HUMAN EAR-CHECK STILL PENDING (owner/listener must listen and correct before any accuracy claim is treated as final)",
-  "checked_on": "2026-12-10 (draft)",
-  "window_start_seconds_in_episode": 45.0,
+  "kind": "bluey-hand-checked",
+  "method": "Built automatically from the plain English subtitle track (stream 3, subrip) of the episode: colour tags removed, parenthesised SDH sound descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue marks removed, 'NAME:' speaker labels kept as speaker fields where present. Window chosen as the most dialogue-dense 55 s after the intro (sung/chorus cue characters do not count toward density). Cue times are subtitle times rebased to the clip; word times are absent (null), not guessed. Sung cue segments are flagged sung=true and also scored dialogue-only (see score.py). Ear-checked by owner via T3 ear-check interface; embedded speaker-change lines inside a cue were split into separate segments by tools/import_earcheck.py, sharing the cue time span in proportion to text length (sub-cue times are estimates; cue boundaries are exact). Splits applied: 3.",
+  "checked_by": "owner ear-check via T3 ear-check interface 2026-12-10",
+  "checked_on": "2026-12-10",
+  "window_start_seconds_in_episode": 45,
   "window_duration_seconds": 55,
   "source_srt_file_name": "bluey-s01e01-stream3.srt",
   "source_srt_sha256": "a2ed32983f289ea5da87e2c5857799a4392391b3960ca1a163cbf98b50199667",
@@ -15,7 +15,7 @@
     {
       "start": 0.0,
       "end": 0.52,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": true,
       "text": "Da-da-da-da, da-da-da-da, da-da-da-da-da-da!",
       "words": []
@@ -23,7 +23,7 @@
     {
       "start": 0.52,
       "end": 2.96,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": false,
       "text": "Hey, piano!",
       "words": []
@@ -31,7 +31,7 @@
     {
       "start": 2.96,
       "end": 5.64,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": false,
       "text": "Ladies and gentlemen, I'm terribly sorry.",
       "words": []
@@ -39,7 +39,7 @@
     {
       "start": 5.64,
       "end": 9.44,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": false,
       "text": "I seem to be having a little bit of trouble with my piano.",
       "words": []
@@ -47,23 +47,31 @@
     {
       "start": 9.44,
       "end": 10.96,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": true,
       "text": "Daddle-daddle-da, daddle-daddle-da!",
       "words": []
     },
     {
       "start": 10.96,
-      "end": 14.64,
-      "speaker": null,
+      "end": 13.266,
+      "speaker": "DAD",
       "sung": true,
-      "text": "Daddle-daddle, daddle-daddle, daddle-daddle-da! Dad, I want to be the piano.",
+      "text": "Daddle-daddle, daddle-daddle, daddle-daddle-da!",
+      "words": []
+    },
+    {
+      "start": 13.266,
+      "end": 14.64,
+      "speaker": "BINGO",
+      "sung": false,
+      "text": "Dad, I want to be the piano.",
       "words": []
     },
     {
       "start": 14.64,
       "end": 16.64,
-      "speaker": null,
+      "speaker": "BLUEY",
       "sung": false,
       "text": "No, it's still my turn.",
       "words": []
@@ -71,7 +79,7 @@
     {
       "start": 16.72,
       "end": 19.04,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": false,
       "text": "Taking turns can be difficult.",
       "words": []
@@ -79,7 +87,7 @@
     {
       "start": 19.04,
       "end": 22.0,
-      "speaker": null,
+      "speaker": "BINGO",
       "sung": false,
       "text": "Dad, he's had this many turns.",
       "words": []
@@ -87,7 +95,7 @@
     {
       "start": 22.32,
       "end": 24.36,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": false,
       "text": "You can be the bum bongos.",
       "words": []
@@ -95,7 +103,7 @@
     {
       "start": 24.36,
       "end": 26.08,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": true,
       "text": "Bom-be-dom-de-dom, bum bongos.",
       "words": []
@@ -103,7 +111,7 @@
     {
       "start": 26.08,
       "end": 29.72,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": true,
       "text": "Bom-be-dom-de-dom, bum bongos. Bom-be-dom-de-dom, bum bongos.",
       "words": []
@@ -111,7 +119,7 @@
     {
       "start": 29.72,
       "end": 31.56,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": true,
       "text": "Dom-be-dom-de-dom, bum bongos.",
       "words": []
@@ -119,39 +127,47 @@
     {
       "start": 31.56,
       "end": 33.68,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": true,
-      "text": "Bom-be-dom-de-dom, bum bongos. Ooh!",
+      "text": "Bom-be-dom-de-dom, bum bongos.",
       "words": []
     },
     {
       "start": 33.68,
       "end": 35.56,
-      "speaker": null,
+      "speaker": "MUM",
       "sung": false,
-      "text": "Island rhythms!",
+      "text": "Ooh! Island rhythms!",
       "words": []
     },
     {
       "start": 35.56,
       "end": 38.04,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": true,
       "text": "Bom-be-dom-de-dom, bom-be-dom-de-dom, bum bongos.",
       "words": []
     },
     {
       "start": 38.04,
-      "end": 42.4,
-      "speaker": null,
+      "end": 40.69,
+      "speaker": "BLUEY",
       "sung": false,
-      "text": "This episode of Bluey is called The Magic Xylophone.",
+      "text": "This episode of Bluey is called",
+      "words": []
+    },
+    {
+      "start": 40.69,
+      "end": 42.4,
+      "speaker": "BINGO",
+      "sung": false,
+      "text": "The Magic Xylophone.",
       "words": []
     },
     {
       "start": 46.4,
       "end": 48.6,
-      "speaker": null,
+      "speaker": "BINGO",
       "sung": false,
       "text": "Where are the real bongos?",
       "words": []
@@ -159,7 +175,7 @@
     {
       "start": 51.16,
       "end": 52.72,
-      "speaker": null,
+      "speaker": "BINGO",
       "sung": false,
       "text": "Bluey, look!",
       "words": []
@@ -167,18 +183,27 @@
     {
       "start": 52.72,
       "end": 54.6,
-      "speaker": null,
+      "speaker": "DAD",
       "sung": false,
       "text": "Huh? Oh no!",
       "words": []
     },
     {
       "start": 54.6,
-      "end": 55,
-      "speaker": null,
+      "end": 54.88,
+      "speaker": "BLUEY",
       "sung": false,
-      "text": "Quick, Bingo! Get the dinger thing! Let me up! Ahh!",
+      "text": "Quick, Bingo! Get the dinger thing!",
+      "words": []
+    },
+    {
+      "start": 54.88,
+      "end": 55.0,
+      "speaker": "DAD",
+      "sung": false,
+      "text": "Let me up! Ahh!",
       "words": []
     }
-  ]
+  ],
+  "ear_checked": true
 }

@@ -8,6 +8,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import embedding_similarity as emb  # noqa: E402
+import import_earcheck  # noqa: E402
 import normalize as normalize_mod  # noqa: E402
 import score as score_mod  # noqa: E402
 
@@ -94,6 +95,16 @@ def test_embeddings():
     assert out["turn_cosine_different_speakers"]["n"] == 2, out
 
 
+def test_import_earcheck_split():
+    seg = {"start": 10.96, "end": 14.64, "speaker": "DAD", "sung": True,
+           "text": "Daddle-da! \n\nBINGO: Dad, I want to be the piano."}
+    parts = import_earcheck.split_segment(seg)
+    assert len(parts) == 2, parts
+    assert parts[0][0] == "DAD" and parts[0][1] is True, parts
+    assert parts[1][0] == "BINGO" and parts[1][1] is False, parts
+    assert parts[1][2] == "Dad, I want to be the piano.", parts
+
+
 def test_whispercpp_and_hex_normalizers():
     wc = {"transcription": [
         {"offsets": {"from": 0, "to": 100}, "text": "",
@@ -155,6 +166,7 @@ if __name__ == "__main__":
     test_perfect()
     test_one_wrong_word_and_swapped_speakers()
     test_sung_dialogue_only()
+    test_import_earcheck_split()
     test_whispercpp_and_hex_normalizers()
     test_sherpa_normalizers()
     test_sherpa_diarize_normalizer()

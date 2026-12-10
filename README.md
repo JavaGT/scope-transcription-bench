@@ -197,6 +197,16 @@ score. Remaining gaps are deliberate: gated pyannote diarization
 (needs an HF token on the Mac mini) and the human ear-check that turns
 draft subtitle references into final ones (see `docs/RESUME.md`).
 
+**Hand-checked update — S01E01 clip-01 (owner ear-check, 2026-12-10):**
+the S01 clip reference is now hand-checked with speakers assigned
+(DAD/BLUEY/BINGO/MUM; 3 embedded speaker-change lines split by
+`tools/import_earcheck.py`). Rescored against it, with no re-runs:
+Senko diarization accuracy **62.5%** (frame error 46.0%, 3 speakers
+found vs 4 in reference) vs sherpa-diarize **33.3%** (frame error
+69.5%, 7 speakers) — the first scoreable Bluey diarization numbers.
+Whisper-turbo dialogue WER improves to **25.6%** (medium-4bit 30.5%).
+S02/S03 clips and all full-episode references remain subtitle drafts.
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:
