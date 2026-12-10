@@ -1,0 +1,3099 @@
+{
+  "tool": "whispercpp-large-v3-turbo-q5_0",
+  "model": "ggml-large-v3-turbo-q5_0",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.02,
+      "speaker": null,
+      "text": "[_BEG_]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 0.02,
+      "end": 0.32,
+      "speaker": null,
+      "text": "Okay",
+      "words": [
+        {
+          "word": "Okay",
+          "start": 0.02,
+          "end": 0.32,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 0.32,
+      "end": 0.48,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 0.32,
+          "end": 0.46,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 0.48,
+      "end": 0.71,
+      "speaker": null,
+      "text": "bed",
+      "words": [
+        {
+          "word": "bed",
+          "start": 0.48,
+          "end": 0.71,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 0.71,
+      "end": 0.86,
+      "speaker": null,
+      "text": "'s",
+      "words": [
+        {
+          "word": "'s",
+          "start": 0.71,
+          "end": 0.86,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 0.86,
+      "end": 1.04,
+      "speaker": null,
+      "text": "in",
+      "words": [
+        {
+          "word": "in",
+          "start": 0.86,
+          "end": 1.04,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 1.04,
+      "end": 1.04,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 1.04,
+          "end": 1.04,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_52]",
+          "start": 1.04,
+          "end": 1.04,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 1.28,
+      "end": 1.36,
+      "speaker": null,
+      "text": "Thanks",
+      "words": [
+        {
+          "word": "Thanks",
+          "start": 1.31,
+          "end": 1.36,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 1.36,
+      "end": 1.46,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 1.36,
+          "end": 1.46,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 1.46,
+      "end": 1.65,
+      "speaker": null,
+      "text": "big",
+      "words": [
+        {
+          "word": "big",
+          "start": 1.46,
+          "end": 1.61,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 1.65,
+      "end": 1.88,
+      "speaker": null,
+      "text": "fella",
+      "words": [
+        {
+          "word": "fella",
+          "start": 1.65,
+          "end": 1.88,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 1.88,
+      "end": 2.06,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 1.88,
+          "end": 2.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_103]",
+          "start": 2.06,
+          "end": 2.06,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 2.3,
+      "end": 2.31,
+      "speaker": null,
+      "text": "Don",
+      "words": [
+        {
+          "word": "Don",
+          "start": 2.3,
+          "end": 2.3,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 2.31,
+      "end": 2.33,
+      "speaker": null,
+      "text": "'t",
+      "words": [
+        {
+          "word": "'t",
+          "start": 2.31,
+          "end": 2.31,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 2.33,
+      "end": 2.51,
+      "speaker": null,
+      "text": "call",
+      "words": [
+        {
+          "word": "call",
+          "start": 2.33,
+          "end": 2.51,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 2.51,
+      "end": 2.6,
+      "speaker": null,
+      "text": "me",
+      "words": [
+        {
+          "word": "me",
+          "start": 2.51,
+          "end": 2.6,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 2.6,
+      "end": 2.76,
+      "speaker": null,
+      "text": "big",
+      "words": [
+        {
+          "word": "big",
+          "start": 2.6,
+          "end": 2.76,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 2.76,
+      "end": 3.01,
+      "speaker": null,
+      "text": "fella",
+      "words": [
+        {
+          "word": "fella",
+          "start": 2.76,
+          "end": 3.01,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 3.01,
+      "end": 3.18,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 3.01,
+          "end": 3.18,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_159]",
+          "start": 3.18,
+          "end": 3.18,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 3.42,
+      "end": 3.45,
+      "speaker": null,
+      "text": "Hey",
+      "words": [
+        {
+          "word": "Hey",
+          "start": 3.42,
+          "end": 3.42,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 3.45,
+      "end": 3.51,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 3.45,
+          "end": 3.51,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 3.51,
+      "end": 3.71,
+      "speaker": null,
+      "text": "big",
+      "words": [
+        {
+          "word": "big",
+          "start": 3.51,
+          "end": 3.71,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 3.71,
+      "end": 4.05,
+      "speaker": null,
+      "text": "fella",
+      "words": [
+        {
+          "word": "fella",
+          "start": 3.71,
+          "end": 4.05,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 4.05,
+      "end": 4.21,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 4.05,
+          "end": 4.14,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 4.21,
+      "end": 4.5,
+      "speaker": null,
+      "text": "can",
+      "words": [
+        {
+          "word": "can",
+          "start": 4.21,
+          "end": 4.49,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 4.5,
+      "end": 4.78,
+      "speaker": null,
+      "text": "you",
+      "words": [
+        {
+          "word": "you",
+          "start": 4.5,
+          "end": 4.78,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 4.78,
+      "end": 5.32,
+      "speaker": null,
+      "text": "move",
+      "words": [
+        {
+          "word": "move",
+          "start": 4.78,
+          "end": 5.13,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 5.32,
+      "end": 5.33,
+      "speaker": null,
+      "text": "my",
+      "words": [
+        {
+          "word": "my",
+          "start": 5.32,
+          "end": 5.33,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 5.33,
+      "end": 5.79,
+      "speaker": null,
+      "text": "bed",
+      "words": [
+        {
+          "word": "bed",
+          "start": 5.33,
+          "end": 5.57,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 5.79,
+      "end": 5.9,
+      "speaker": null,
+      "text": "?",
+      "words": [
+        {
+          "word": "?",
+          "start": 5.79,
+          "end": 5.9,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_295]",
+          "start": 5.9,
+          "end": 5.9,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 6.18,
+      "end": 6.21,
+      "speaker": null,
+      "text": "Oh",
+      "words": [
+        {
+          "word": "Oh",
+          "start": 6.18,
+          "end": 6.18,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 6.21,
+      "end": 6.33,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 6.21,
+          "end": 6.33,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 6.33,
+      "end": 6.66,
+      "speaker": null,
+      "text": "man",
+      "words": [
+        {
+          "word": "man",
+          "start": 6.33,
+          "end": 6.65,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 6.66,
+      "end": 7.0,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 6.66,
+          "end": 6.99,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 7.0,
+          "end": 7.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 8.7,
+      "end": 8.7,
+      "speaker": null,
+      "text": "Phew",
+      "words": [
+        {
+          "word": "Phew",
+          "start": 8.7,
+          "end": 8.7,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 8.7,
+      "end": 8.73,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 8.7,
+          "end": 8.7,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 8.73,
+      "end": 9.39,
+      "speaker": null,
+      "text": "done",
+      "words": [
+        {
+          "word": "done",
+          "start": 8.73,
+          "end": 9.39,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 9.39,
+      "end": 10.12,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 9.39,
+          "end": 10.12,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_506]",
+          "start": 10.12,
+          "end": 10.12,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 10.42,
+      "end": 10.57,
+      "speaker": null,
+      "text": "Thanks",
+      "words": [
+        {
+          "word": "Thanks",
+          "start": 10.45,
+          "end": 10.57,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 10.57,
+      "end": 10.73,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 10.57,
+          "end": 10.72,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 10.73,
+      "end": 10.94,
+      "speaker": null,
+      "text": "Dad",
+      "words": [
+        {
+          "word": "Dad",
+          "start": 10.73,
+          "end": 10.94,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 10.94,
+      "end": 11.18,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 10.94,
+          "end": 11.15,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_559]",
+          "start": 11.18,
+          "end": 11.18,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 11.56,
+      "end": 11.56,
+      "speaker": null,
+      "text": "Hey",
+      "words": [
+        {
+          "word": "Hey",
+          "start": 11.56,
+          "end": 11.56,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 11.56,
+      "end": 11.57,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 11.56,
+          "end": 11.56,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 11.57,
+      "end": 11.58,
+      "speaker": null,
+      "text": "B",
+      "words": [
+        {
+          "word": "B",
+          "start": 11.57,
+          "end": 11.57,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 11.58,
+      "end": 11.83,
+      "speaker": null,
+      "text": "ingo",
+      "words": [
+        {
+          "word": "ingo",
+          "start": 11.58,
+          "end": 11.83,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 11.83,
+      "end": 11.98,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 11.83,
+          "end": 11.96,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 11.98,
+      "end": 12.16,
+      "speaker": null,
+      "text": "you",
+      "words": [
+        {
+          "word": "you",
+          "start": 11.98,
+          "end": 12.16,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 12.16,
+      "end": 12.49,
+      "speaker": null,
+      "text": "moved",
+      "words": [
+        {
+          "word": "moved",
+          "start": 12.16,
+          "end": 12.49,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 12.49,
+      "end": 12.75,
+      "speaker": null,
+      "text": "your",
+      "words": [
+        {
+          "word": "your",
+          "start": 12.49,
+          "end": 12.75,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 12.75,
+      "end": 12.95,
+      "speaker": null,
+      "text": "bed",
+      "words": [
+        {
+          "word": "bed",
+          "start": 12.75,
+          "end": 12.95,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 12.95,
+      "end": 13.08,
+      "speaker": null,
+      "text": "to",
+      "words": [
+        {
+          "word": "to",
+          "start": 12.95,
+          "end": 13.08,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 13.08,
+      "end": 13.46,
+      "speaker": null,
+      "text": "where",
+      "words": [
+        {
+          "word": "where",
+          "start": 13.08,
+          "end": 13.27,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 13.46,
+      "end": 13.67,
+      "speaker": null,
+      "text": "mine",
+      "words": [
+        {
+          "word": "mine",
+          "start": 13.46,
+          "end": 13.67,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 13.67,
+      "end": 13.93,
+      "speaker": null,
+      "text": "was",
+      "words": [
+        {
+          "word": "was",
+          "start": 13.67,
+          "end": 13.71,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 13.93,
+      "end": 14.12,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 13.93,
+          "end": 14.12,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_706]",
+          "start": 14.12,
+          "end": 14.12,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 14.32,
+      "end": 14.44,
+      "speaker": null,
+      "text": "Yeah",
+      "words": [
+        {
+          "word": "Yeah",
+          "start": 14.35,
+          "end": 14.44,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 14.44,
+      "end": 14.6,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 14.44,
+          "end": 14.6,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 14.6,
+      "end": 14.76,
+      "speaker": null,
+      "text": "is",
+      "words": [
+        {
+          "word": "is",
+          "start": 14.6,
+          "end": 14.76,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 14.76,
+      "end": 15.11,
+      "speaker": null,
+      "text": "that",
+      "words": [
+        {
+          "word": "that",
+          "start": 14.76,
+          "end": 15.05,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 15.11,
+      "end": 15.4,
+      "speaker": null,
+      "text": "okay",
+      "words": [
+        {
+          "word": "okay",
+          "start": 15.11,
+          "end": 15.39,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 15.4,
+      "end": 15.66,
+      "speaker": null,
+      "text": "?",
+      "words": [
+        {
+          "word": "?",
+          "start": 15.4,
+          "end": 15.65,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_783]",
+          "start": 15.66,
+          "end": 15.66,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 16.04,
+      "end": 16.04,
+      "speaker": null,
+      "text": "Sure",
+      "words": [
+        {
+          "word": "Sure",
+          "start": 16.04,
+          "end": 16.04,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 16.04,
+      "end": 16.07,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 16.04,
+          "end": 16.04,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 16.07,
+      "end": 16.25,
+      "speaker": null,
+      "text": "that",
+      "words": [
+        {
+          "word": "that",
+          "start": 16.07,
+          "end": 16.25,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 16.25,
+      "end": 16.37,
+      "speaker": null,
+      "text": "'s",
+      "words": [
+        {
+          "word": "'s",
+          "start": 16.25,
+          "end": 16.35,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 16.37,
+      "end": 16.6,
+      "speaker": null,
+      "text": "fine",
+      "words": [
+        {
+          "word": "fine",
+          "start": 16.37,
+          "end": 16.6,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 16.6,
+      "end": 16.8,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 16.6,
+          "end": 16.77,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_840]",
+          "start": 16.8,
+          "end": 16.8,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 17.12,
+      "end": 17.12,
+      "speaker": null,
+      "text": "I",
+      "words": [
+        {
+          "word": "I",
+          "start": 17.12,
+          "end": 17.12,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 17.12,
+      "end": 17.15,
+      "speaker": null,
+      "text": "did",
+      "words": [
+        {
+          "word": "did",
+          "start": 17.12,
+          "end": 17.12,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 17.15,
+      "end": 17.19,
+      "speaker": null,
+      "text": "it",
+      "words": [
+        {
+          "word": "it",
+          "start": 17.15,
+          "end": 17.19,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 17.19,
+      "end": 17.32,
+      "speaker": null,
+      "text": "so",
+      "words": [
+        {
+          "word": "so",
+          "start": 17.19,
+          "end": 17.32,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 17.32,
+      "end": 17.45,
+      "speaker": null,
+      "text": "he",
+      "words": [
+        {
+          "word": "he",
+          "start": 17.32,
+          "end": 17.44,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 17.45,
+      "end": 17.79,
+      "speaker": null,
+      "text": "still",
+      "words": [
+        {
+          "word": "still",
+          "start": 17.45,
+          "end": 17.79,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 17.79,
+      "end": 18.29,
+      "speaker": null,
+      "text": "watched",
+      "words": [
+        {
+          "word": "watched",
+          "start": 17.79,
+          "end": 18.19,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 18.29,
+      "end": 18.73,
+      "speaker": null,
+      "text": "Malcolm",
+      "words": [
+        {
+          "word": "Malcolm",
+          "start": 18.29,
+          "end": 18.73,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 18.73,
+      "end": 18.98,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 18.73,
+          "end": 18.89,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_949]",
+          "start": 18.98,
+          "end": 18.98,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 19.46,
+      "end": 19.46,
+      "speaker": null,
+      "text": "Oh",
+      "words": [
+        {
+          "word": "Oh",
+          "start": 19.46,
+          "end": 19.46,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 19.46,
+      "end": 19.49,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 19.46,
+          "end": 19.46,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 19.49,
+      "end": 19.62,
+      "speaker": null,
+      "text": "yeah",
+      "words": [
+        {
+          "word": "yeah",
+          "start": 19.49,
+          "end": 19.62,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 19.62,
+      "end": 19.79,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 19.62,
+          "end": 19.78,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 19.79,
+      "end": 20.1,
+      "speaker": null,
+      "text": "good",
+      "words": [
+        {
+          "word": "good",
+          "start": 19.79,
+          "end": 20.1,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 20.1,
+      "end": 20.34,
+      "speaker": null,
+      "text": "one",
+      "words": [
+        {
+          "word": "one",
+          "start": 20.1,
+          "end": 20.34,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 20.34,
+      "end": 20.6,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 20.34,
+          "end": 20.55,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1030]",
+          "start": 20.6,
+          "end": 20.6,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 21.08,
+      "end": 21.08,
+      "speaker": null,
+      "text": "What",
+      "words": [
+        {
+          "word": "What",
+          "start": 21.08,
+          "end": 21.08,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 21.08,
+      "end": 21.11,
+      "speaker": null,
+      "text": "'s",
+      "words": [
+        {
+          "word": "'s",
+          "start": 21.08,
+          "end": 21.08,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 21.11,
+      "end": 21.21,
+      "speaker": null,
+      "text": "he",
+      "words": [
+        {
+          "word": "he",
+          "start": 21.11,
+          "end": 21.21,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 21.21,
+      "end": 21.59,
+      "speaker": null,
+      "text": "doing",
+      "words": [
+        {
+          "word": "doing",
+          "start": 21.21,
+          "end": 21.56,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 21.59,
+      "end": 21.84,
+      "speaker": null,
+      "text": "?",
+      "words": [
+        {
+          "word": "?",
+          "start": 21.59,
+          "end": 21.81,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1092]",
+          "start": 21.84,
+          "end": 21.84,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 22.38,
+      "end": 22.4,
+      "speaker": null,
+      "text": "Not",
+      "words": [
+        {
+          "word": "Not",
+          "start": 22.38,
+          "end": 22.38,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 22.4,
+      "end": 22.73,
+      "speaker": null,
+      "text": "much",
+      "words": [
+        {
+          "word": "much",
+          "start": 22.4,
+          "end": 22.72,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 22.73,
+      "end": 23.12,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 22.73,
+          "end": 23.11,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1156]",
+          "start": 23.12,
+          "end": 23.12,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 23.44,
+      "end": 23.47,
+      "speaker": null,
+      "text": "Come",
+      "words": [
+        {
+          "word": "Come",
+          "start": 23.44,
+          "end": 23.44,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 23.47,
+      "end": 23.47,
+      "speaker": null,
+      "text": "on",
+      "words": [
+        {
+          "word": "on",
+          "start": 23.47,
+          "end": 23.47,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 23.47,
+      "end": 23.59,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 23.47,
+          "end": 23.59,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 23.59,
+      "end": 24.0,
+      "speaker": null,
+      "text": "Malcolm",
+      "words": [
+        {
+          "word": "Malcolm",
+          "start": 23.59,
+          "end": 24.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 24.0,
+      "end": 24.11,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 24.0,
+          "end": 24.11,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 24.11,
+      "end": 24.23,
+      "speaker": null,
+      "text": "do",
+      "words": [
+        {
+          "word": "do",
+          "start": 24.11,
+          "end": 24.16,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 24.23,
+      "end": 24.76,
+      "speaker": null,
+      "text": "something",
+      "words": [
+        {
+          "word": "something",
+          "start": 24.23,
+          "end": 24.75,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 24.76,
+      "end": 24.98,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 24.76,
+          "end": 24.98,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1249]",
+          "start": 24.98,
+          "end": 24.98,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 26.88,
+      "end": 26.88,
+      "speaker": null,
+      "text": "Oh",
+      "words": [
+        {
+          "word": "Oh",
+          "start": 26.88,
+          "end": 26.88,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 26.88,
+      "end": 26.88,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 26.88,
+          "end": 26.88,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 26.88,
+      "end": 26.9,
+      "speaker": null,
+      "text": "he",
+      "words": [
+        {
+          "word": "he",
+          "start": 26.88,
+          "end": 26.88,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 26.9,
+      "end": 27.25,
+      "speaker": null,
+      "text": "heard",
+      "words": [
+        {
+          "word": "heard",
+          "start": 26.9,
+          "end": 27.23,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 27.25,
+      "end": 27.67,
+      "speaker": null,
+      "text": "us",
+      "words": [
+        {
+          "word": "us",
+          "start": 27.25,
+          "end": 27.61,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 27.67,
+      "end": 28.3,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 27.67,
+          "end": 28.3,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1415]",
+          "start": 28.3,
+          "end": 28.3,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 28.94,
+      "end": 28.96,
+      "speaker": null,
+      "text": "[_BEG_]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.94,
+          "end": 28.94,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 28.96,
+      "end": 29.23,
+      "speaker": null,
+      "text": "Okay",
+      "words": [
+        {
+          "word": "Okay",
+          "start": 28.96,
+          "end": 29.23,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 29.23,
+      "end": 29.37,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 29.23,
+          "end": 29.37,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 29.37,
+      "end": 29.73,
+      "speaker": null,
+      "text": "these",
+      "words": [
+        {
+          "word": "these",
+          "start": 29.37,
+          "end": 29.67,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 29.73,
+      "end": 29.96,
+      "speaker": null,
+      "text": "ted",
+      "words": [
+        {
+          "word": "ted",
+          "start": 29.73,
+          "end": 29.96,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 29.96,
+      "end": 30.25,
+      "speaker": null,
+      "text": "dies",
+      "words": [
+        {
+          "word": "dies",
+          "start": 29.96,
+          "end": 30.25,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 30.25,
+      "end": 30.47,
+      "speaker": null,
+      "text": "are",
+      "words": [
+        {
+          "word": "are",
+          "start": 30.25,
+          "end": 30.47,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 30.47,
+      "end": 30.84,
+      "speaker": null,
+      "text": "all",
+      "words": [
+        {
+          "word": "all",
+          "start": 30.47,
+          "end": 30.66,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 30.84,
+      "end": 30.98,
+      "speaker": null,
+      "text": "mine",
+      "words": [
+        {
+          "word": "mine",
+          "start": 30.84,
+          "end": 30.98,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 30.98,
+      "end": 31.24,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 30.98,
+          "end": 31.09,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_115]",
+          "start": 31.24,
+          "end": 31.24,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 31.46,
+      "end": 31.49,
+      "speaker": null,
+      "text": "And",
+      "words": [
+        {
+          "word": "And",
+          "start": 31.49,
+          "end": 31.49,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 31.49,
+      "end": 31.9,
+      "speaker": null,
+      "text": "these",
+      "words": [
+        {
+          "word": "these",
+          "start": 31.49,
+          "end": 31.9,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 31.9,
+      "end": 32.15,
+      "speaker": null,
+      "text": "are",
+      "words": [
+        {
+          "word": "are",
+          "start": 31.9,
+          "end": 32.15,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 32.15,
+      "end": 32.4,
+      "speaker": null,
+      "text": "all",
+      "words": [
+        {
+          "word": "all",
+          "start": 32.15,
+          "end": 32.4,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 32.4,
+      "end": 32.73,
+      "speaker": null,
+      "text": "mine",
+      "words": [
+        {
+          "word": "mine",
+          "start": 32.4,
+          "end": 32.73,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 32.73,
+      "end": 33.0,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 32.73,
+          "end": 33.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_203]",
+          "start": 33.0,
+          "end": 33.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 33.42,
+      "end": 33.45,
+      "speaker": null,
+      "text": "Yes",
+      "words": [
+        {
+          "word": "Yes",
+          "start": 33.42,
+          "end": 33.42,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 33.45,
+      "end": 33.58,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 33.45,
+          "end": 33.58,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 33.58,
+      "end": 33.93,
+      "speaker": null,
+      "text": "now",
+      "words": [
+        {
+          "word": "now",
+          "start": 33.58,
+          "end": 33.9,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 33.93,
+      "end": 34.21,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 33.93,
+          "end": 34.15,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 34.21,
+      "end": 34.63,
+      "speaker": null,
+      "text": "what",
+      "words": [
+        {
+          "word": "what",
+          "start": 34.21,
+          "end": 34.63,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 34.63,
+      "end": 35.32,
+      "speaker": null,
+      "text": "about",
+      "words": [
+        {
+          "word": "about",
+          "start": 34.63,
+          "end": 35.19,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 35.32,
+      "end": 35.93,
+      "speaker": null,
+      "text": "Gloria",
+      "words": [
+        {
+          "word": "Gloria",
+          "start": 35.32,
+          "end": 35.93,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 35.93,
+      "end": 36.32,
+      "speaker": null,
+      "text": "?",
+      "words": [
+        {
+          "word": "?",
+          "start": 35.93,
+          "end": 36.32,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_369]",
+          "start": 36.32,
+          "end": 36.32,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 36.76,
+      "end": 36.79,
+      "speaker": null,
+      "text": "Yes",
+      "words": [
+        {
+          "word": "Yes",
+          "start": 36.76,
+          "end": 36.76,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 36.79,
+      "end": 36.87,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 36.79,
+          "end": 36.87,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 36.87,
+      "end": 37.31,
+      "speaker": null,
+      "text": "what",
+      "words": [
+        {
+          "word": "what",
+          "start": 36.87,
+          "end": 37.31,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 37.31,
+      "end": 37.87,
+      "speaker": null,
+      "text": "about",
+      "words": [
+        {
+          "word": "about",
+          "start": 37.31,
+          "end": 37.83,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 37.87,
+      "end": 38.66,
+      "speaker": null,
+      "text": "Gloria",
+      "words": [
+        {
+          "word": "Gloria",
+          "start": 37.87,
+          "end": 38.48,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 38.66,
+      "end": 38.86,
+      "speaker": null,
+      "text": "?",
+      "words": [
+        {
+          "word": "?",
+          "start": 38.66,
+          "end": 38.86,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_496]",
+          "start": 38.86,
+          "end": 38.86,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 39.4,
+      "end": 39.4,
+      "speaker": null,
+      "text": "She",
+      "words": [
+        {
+          "word": "She",
+          "start": 39.4,
+          "end": 39.4,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 39.4,
+      "end": 39.43,
+      "speaker": null,
+      "text": "was",
+      "words": [
+        {
+          "word": "was",
+          "start": 39.4,
+          "end": 39.4,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 39.43,
+      "end": 39.49,
+      "speaker": null,
+      "text": "a",
+      "words": [
+        {
+          "word": "a",
+          "start": 39.43,
+          "end": 39.49,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 39.49,
+      "end": 40.32,
+      "speaker": null,
+      "text": "Christmas",
+      "words": [
+        {
+          "word": "Christmas",
+          "start": 39.49,
+          "end": 40.32,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 40.32,
+      "end": 40.95,
+      "speaker": null,
+      "text": "present",
+      "words": [
+        {
+          "word": "present",
+          "start": 40.32,
+          "end": 40.95,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 40.95,
+      "end": 41.3,
+      "speaker": null,
+      "text": "to",
+      "words": [
+        {
+          "word": "to",
+          "start": 40.95,
+          "end": 41.13,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 41.3,
+      "end": 41.32,
+      "speaker": null,
+      "text": "me",
+      "words": [
+        {
+          "word": "me",
+          "start": 41.3,
+          "end": 41.32,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 41.32,
+      "end": 41.77,
+      "speaker": null,
+      "text": "from",
+      "words": [
+        {
+          "word": "from",
+          "start": 41.32,
+          "end": 41.55,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 41.77,
+      "end": 42.15,
+      "speaker": null,
+      "text": "Grand",
+      "words": [
+        {
+          "word": "Grand",
+          "start": 41.77,
+          "end": 42.15,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 42.15,
+      "end": 42.33,
+      "speaker": null,
+      "text": "ad",
+      "words": [
+        {
+          "word": "ad",
+          "start": 42.15,
+          "end": 42.33,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 42.33,
+      "end": 42.66,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 42.33,
+          "end": 42.65,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_686]",
+          "start": 42.66,
+          "end": 42.66,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 42.98,
+      "end": 43.01,
+      "speaker": null,
+      "text": "But",
+      "words": [
+        {
+          "word": "But",
+          "start": 42.98,
+          "end": 42.98,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 43.01,
+      "end": 43.1,
+      "speaker": null,
+      "text": "you",
+      "words": [
+        {
+          "word": "you",
+          "start": 43.01,
+          "end": 43.1,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 43.1,
+      "end": 43.4,
+      "speaker": null,
+      "text": "didn",
+      "words": [
+        {
+          "word": "didn",
+          "start": 43.1,
+          "end": 43.37,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 43.4,
+      "end": 43.55,
+      "speaker": null,
+      "text": "'t",
+      "words": [
+        {
+          "word": "'t",
+          "start": 43.4,
+          "end": 43.55,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 43.55,
+      "end": 43.78,
+      "speaker": null,
+      "text": "get",
+      "words": [
+        {
+          "word": "get",
+          "start": 43.55,
+          "end": 43.71,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 43.78,
+      "end": 43.84,
+      "speaker": null,
+      "text": "a",
+      "words": [
+        {
+          "word": "a",
+          "start": 43.78,
+          "end": 43.84,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 43.84,
+      "end": 44.52,
+      "speaker": null,
+      "text": "Christmas",
+      "words": [
+        {
+          "word": "Christmas",
+          "start": 43.84,
+          "end": 44.52,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 44.52,
+      "end": 45.04,
+      "speaker": null,
+      "text": "present",
+      "words": [
+        {
+          "word": "present",
+          "start": 44.52,
+          "end": 45.04,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 45.04,
+      "end": 45.4,
+      "speaker": null,
+      "text": "from",
+      "words": [
+        {
+          "word": "from",
+          "start": 45.04,
+          "end": 45.13,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 45.4,
+      "end": 45.71,
+      "speaker": null,
+      "text": "Grand",
+      "words": [
+        {
+          "word": "Grand",
+          "start": 45.4,
+          "end": 45.71,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 45.71,
+      "end": 45.85,
+      "speaker": null,
+      "text": "ad",
+      "words": [
+        {
+          "word": "ad",
+          "start": 45.71,
+          "end": 45.84,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 45.85,
+      "end": 46.14,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 45.85,
+          "end": 46.14,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_860]",
+          "start": 46.14,
+          "end": 46.14,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 46.3,
+      "end": 46.59,
+      "speaker": null,
+      "text": "Because",
+      "words": [
+        {
+          "word": "Because",
+          "start": 46.32,
+          "end": 46.59,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 46.59,
+      "end": 46.72,
+      "speaker": null,
+      "text": "he",
+      "words": [
+        {
+          "word": "he",
+          "start": 46.59,
+          "end": 46.72,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 46.72,
+      "end": 47.11,
+      "speaker": null,
+      "text": "forgot",
+      "words": [
+        {
+          "word": "forgot",
+          "start": 46.72,
+          "end": 47.11,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 47.11,
+      "end": 47.17,
+      "speaker": null,
+      "text": "I",
+      "words": [
+        {
+          "word": "I",
+          "start": 47.11,
+          "end": 47.17,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 47.17,
+      "end": 47.36,
+      "speaker": null,
+      "text": "was",
+      "words": [
+        {
+          "word": "was",
+          "start": 47.17,
+          "end": 47.36,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 47.36,
+      "end": 47.62,
+      "speaker": null,
+      "text": "born",
+      "words": [
+        {
+          "word": "born",
+          "start": 47.36,
+          "end": 47.62,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 47.62,
+      "end": 47.84,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 47.62,
+          "end": 47.84,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_945]",
+          "start": 47.84,
+          "end": 47.84,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 48.12,
+      "end": 48.15,
+      "speaker": null,
+      "text": "Yes",
+      "words": [
+        {
+          "word": "Yes",
+          "start": 48.12,
+          "end": 48.12,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 48.15,
+      "end": 48.15,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 48.15,
+          "end": 48.15,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 48.15,
+      "end": 48.27,
+      "speaker": null,
+      "text": "he",
+      "words": [
+        {
+          "word": "he",
+          "start": 48.15,
+          "end": 48.27,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 48.27,
+      "end": 48.65,
+      "speaker": null,
+      "text": "forgot",
+      "words": [
+        {
+          "word": "forgot",
+          "start": 48.27,
+          "end": 48.65,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 48.65,
+      "end": 48.84,
+      "speaker": null,
+      "text": "you",
+      "words": [
+        {
+          "word": "you",
+          "start": 48.65,
+          "end": 48.84,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 48.84,
+      "end": 49.09,
+      "speaker": null,
+      "text": "were",
+      "words": [
+        {
+          "word": "were",
+          "start": 48.84,
+          "end": 49.09,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 49.09,
+      "end": 49.34,
+      "speaker": null,
+      "text": "born",
+      "words": [
+        {
+          "word": "born",
+          "start": 49.09,
+          "end": 49.34,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 49.34,
+      "end": 49.58,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 49.34,
+          "end": 49.58,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1032]",
+          "start": 49.58,
+          "end": 49.58,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 49.98,
+      "end": 50.01,
+      "speaker": null,
+      "text": "So",
+      "words": [
+        {
+          "word": "So",
+          "start": 49.98,
+          "end": 49.98,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 50.01,
+      "end": 50.46,
+      "speaker": null,
+      "text": "you",
+      "words": [
+        {
+          "word": "you",
+          "start": 50.01,
+          "end": 50.45,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 50.46,
+      "end": 51.17,
+      "speaker": null,
+      "text": "said",
+      "words": [
+        {
+          "word": "said",
+          "start": 50.46,
+          "end": 51.17,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 51.17,
+      "end": 51.53,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 51.17,
+          "end": 51.53,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 51.53,
+      "end": 51.68,
+      "speaker": null,
+      "text": "it",
+      "words": [
+        {
+          "word": "it",
+          "start": 51.53,
+          "end": 51.67,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 51.68,
+      "end": 51.88,
+      "speaker": null,
+      "text": "'s",
+      "words": [
+        {
+          "word": "'s",
+          "start": 51.68,
+          "end": 51.75,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 51.88,
+      "end": 52.11,
+      "speaker": null,
+      "text": "okay",
+      "words": [
+        {
+          "word": "okay",
+          "start": 51.88,
+          "end": 52.11,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 52.11,
+      "end": 52.28,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 52.11,
+          "end": 52.13,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 52.28,
+      "end": 52.35,
+      "speaker": null,
+      "text": "B",
+      "words": [
+        {
+          "word": "B",
+          "start": 52.28,
+          "end": 52.28,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 52.35,
+      "end": 52.61,
+      "speaker": null,
+      "text": "ingo",
+      "words": [
+        {
+          "word": "ingo",
+          "start": 52.35,
+          "end": 52.61,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 52.61,
+      "end": 52.8,
+      "speaker": null,
+      "text": ",",
+      "words": [
+        {
+          "word": ",",
+          "start": 52.61,
+          "end": 52.8,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 52.8,
+      "end": 53.05,
+      "speaker": null,
+      "text": "she",
+      "words": [
+        {
+          "word": "she",
+          "start": 52.8,
+          "end": 53.05,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 53.05,
+      "end": 53.3,
+      "speaker": null,
+      "text": "can",
+      "words": [
+        {
+          "word": "can",
+          "start": 53.05,
+          "end": 53.3,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 53.3,
+      "end": 53.46,
+      "speaker": null,
+      "text": "be",
+      "words": [
+        {
+          "word": "be",
+          "start": 53.3,
+          "end": 53.46,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 53.46,
+      "end": 53.95,
+      "speaker": null,
+      "text": "both",
+      "words": [
+        {
+          "word": "both",
+          "start": 53.46,
+          "end": 53.78,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 53.95,
+      "end": 53.95,
+      "speaker": null,
+      "text": "of",
+      "words": [
+        {
+          "word": "of",
+          "start": 53.95,
+          "end": 53.95,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 53.95,
+      "end": 54.45,
+      "speaker": null,
+      "text": "ours",
+      "words": [
+        {
+          "word": "ours",
+          "start": 53.95,
+          "end": 54.26,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 54.45,
+      "end": 54.56,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 54.45,
+          "end": 54.56,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1281]",
+          "start": 54.56,
+          "end": 54.56,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 54.56,
+      "end": 54.78,
+      "speaker": null,
+      "text": "Yes",
+      "words": [
+        {
+          "word": "Yes",
+          "start": 54.59,
+          "end": 54.78,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 54.78,
+      "end": 55.0,
+      "speaker": null,
+      "text": ".",
+      "words": [
+        {
+          "word": ".",
+          "start": 54.78,
+          "end": 55.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "[_TT_1303]",
+          "start": 55.0,
+          "end": 55.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    }
+  ]
+}
