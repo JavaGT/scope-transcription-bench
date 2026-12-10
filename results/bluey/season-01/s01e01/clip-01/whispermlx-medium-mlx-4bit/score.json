@@ -3,6 +3,14 @@
   "hypothesis_words": 83,
   "wer": 0.4771,
   "cer": 0.4159,
+  "wer_dialogue_only": 0.3243,
+  "cer_dialogue_only": 0.2293,
+  "dialogue_only_counts": {
+    "reference_words": 74,
+    "hypothesis_words": 70,
+    "sung_reference_segments_excluded": 8
+  },
+  "dialogue_only_note": "hypothesis segments whose midpoint falls inside a sung reference segment are excluded",
   "word_start_error": null,
   "word_start_error_reason": "reference or hypothesis has no matched word times",
   "segment_timing": {
