@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "whispermlx-medium-mlx-4bit",
+    "episode": "synthetic-speech/clip-01",
+    "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+    "reference": "references/synthetic-speech/clip-01/reference.json",
+    "timeout": 600
+  },
+  {
+    "tool": "insanely-fast-whisper-large-v3",
+    "episode": "synthetic-speech/clip-01",
+    "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+    "reference": "references/synthetic-speech/clip-01/reference.json",
+    "timeout": 900
+  },
+  {
+    "tool": "senko-diarize",
+    "episode": "synthetic-speech/clip-01",
+    "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+    "reference": "references/synthetic-speech/clip-01/reference.json",
+    "timeout": 600
+  }
+]

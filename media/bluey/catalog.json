@@ -1,0 +1,28 @@
+{
+  "series": "bluey",
+  "series_title": "Bluey",
+  "source_series_root": "/Volumes/Bard/Series/Bluey",
+  "source_host": "servers-mac-mini.local",
+  "inventory": {
+    "date": "2026-12-10",
+    "method": "read-only listing on the Server Mac mini (stage 1), then per-picked-episode hash/probe on that machine (stage 2)",
+    "seasons_on_disk": ["Bluey 1", "Bluey 2", "Bluey 3"],
+    "episodes_per_season": 50,
+    "episodes_total": 150,
+    "layout_on_disk": "<season folder>/<episode folder>/<one .mkv + one metadata.json>; example episode folder: '01. The Magic Xylophone'",
+    "note": "Only the three picked first-episodes have full receipts (hash/duration/streams) so far; the remaining 147 are inventoried by name+size in stage 1 and get receipts via tools/ingest_manifest.py run on the Server Mac mini. No names/hashes in this repo are guessed."
+  },
+  "picked_first_episode_per_season": [
+    "media/bluey/season-01/s01e01.json",
+    "media/bluey/season-02/s02e01.json",
+    "media/bluey/season-03/s03e01.json"
+  ],
+  "derived_files_ready_on_server_public": {
+    "folder": "/Users/server/Public/scope-transcription-bench-bluey/",
+    "note": "3 WAVs (hashes in per-episode receipts) + 6 SRTs (hashes in per-episode subtitle_tracks). This is the existing guest-access Public share; Bard itself is not shared. Files stay there until the Admin MacBook fetch is verified, then they should be removed from Public.",
+    "wav_files": ["bluey-s01e01.wav", "bluey-s02e01.wav", "bluey-s03e01.wav"],
+    "srt_files": ["bluey-s01e01-stream2.srt", "bluey-s01e01-stream3.srt", "bluey-s02e01-stream2.srt", "bluey-s02e01-stream3.srt", "bluey-s03e01-stream2.srt", "bluey-s03e01-stream3.srt"]
+  },
+  "access_blocker_exact": "Bard is NOT an SMB share point on the Server Mac mini (sharing -l shows only 'server's Public Folder' -> /Users/server/Public). Tested from the Admin MacBook 2026-12-10: (1) ssh server@servers-mac-mini.local = Permission denied (publickey) — Admin MacBook has no SSH keypair; (2) guest SMB mount of the Public share via CLI = Authentication error; (3) reverse direction tested from the Server Mac mini (stage 3): ssh admin@Admins-MacBook-Air-6.local = Permission denied (publickey), exit 255, nothing sent. No keys were generated and no sharing/authorized_keys settings were changed. To fetch: owner (a) mounts the Public share in Finder signing in as the server account and copies scope-transcription-bench-bluey/ to the Admin MacBook, OR (b) authorises an SSH key path between the Macs, OR (c) shares Bard/the bench folder over SMB for the Admin account. Exact files needed are listed in derived_files_ready_on_server_public.",
+  "status": "first-episode receipts + subtitle-track receipts verified on source machine; WAV/SRT fetch to Admin MacBook pending owner sign-in path (see access_blocker_exact)"
+}

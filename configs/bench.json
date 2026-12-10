@@ -1,0 +1,20 @@
+{
+  "machine_safety": {
+    "max_parallel_heavy_jobs": 1,
+    "second_job_only_if_load1_below": 2.0,
+    "nice_level": 10,
+    "max_load1_before_start": 4.0,
+    "pause_if_load1_above": 6.0,
+    "check_thermal_before_each_run": true,
+    "per_run_timeout_seconds_clip": 600,
+    "per_run_timeout_seconds_episode": 1800,
+    "memory_cap_note": "macOS has no reliable per-process ulimit -v cap. Caps are enforced as: one job at a time at nice 10, a hard wall-clock timeout per run, and peak RSS recorded for every run with /usr/bin/time -l. If peak RSS grows past memory_cap_mb_soft, lower the model/clip size before the next run.",
+    "memory_cap_mb_soft": 6144,
+    "write_result_after_each_run": true,
+    "skip_already_done": true
+  },
+  "media_root_env_var": "BENCH_MEDIA_ROOT",
+  "results_root": "results",
+  "work_root": "work",
+  "reference_policy": "See docs/METHOD.md. No score is published without a hand-checked reference for that clip."
+}

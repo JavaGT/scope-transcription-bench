@@ -1,0 +1,32 @@
+# --- NEVER commit media or secrets ---
+*.mp4
+*.mkv
+*.mov
+*.m4v
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.aiff
+*.aif
+*.opus
+# Subtitle files are reference material kept on the owner's machines only
+# (hashes + short hand-checked clip references are published, not full subs)
+*.srt
+*.vtt
+*.ass
+*.ssa
+.env
+.env.*
+!.env.example
+*token*
+*.bson
+work/
+models/
+__pycache__/
+*.pyc
+.DS_Store
+# local runner logs (summaries in run.json ARE committed)
+*.log
+time-l.txt

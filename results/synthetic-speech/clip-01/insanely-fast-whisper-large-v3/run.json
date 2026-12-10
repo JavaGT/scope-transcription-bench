@@ -1,0 +1,65 @@
+{
+  "tool": "insanely-fast-whisper-large-v3",
+  "episode": "synthetic-speech/clip-01",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "74b467d5e6c50a6019bf0a424c5ebf675c8b761959dede544524c793370c85ba",
+  "status": "timeout",
+  "started_at": "2026-12-10T12:48:31.993512+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        5.44,
+        5.25,
+        4.84
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 51.1,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 900,
+  "nice": 10,
+  "command": [
+    "insanely-fast-whisper",
+    "--file-name",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "--model-name",
+    "openai/whisper-large-v3",
+    "--device-id",
+    "mps",
+    "--timestamp",
+    "word",
+    "--transcript-path",
+    "/Users/admin/Development/scope-transcription-bench/results/synthetic-speech/clip-01/insanely-fast-whisper-large-v3/audio-16k.insanely.json"
+  ],
+  "finished_at": "2026-12-10T13:03:32.039867+00:00",
+  "elapsed_seconds": 900.04,
+  "returncode": null,
+  "guard_after": {
+    "loadavg": [
+      4.7109375,
+      5.45458984375,
+      5.3681640625
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": null,
+    "peak_rss_mb": null
+  },
+  "raw_output": "results/synthetic-speech/clip-01/insanely-fast-whisper-large-v3/audio-16k.insanely.json",
+  "log": "results/synthetic-speech/clip-01/insanely-fast-whisper-large-v3/run.log"
+}

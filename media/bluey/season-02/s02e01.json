@@ -1,0 +1,37 @@
+{
+  "series": "bluey",
+  "series_title": "Bluey",
+  "season_on_disk": "Bluey 2",
+  "season_slug": "season-02",
+  "season_number": 2,
+  "episode_number": 1,
+  "episode_title": "Dance Mode",
+  "episode_folder_on_disk": "01. Dance Mode",
+  "file_name": "Bluey.S02E01.Dance.Mode.1080p.TVNZ.WEB-DL.AAC2.0.H.264.mkv",
+  "source_full_path": "/Volumes/Bard/Series/Bluey/Bluey 2/01. Dance Mode/Bluey.S02E01.Dance.Mode.1080p.TVNZ.WEB-DL.AAC2.0.H.264.mkv",
+  "source_host": "servers-mac-mini.local",
+  "source_volume": "Bard",
+  "size_bytes": 128472544,
+  "sha256": "2f2c85d50dc941602590d368ceef8a08e39eee53139691f1c5bf2c1dbe0707eb",
+  "duration_seconds": 417.696,
+  "streams": [
+    {"index": 0, "codec_type": "video", "codec_name": "h264", "width": 1920, "height": 1080},
+    {"index": 1, "codec_type": "audio", "codec_name": "eac3", "sample_rate": 48000, "channels": 6},
+    {"index": 2, "codec_type": "subtitle", "codec_name": "subrip", "language": "eng"},
+    {"index": 3, "codec_type": "subtitle", "codec_name": "subrip", "language": "eng"}
+  ],
+  "subtitle_tracks": [
+    {"stream_index": 2, "language": "eng", "title": "English", "codec": "subrip", "extracted_file": "bluey-s02e01-stream2.srt", "size_bytes": 11905, "sha256": "e88f054d4c5cd5d7821d6110914dd3aee22fd0b3c9e9b13c1d071073291ca382", "cue_count": 201, "first_cue": "00:00:00,000", "last_cue_end": "00:06:54,320", "colour_tags_present": true, "colour_tag_counts_in_stream2": {"yellow": 4}},
+    {"stream_index": 3, "language": "eng", "title": "English", "codec": "subrip", "extracted_file": "bluey-s02e01-stream3.srt", "size_bytes": 11865, "sha256": "85afb6039acd267765780ae4e56e3c3a7869ae5c53e30f50a6112256aa21c0d9", "cue_count": 201, "first_cue": "00:00:00,000", "last_cue_end": "00:06:54,320", "colour_tags_present": false}
+  ],
+  "subtitle_note": "Both tracks English, identical text apart from colour tags (stream 2 coloured, stream 3 plain); SDH-like parenthesised sound descriptions (28) and colon speaker labels (14) present. First cues are '*' / 'seg 1' segmentation markers. Extracted SRTs live in /Users/server/Public/scope-transcription-bench-bluey/ on the Server Mac mini; full subtitle text is reference material kept on the owner's machines only, never committed.",
+  "derived_audio": {
+    "file_name": "bluey-s02e01.wav",
+    "note": "16 kHz mono WAV extracted on the Server Mac mini into its Public share folder scope-transcription-bench-bluey/ (Bard itself is not SMB-shared)",
+    "size_bytes": 13366384,
+    "sha256": "91e303f5d248d68ed2280718336c0b7a4f4c16ee029d49c6da3a1d7c50ad16e9"
+  },
+  "episode_metadata_json": "present next to the video on Bard (title/season/episode/synopsis fields read 2026-12-10; full file kept with the episode, not republished here)",
+  "status": "verified-on-source-machine 2026-12-10 (stage 1 list + stage 2 hash/probe/WAV)",
+  "picked_for_first_baseline": true
+}

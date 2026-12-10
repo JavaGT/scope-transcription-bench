@@ -1,0 +1,38 @@
+{
+  "tools": [
+    {
+      "id": "whispermlx-medium-mlx-4bit",
+      "kind": "asr",
+      "command": "whispermlx",
+      "install_note": "Already installed on Admin MacBook as a uv tool (~1.2 GB). Model mlx-community/whisper-medium-mlx-4bit already cached (~489 MB).",
+      "model": "mlx-community/whisper-medium-mlx-4bit",
+      "gives": ["words with start/end times", "word confidence score", "segments"],
+      "diarization": "none in bench profile (senko run separately, following the Scope profile); pyannote --diarize is a recorded future option, its model was only an 8 KB stub in cache on 2026-12-10"
+    },
+    {
+      "id": "insanely-fast-whisper-large-v3",
+      "kind": "asr",
+      "command": "insanely-fast-whisper",
+      "install_note": "Already installed on Admin MacBook via pipx (~1.1 GB venv, torch/transformers). Model openai/whisper-large-v3 already cached (~2.9 GB).",
+      "model": "openai/whisper-large-v3",
+      "device": "mps",
+      "gives": ["word or chunk timestamps (--timestamp word)", "segments"]
+    },
+    {
+      "id": "senko-diarize",
+      "kind": "diarization+speaker-embeddings",
+      "command": "tools/senko_diarize.py via ~/scope-transcription/.venv-senko/bin/python (venv ~562 MB, senko + pymongo/bson)",
+      "install_note": "Senko is installed in the existing venv on this Mac. For a fresh machine: uv venv + uv pip install git+https://github.com/narcotic-sh/senko.git pymongo. Size/disk must be noted before installing anywhere new; nothing was installed for this baseline.",
+      "gives": ["speaker turns (who spoke when)", "one 192-dim CAM++ voice vector per turn", "one centroid vector per speaker", "VAD segments"]
+    }
+  ],
+  "not_found_on_admin_macbook_2026-12-10": [
+    "whisper.cpp binary (not in /opt/homebrew/bin or ~/bin)",
+    "openai-whisper as a plain pip package in the default python",
+    "vosk", "parakeet / NeMo", "speaches"
+  ],
+  "also_present": [
+    "ffmpeg 8.1 (Homebrew) and ~/bin/ffmpeg — used to extract 16 kHz mono WAV and probe files",
+    "uv 0.12.3, python 3.13 (uv) and Homebrew python 3.14"
+  ]
+}

@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Smoke tests with made-up transcripts (no media, milliseconds of CPU).
+
+Run: python3 tools/test_smoke.py
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import embedding_similarity as emb  # noqa: E402
+import score as score_mod  # noqa: E402
+
+REF = {"segments": [
+    {"start": 0.0, "end": 2.0, "speaker": "A", "text": "Hello there friend",
+     "words": [{"word": "Hello", "start": 0.0, "end": 0.5, "speaker": "A"},
+               {"word": "there", "start": 0.5, "end": 1.0, "speaker": "A"},
+               {"word": "friend", "start": 1.0, "end": 1.5, "speaker": "A"}]},
+    {"start": 2.5, "end": 4.0, "speaker": "B", "text": "Hello back",
+     "words": [{"word": "Hello", "start": 2.5, "end": 3.0, "speaker": "B"},
+               {"word": "back", "start": 3.0, "end": 3.5, "speaker": "B"}]},
+]}
+
+
+def test_perfect():
+    out = score_mod.score_docs(REF, REF)
+    assert out["wer"] == 0.0, out
+    assert out["diarization"]["speaker_label_accuracy"] == 1.0, out
+    assert out["word_start_error"]["mean_seconds"] == 0.0, out
+
+
+def test_one_wrong_word_and_swapped_speakers():
+    hyp = {"segments": [
+        {"start": 0.1, "end": 2.0, "speaker": "X", "text": "Hello there fiend",
+         "words": [{"word": "Hello", "start": 0.2, "end": 0.5, "speaker": "X"},
+                   {"word": "there", "start": 0.5, "end": 1.0, "speaker": "X"},
+                   {"word": "fiend", "start": 1.0, "end": 1.5, "speaker": "X"}]},
+        {"start": 2.5, "end": 4.0, "speaker": "Y", "text": "Hello back",
+         "words": [{"word": "Hello", "start": 2.6, "end": 3.0, "speaker": "Y"},
+                   {"word": "back", "start": 3.0, "end": 3.5, "speaker": "Y"}]},
+    ]}
+    out = score_mod.score_docs(REF, hyp)
+    assert out["reference_words"] == 5 and out["hypothesis_words"] == 5, out
+    assert out["wer"] == 0.2, out  # 1 substitution / 5 words
+    # swapped labels are fine after best mapping
+    assert out["diarization"]["speaker_label_accuracy"] == 1.0, out
+    assert out["diarization"]["best_speaker_mapping_hyp_to_ref"] == {"X": "A", "Y": "B"}, out
+    assert out["word_start_error"]["n"] == 4, out  # 'friend' unmatched
+
+
+def test_embeddings():
+    payload = {
+        "speakers_detected": 2,
+        "speaker_centroids": {"S1": [1.0, 0.0], "S2": [0.0, 1.0]},
+        "turns": [
+            {"speaker": "S1", "start": 0, "end": 1, "vector": [1.0, 0.0]},
+            {"speaker": "S1", "start": 1, "end": 2, "vector": [0.9, 0.1]},
+            {"speaker": "S2", "start": 2, "end": 3, "vector": [0.0, 1.0]},
+        ],
+    }
+    out = emb.analyse(payload)
+    assert out["centroid_cosine_between_speakers"]["S1 vs S2"] == 0.0, out
+    assert out["turn_cosine_same_speaker"]["n"] == 1, out
+    assert out["turn_cosine_different_speakers"]["n"] == 2, out
+
+
+if __name__ == "__main__":
+    test_perfect()
+    test_one_wrong_word_and_swapped_speakers()
+    test_embeddings()
+    print("SMOKE OK")

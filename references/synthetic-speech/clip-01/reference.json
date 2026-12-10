@@ -1,0 +1,58 @@
+{
+  "episode": "synthetic-speech/clip-01",
+  "kind": "synthetic-known-script",
+  "method": "Exact script fed to macOS say voices Samantha (SPEAKER_A) and Daniel (SPEAKER_B), one sentence per generated file; segment times measured from the generated 16 kHz WAVs by tools/make_synthetic_clip.py. Word times inside segments are intentionally absent (null), not guessed.",
+  "checked_by": "script-authored 2026-12-10 (owner may listen-check; no human-ear claim is made beyond construction)",
+  "checked_on": "2026-12-10",
+  "audio_file": "work/synthetic-speech/clip-01/audio-16k.wav (git-ignored)",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.547,
+      "speaker": "SPEAKER_A",
+      "voice": "Samantha",
+      "text": "Hello, my name is Maker One, and I am testing the transcription bench.",
+      "words": []
+    },
+    {
+      "start": 4.947,
+      "end": 9.228,
+      "speaker": "SPEAKER_B",
+      "voice": "Daniel",
+      "text": "Hello, my name is Maker Two, and I will check the words and the timing.",
+      "words": []
+    },
+    {
+      "start": 9.628,
+      "end": 13.134,
+      "speaker": "SPEAKER_A",
+      "voice": "Samantha",
+      "text": "The quick brown fox jumps over the lazy dog near the river bank.",
+      "words": []
+    },
+    {
+      "start": 13.534,
+      "end": 16.913,
+      "speaker": "SPEAKER_B",
+      "voice": "Daniel",
+      "text": "Please put the blue notebook on the table beside the yellow pencil.",
+      "words": []
+    },
+    {
+      "start": 17.313,
+      "end": 21.051,
+      "speaker": "SPEAKER_A",
+      "voice": "Samantha",
+      "text": "Today the weather is sunny, so we can walk to the park after lunch.",
+      "words": []
+    },
+    {
+      "start": 21.451,
+      "end": 24.077,
+      "speaker": "SPEAKER_B",
+      "voice": "Daniel",
+      "text": "Thank you for listening, and goodbye for now.",
+      "words": []
+    }
+  ]
+}

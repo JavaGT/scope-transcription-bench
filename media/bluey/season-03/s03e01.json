@@ -1,0 +1,37 @@
+{
+  "series": "bluey",
+  "series_title": "Bluey",
+  "season_on_disk": "Bluey 3",
+  "season_slug": "season-03",
+  "season_number": 3,
+  "episode_number": 1,
+  "episode_title": "Bedroom",
+  "episode_folder_on_disk": "01. Bedroom",
+  "file_name": "Bluey.S03E01.Bedroom.1080p.TVNZ.WEB-DL.AAC2.0.H.264.mkv",
+  "source_full_path": "/Volumes/Bard/Series/Bluey/Bluey 3/01. Bedroom/Bluey.S03E01.Bedroom.1080p.TVNZ.WEB-DL.AAC2.0.H.264.mkv",
+  "source_host": "servers-mac-mini.local",
+  "source_volume": "Bard",
+  "size_bytes": 94602749,
+  "sha256": "05218537c3a04440bbcbeca52c965d203dd182bef47985e7d94ca9066b376189",
+  "duration_seconds": 418.144,
+  "streams": [
+    {"index": 0, "codec_type": "video", "codec_name": "h264", "width": 1920, "height": 1080},
+    {"index": 1, "codec_type": "audio", "codec_name": "eac3", "sample_rate": 48000, "channels": 6},
+    {"index": 2, "codec_type": "subtitle", "codec_name": "subrip", "language": "eng"},
+    {"index": 3, "codec_type": "subtitle", "codec_name": "subrip", "language": "eng"}
+  ],
+  "subtitle_tracks": [
+    {"stream_index": 2, "language": "eng", "title": "English", "codec": "subrip", "extracted_file": "bluey-s03e01-stream2.srt", "size_bytes": 10852, "sha256": "10161ebf7e204e86792ccb32fe4535f6fbd6918619e37f982457f8f61340f39c", "cue_count": 167, "first_cue": "00:00:01,040", "last_cue_end": "00:06:54,680", "colour_tags_present": true, "colour_tag_counts_in_stream2": {"red": 4, "yellow": 3}},
+    {"stream_index": 3, "language": "eng", "title": "English", "codec": "subrip", "extracted_file": "bluey-s03e01-stream3.srt", "size_bytes": 10794, "sha256": "00abfdd3bbe2510e700a7796f0cfefc056d35caf1a1788285f7671fc9756dc66", "cue_count": 167, "first_cue": "00:00:01,040", "last_cue_end": "00:06:54,680", "colour_tags_present": false}
+  ],
+  "subtitle_note": "Both tracks English, identical text apart from colour tags (stream 2 coloured, stream 3 plain); SDH-like parenthesised sound descriptions (63), no colon speaker labels. Extracted SRTs live in /Users/server/Public/scope-transcription-bench-bluey/ on the Server Mac mini; full subtitle text is reference material kept on the owner's machines only, never committed.",
+  "derived_audio": {
+    "file_name": "bluey-s03e01.wav",
+    "note": "16 kHz mono WAV extracted on the Server Mac mini into its Public share folder scope-transcription-bench-bluey/ (Bard itself is not SMB-shared)",
+    "size_bytes": 13380720,
+    "sha256": "a19c18400088f92b9799f50429dfbdded94f92d2e7140fa402eb3e460039e0ed"
+  },
+  "episode_metadata_json": "present next to the video on Bard (title/season/episode/synopsis fields read 2026-12-10; full file kept with the episode, not republished here)",
+  "status": "verified-on-source-machine 2026-12-10 (stage 1 list + stage 2 hash/probe/WAV)",
+  "picked_for_first_baseline": true
+}

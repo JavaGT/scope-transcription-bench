@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""Run ONE tool on ONE audio file, safely, and receipt it to disk.
+
+Safety: machine_guard check first, nice 10, hard wall-clock timeout,
+peak memory via /usr/bin/time -l, run.json written at start ("running")
+and atomically replaced at end ("done"/"error"). Re-running a finished
+tool+episode without --force is a no-op (the resume mechanism).
+
+Usage:
+  python3 tools/run_one.py --tool whispermlx-medium-mlx-4bit \
+      --episode synthetic-speech/clip-01 \
+      --audio work/synthetic-speech/clip-01/audio-16k.wav [--timeout 600]
+"""
+import argparse
+import json
+import os
+import platform
+import re
+import signal
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, "tools"))
+import machine_guard  # noqa: E402
+import normalize as normalize_mod  # noqa: E402
+
+
+def now_iso():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def atomic_write_json(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=2)
+    os.replace(tmp, path)
+
+
+def load_bench_cfg():
+    with open(os.path.join(REPO, "configs", "bench.json"), encoding="utf-8") as f:
+        return json.load(f)["machine_safety"]
+
+
+def audio_sha256(path):
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def build_command(tool, audio, out_dir):
+    stem = os.path.splitext(os.path.basename(audio))[0]
+    if tool == "whispermlx-medium-mlx-4bit":
+        cmd = ["whispermlx", audio, "--model", "mlx-community/whisper-medium-mlx-4bit",
+               "--output_dir", out_dir, "--output_format", "json",
+               "--language", "en", "--verbose", "False"]
+        return cmd, os.path.join(out_dir, stem + ".json")
+    if tool == "insanely-fast-whisper-large-v3":
+        out = os.path.join(out_dir, stem + ".insanely.json")
+        cmd = ["insanely-fast-whisper", "--file-name", audio,
+               "--model-name", "openai/whisper-large-v3", "--device-id", "mps",
+               "--timestamp", "word", "--transcript-path", out]
+        return cmd, out
+    if tool == "senko-diarize":
+        py = os.path.expanduser(os.environ.get(
+            "SENKO_PYTHON", "~/scope-transcription/.venv-senko/bin/python"))
+        out = os.path.join(out_dir, stem + ".senko.json")
+        cmd = [py, os.path.join(REPO, "tools", "senko_diarize.py"), audio,
+               "-o", out, "--format", "json", "--device", "auto"]
+        return cmd, out
+    raise ValueError(f"unknown tool {tool!r} (see configs/tools.json)")
+
+
+def parse_time_l(path):
+    info = {"peak_rss_bytes": None, "peak_rss_mb": None}
+    try:
+        with open(path, encoding="utf-8", errors="replace") as f:
+            text = f.read()
+    except OSError:
+        return info
+    m = re.search(r"(\d+)\s+maximum resident set size", text) \
+        or re.search(r"maximum resident set size\s*:\s*(\d+)", text)
+    if m:
+        info["peak_rss_bytes"] = int(m.group(1))
+        info["peak_rss_mb"] = round(int(m.group(1)) / (1024 * 1024), 1)
+    m = re.search(r"(\d+)\s+peak memory footprint", text)
+    if m:
+        info["peak_memory_footprint_bytes"] = int(m.group(1))
+        info["peak_memory_footprint_mb"] = round(int(m.group(1)) / (1024 * 1024), 1)
+    m = re.search(r"real\s+([0-9.]+)", text)
+    if m:
+        info["time_l_real_seconds"] = float(m.group(1))
+    return info
+
+
+def main() -> int:
+    p = argparse.ArgumentParser()
+    p.add_argument("--tool", required=True)
+    p.add_argument("--episode", required=True, help="e.g. synthetic-speech/clip-01")
+    p.add_argument("--audio", required=True, help="16 kHz mono WAV path")
+    p.add_argument("--timeout", type=int, default=None, help="seconds; default from configs/bench.json")
+    p.add_argument("--force", action="store_true", help="redo even if a done receipt exists")
+    a = p.parse_args()
+
+    cfg = load_bench_cfg()
+    timeout_s = a.timeout or cfg["per_run_timeout_seconds_clip"]
+    out_dir = os.path.join(REPO, "results", a.episode, a.tool)
+    os.makedirs(out_dir, exist_ok=True)
+    run_path = os.path.join(out_dir, "run.json")
+
+    if not a.force and os.path.exists(run_path):
+        with open(run_path, encoding="utf-8") as f:
+            prev = json.load(f)
+        if prev.get("status") == "done":
+            print(f"skip (already done): {run_path}")
+            return 0
+
+    if not os.path.exists(a.audio):
+        print(f"audio not found: {a.audio}", file=sys.stderr)
+        return 2
+
+    guard_check = machine_guard.evaluate(cfg)
+    guard = {"report": guard_check}
+    if guard_check["decision"] != "GO":
+        print(f"NO-GO: load={guard_check['loadavg_1_5_15']} idle={guard_check['cpu_idle_percent']}% thermal_ok={guard_check['thermal_ok']}; paused, nothing run", file=sys.stderr)
+        return 3
+
+    cmd, raw_out = build_command(a.tool, a.audio, out_dir)
+    receipt = {
+        "tool": a.tool, "episode": a.episode, "audio": a.audio,
+        "audio_sha256": audio_sha256(a.audio),
+        "status": "running", "started_at": now_iso(),
+        "machine": {"hostname": platform.node(), "machine": platform.machine(),
+                    "platform": platform.platform()},
+        "guard_before": guard, "timeout_seconds": timeout_s,
+        "nice": cfg["nice_level"], "command": cmd,
+    }
+    atomic_write_json(run_path, receipt)
+    print(f"started {a.tool} on {a.episode} (timeout {timeout_s}s), receipt: {run_path}", flush=True)
+
+    timing_path = os.path.join(out_dir, "time-l.txt")
+    wrapped = ["/usr/bin/time", "-l", "-o", timing_path,
+               "nice", "-n", str(cfg["nice_level"])] + cmd
+    t0 = time.monotonic()
+    status, rc = "error", None
+    log_path = os.path.join(out_dir, "run.log")
+    try:
+        with open(log_path, "w", encoding="utf-8") as log:
+            # Own session/process group so a timeout kills the WHOLE job
+            # tree (time -> nice -> tool), not just the /usr/bin/time wrapper.
+            proc = subprocess.Popen(wrapped, stdout=log, stderr=subprocess.STDOUT,
+                                    start_new_session=True)
+            try:
+                rc = proc.wait(timeout=timeout_s)
+            except subprocess.TimeoutExpired:
+                try:
+                    os.killpg(proc.pid, signal.SIGKILL)
+                except (ProcessLookupError, PermissionError):
+                    pass
+                proc.wait(timeout=15)
+                raise
+        status = "done" if rc == 0 and os.path.exists(raw_out) else "error"
+    except subprocess.TimeoutExpired:
+        status = "timeout"
+        rc = None
+    elapsed = round(time.monotonic() - t0, 2)
+    receipt.update({
+        "status": status, "finished_at": now_iso(),
+        "elapsed_seconds": elapsed, "returncode": rc,
+        "guard_after": {"loadavg": list(os.getloadavg())},
+        "time_l": parse_time_l(timing_path),
+        "raw_output": os.path.relpath(raw_out, REPO),
+        "log": os.path.relpath(log_path, REPO),
+    })
+    if status == "done":
+        try:
+            with open(raw_out, encoding="utf-8") as f:
+                raw = json.load(f)
+            norm = normalize_mod.normalize(a.tool, raw)
+            norm_path = os.path.join(out_dir, "transcript.normalized.json")
+            senko_extra = os.path.join(out_dir, "senko.json")
+            if a.tool == "senko-diarize":
+                atomic_write_json(senko_extra, raw)
+                receipt["senko_payload"] = os.path.relpath(senko_extra, REPO)
+            atomic_write_json(norm_path, norm)
+            receipt["normalized_output"] = os.path.relpath(norm_path, REPO)
+            receipt["segments"] = len(norm.get("segments") or [])
+        except Exception as exc:  # noqa: BLE001 - receipt must still land
+            receipt["normalize_error"] = f"{type(exc).__name__}: {exc}"
+    atomic_write_json(run_path, receipt)
+    print(f"{status}: {a.tool} on {a.episode} in {elapsed}s -> {run_path}")
+    return 0 if status == "done" else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
