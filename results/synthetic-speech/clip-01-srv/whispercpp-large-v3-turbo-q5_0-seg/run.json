@@ -1,0 +1,69 @@
+{
+  "tool": "whispercpp-large-v3-turbo-q5_0-seg",
+  "episode": "synthetic-speech/clip-01-srv",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "4bb16127b13ffca019748913def143236999ba8012f016dcd10f398a0f7aa38e",
+  "status": "done",
+  "started_at": "2026-12-10T14:54:31.493262+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        11.37,
+        7.12,
+        7.47
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 37.3,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "whisper-cli",
+    "-m",
+    "/Users/server/Development/scope-transcription-bench/work/models/ggml-large-v3-turbo-q5_0.bin",
+    "-f",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "-l",
+    "en",
+    "-ojf",
+    "-of",
+    "/Users/server/Development/scope-transcription-bench/results/synthetic-speech/clip-01-srv/whispercpp-large-v3-turbo-q5_0-seg/audio-16k.whispercpp"
+  ],
+  "finished_at": "2026-12-10T14:54:39.724725+00:00",
+  "elapsed_seconds": 8.17,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      10.544921875,
+      7.080078125,
+      7.44921875
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 892010496,
+    "peak_rss_mb": 850.7,
+    "peak_memory_footprint_bytes": 882197968,
+    "peak_memory_footprint_mb": 841.3,
+    "time_l_real_seconds": 2.24
+  },
+  "raw_output": "results/synthetic-speech/clip-01-srv/whispercpp-large-v3-turbo-q5_0-seg/audio-16k.whispercpp.json",
+  "log": "results/synthetic-speech/clip-01-srv/whispercpp-large-v3-turbo-q5_0-seg/run.log",
+  "normalized_output": "results/synthetic-speech/clip-01-srv/whispercpp-large-v3-turbo-q5_0-seg/transcript.normalized.json",
+  "segments": 6
+}
