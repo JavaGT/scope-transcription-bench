@@ -1,0 +1,4908 @@
+{
+  "tool": "hex-qwen3-asr-0-6b",
+  "model": "hex: qwen3_asr06_b (verify via hex model list)",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": null,
+      "end": null,
+      "speaker": null,
+      "text": "That one can go. Yes, boss. Thanks, babe. Why are you crying? Oh, it's just this room, sweetheart. How does a room make you cry? Well, I guess it's not the room. Who's been in it? Oh, this was your first bed. Yeah, then I moved into my room. And then it was Bingo's first bed. Then she moved into my room, and now it's no one's. All right, so we're dumping the cot. Oh, okay, okay. You see, Mom, what's this room going to be now? It'll just be a spare room. Can it be my bedroom? What? You two want to change bedrooms. No, no, just me. I'll move into this room, and Bingo will stay in that room. Then we'll each have our own bedroom. Well, okay. Hooray! As long as you're sure. Okay, done. Dad, can you move Bluey's bed into here, please? Oh, what? This episode of Bluey is called Bedroom. Bingo. Can the watermelon rug go in my room? Um, okay, but can we have a rug race first? Yeah, where's they go? I'm in the lead. I'm in the lead. Change. Okay, dad's in. Thanks, big fella. Don't call me big fella. Hey, big fella, can you move my bed? Oh man. Phew, done. Thanks, dad. Hey Bingo, you move your bed to where mine was. Yeah, is that okay? Sure, that's fine. I did it. So he still wants. Malcolm. Oh yeah, good one. What's he doing? Not much. Come on, Malcolm, do something. Oh, he hurt us. Okay. These teddies are all mine. And these are all mine. Yes, now. What about Gloria? Yes, what about Gloria? She was a Christmas present to me from Granddad. But. You didn't get a Christmas present from granddad because he forgot I was born. Yes, he forgot you were born. So you said, \"It's okay, Bingo, she can be both of us.\" Yes, that's right. So, whose room should she go in? Hmm. She can go to yours. Thanks, Bluey. But how about she sleeps over at yours tonight? Oh, okay. Bluey, who keeps lampy? Oh um, you can keep her. No, it's okay. You take Lampy. Thanks. But can we play a sleep away? Oh okay. Uh sleep. Wait that. Sleep. Wait that. Sleep. Wait that. Sleep. Wait. Sleep. Wait. Sleep. Wait. Sleep. Wait. Sleep. Wait. Sleep. Okay kids, into bed. Come on. Big D's ready for knock off. Yeah, yeah, yeah. Where are you going? Oh, yeah, I forgot. Night, Louie. Night, Bingo. Sleep tight. You too. Don't let the bedbugs bite. Take care of Gloria and Lampy. Yes, I will. All right, come on, come on. You will set Louie. Yep. Excited. Night. Night. Oh, tell Bingo to say good night to Malcolm for me. Okay. Night Bingo. Good night. Claire. Bingo. Louis wants you to say good night to Malcolm for her. Oh okay. Good night from Louis Malcolm. Because he might be wondering where I am. Okay, come on, into bed. Night Bingo. Night. Now off to sleep, Punny. Okay, Mom. Oh yeah, couch. Thanks, thanks, Mom. Ah. Desserts. Oh, careful. What's going on? It's okay, Bingo said, \"I can have them.\" It's bedtime, kids. Come on, you should have done this earlier. But Blue needs books. Come on, hurry up. There, done. Night. Night. Bingo. It's okay, she can have it. Okay, that's the last thing. No more leaving your rooms, okay? It's bedtime. Okay, mama. Oh. Huh? Oh yeah. Sorry, Gloria. I forgot your bottle. Back up. I can. Too good. Ah! What is going on here? I didn't leave the room. Well, no messages either. Come on, it's bed time. Okay. Are you okay, sweetie? I'm just not sure I've got everything I need. What? You've got your bed, you've got your books and the rug, you've even got the ladder. What else do you need? How about one last message. Good night, Missy. Good night, Lila. Good night, Grandpa Bob, wherever you are. Oh, all good. Well, good big fella, but you'll have to move Bluey's bed back in the morning. Oh, what? Does she miss her old room? No, it's not the room.",
+      "words": [
+        {
+          "word": "That",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "one",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "go.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "boss.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thanks,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "babe.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Why",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "are",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "crying?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "just",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "this",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sweetheart.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "How",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "does",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "make",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "cry?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Well,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "guess",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "not",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Who's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "been",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "this",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "your",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "first",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "then",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "moved",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "into",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "And",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "then",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "first",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Then",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "moved",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "into",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "now",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "no",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "one's.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "All",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "right,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "so",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "we're",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dumping",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "cot.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "see,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Mom,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "what's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "this",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "going",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "now?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "It'll",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "just",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "spare",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bedroom?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "two",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "want",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "change",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bedrooms.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "No,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "no,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "just",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "me.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I'll",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "move",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "into",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "this",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "will",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "stay",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Then",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "we'll",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "each",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "have",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "our",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "own",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bedroom.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Well,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Hooray!",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "As",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "long",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "as",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you're",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sure.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "done.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Dad,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "move",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "into",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "here,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "please?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "what?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "This",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "episode",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "called",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bedroom.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "watermelon",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "rug",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "go",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Um,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "but",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "we",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "have",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "rug",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "race",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "first?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "where's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "they",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "go?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I'm",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "lead.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I'm",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "lead.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Change.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dad's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thanks,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "big",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fella.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Don't",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "call",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "me",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "big",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fella.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Hey,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "big",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fella,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "move",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "man.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Phew,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "done.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thanks,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "dad.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Hey",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "move",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "your",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "where",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "mine",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sure,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fine.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "did",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "So",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "still",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "wants.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Malcolm.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "one.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "doing?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Not",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "much.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Malcolm,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "do",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "something.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "hurt",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "us.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "These",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "teddies",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "are",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "all",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "mine.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "And",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "these",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "are",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "all",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "mine.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "now.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "about",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Gloria?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "what",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "about",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Gloria?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "She",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Christmas",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "present",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "me",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "from",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Granddad.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "But.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "didn't",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "get",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Christmas",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "present",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "from",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "granddad",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "because",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "forgot",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "was",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "born.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "forgot",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "were",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "born.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "So",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "said,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "\"It's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "both",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "us.\"",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "right.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "So,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "whose",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "should",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "go",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Hmm.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "She",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "go",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yours.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thanks,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "But",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "how",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "about",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sleeps",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "over",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "at",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yours",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "tonight?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "who",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "keeps",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "lampy?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "um,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "keep",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "her.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "No,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "take",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Lampy.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thanks.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "But",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "we",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "play",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sleep",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "away?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Uh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Wait.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "kids,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "into",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Big",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "D's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "ready",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "for",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "knock",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "off.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yeah.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Where",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "are",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "going?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "forgot.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Louie.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sleep",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "tight.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "too.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Don't",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "let",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bedbugs",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bite.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Take",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "care",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Gloria",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Lampy.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yes,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "will.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "All",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "right,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "will",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "set",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Louie.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Yep.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Excited.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "tell",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "say",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "night",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Malcolm",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "for",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "me.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "night.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Claire.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Louis",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "wants",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "say",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "night",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Malcolm",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "for",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "her.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "night",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "from",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Louis",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Malcolm.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Because",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "he",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "might",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "wondering",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "where",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "am.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "into",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Now",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "off",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sleep,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Punny.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Mom.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yeah,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "couch.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Thanks,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "thanks,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Mom.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Ah.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Desserts.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "careful.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "going",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "It's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "said,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "\"I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "have",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "them.\"",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "It's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bedtime,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "kids.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "should",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "have",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "done",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "this",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "earlier.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "But",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Blue",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "needs",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "books.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "hurry",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "up.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "There,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "done.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Night.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bingo.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "It's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "have",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "that's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "last",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "thing.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "No",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "more",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "leaving",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "your",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "rooms,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "It's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bedtime.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "mama.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Huh?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "yeah.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Sorry,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Gloria.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "forgot",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "your",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bottle.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Back",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "up.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Too",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "good.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Ah!",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "going",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "here?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "didn't",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "leave",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Well,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "no",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "messages",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "either.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Come",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "on,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "time.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Okay.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Are",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "okay,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sweetie?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I'm",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "just",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "not",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sure",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I've",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "got",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "everything",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "need.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "You've",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "got",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "your",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you've",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "got",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "your",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "books",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "rug,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you've",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "even",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "got",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "ladder.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "What",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "else",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "do",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "need?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "How",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "about",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "one",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "last",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "message.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "night,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Missy.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "night,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Lila.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "night,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Grandpa",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bob,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "wherever",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "are.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "all",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "good.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Well,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "good",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "big",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "fella,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "but",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "you'll",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "have",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "move",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bed",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "back",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "in",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "morning.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Oh,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "what?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Does",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "miss",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "her",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "old",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room?",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "No,",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "not",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "room.",
+          "start": null,
+          "end": null,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    }
+  ]
+}
