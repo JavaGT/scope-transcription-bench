@@ -36,35 +36,48 @@ Written in plain words so any future session (human or agent) can pick up.
       hit its 900 s cap with no output (recorded honestly; runner fixed to
       kill the whole process group on timeout, leftover process killed).
       See `results/README.md`.
+- [x] **Bluey clip-01 baseline (all runs ON the Server Mac mini): done.**
+      Password-card fetch to the Admin MacBook failed (SMB auth error;
+      SSH is key-only there — no guessing after one try each), so clips ran
+      where the files are. Senko was not installed on the mini: installed
+      2026-12-10 into `~/Development/bench-venv-senko` there (564 MB,
+      outside the repo; `SENKO_PYTHON` points at it). Sung-aware scoring
+      added (dialogue-only WER; picker avoids chorus). Results: S01E01
+      dialogue WER 32.4%, S02E01 32.2%, S03E01 16.1% (subtitle-derived
+      DRAFT references, ear-check pending); Senko speakers 3/6/2 with weak
+      voice separation on kids’ voices. See `results/README.md`.
 
 ## Queued next (in order)
 
-1. **Fetch the staged Bluey files to the Admin MacBook** (owner sign-in
-   path — exact options in Blockers). Files:
+1. **Ear-check the three clip references** (owner/listener plays each
+   ~55 s clip and corrects the subtitle-derived draft — whisper-vs-subtitle
+   discrepancies are the checklist). Until then scores stay provisional.
+2. **Speaker-label-rich windows for diarization scoring:** none of the
+   clip-01 windows contains `NAME:` subtitle labels, so who-spoke-when
+   accuracy is still unscored. Pick clip-02 windows that include labelled
+   cues (search SRTs for colon labels first), then Senko accuracy becomes
+   measurable. Stream-2 colour tags may also hint speakers — verify by ear.
+3. **Fetch the staged Bluey files to the Admin MacBook** (owner sign-in
+   path — exact options in Blockers; on-mini runs above are the working
+   alternative). Files:
    `bluey-s01e01.wav`, `bluey-s02e01.wav`, `bluey-s03e01.wav` and the six
    `bluey-sXXeYY-stream{2,3}.srt`, all waiting in
    `/Users/server/Public/scope-transcription-bench-bluey/` on the Mac mini.
    Verify sizes+SHA-256 against `media/bluey/` receipts on arrival
-   (`tools/fetch_verify.py` pattern), then ask/arrange removal of the
-   Public-folder copies.
-2. **Cut one clip (~30–60 s, dialogue-rich) per picked episode** from the
-   WAVs; build references subtitle-assisted from stream-3 SRTs (strip SDH
-   `(sounds)`, `*`/`seg 1` markers, colour tags; use stream-2 colours as a
-   speaker hint to verify), then hand-check by ear. Save under
-   `references/bluey/season-XX/sXXeYY/clip-01/`.
-3. **Run the Bluey baseline batch, one job at a time:** whispermlx →
-   insanely-fast (expect care: large-v3/MPS timed out here; consider it a
-   recorded result, try a *configured* smaller/CPU variant only as a new
-   named run) → senko + embedding similarity → scoring. Commit receipts
-   after each run.
-4. **Receipts for the other 147 episodes:** run
+   (`tools/fetch_public_share.py` / `fetch_verify.py`), then arrange removal
+   of the Public-folder copies (guest-readable on the LAN until then).
+4. **insanely-fast-whisper as a new configured run** (CPU device and/or a
+   smaller cached/downloaded model, size noted first) — large-v3/MPS
+   already has a recorded 900 s timeout on the Admin MacBook; do not
+   silently retry that exact combo.
+5. **Receipts for the other 147 episodes:** run
    `tools/ingest_manifest.py --pick-first-per-season` (already done via
    stages 1–2 for picks) then a full checkpointed ingest on the Mac mini
    when wanted (~17 GB hashing — schedule, don’t rush).
-5. **Later candidates:** pyannote via whispermlx `--diarize` (needs its
-   gated model fetched deliberately; cached stub was 8 KB), whisper.cpp,
-   parakeet — only after noting install size + load. Full-episode runs
-   after clips pass.
+6. **Later candidates:** pyannote via whispermlx `--diarize` (needs its
+   gated model fetched deliberately; cached stub was 8 KB on Admin),
+   whisper.cpp, parakeet — only after noting install size + load.
+   Full-episode runs after clips pass ear-check.
 
 ## How to resume safely (any day)
 
@@ -94,10 +107,11 @@ its `results/<episode>/<tool>/run.json` (and outputs) first.
   Admin account. Password-card attempt 2026-12-10 (owner entered sign-in
   via T3 private card, user `server`): SMB mount of Public = Authentication
   error; SSH offers publickey only (no password prompt at all). No further
-  password guessing was attempted (lockout risk). Workaround in progress:
-  run the Bluey clips ON the Server Mac mini (files + tools there),
-  receipts labelled with that machine — see results/. Fetching to the
-  Admin MacBook remains an owner option above, not a blocker for data.
+  password guessing was attempted (lockout risk). Workaround DONE:
+  Bluey clips ran ON the Server Mac mini (files + tools there, Senko
+  venv installed there 564 MB), receipts labelled with that machine —
+  see results/. Fetching to the Admin MacBook remains an owner option
+  above, not a blocker for data.
 - **insanely-fast-whisper-large-v3 on MPS** produced no transcript within
   900 s on this 8 GB Mac (log stops after model load). Recorded, not retried
   blindly.

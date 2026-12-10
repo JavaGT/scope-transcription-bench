@@ -33,10 +33,45 @@ Senko voice fingerprints on this clip: same-speaker turn cosine mean
 centroid cosine 0.473 — clean separation for these two voices.
 See `senko-diarize/embedding-similarity.json`.
 
-## Bluey results
+## Bluey results — clip-01 per picked episode (Server Mac mini, 2026-12-10)
 
-None yet — by design. Episodes are verified on the Server Mac mini
-(`media/bluey/`) and their WAVs + subtitle tracks are staged there;
-fetching them to the benchmark Mac is the exact blocker recorded in
-`media/bluey/catalog.json`. No Bluey score will appear here until a clip
-has a hand-checked (subtitle-assisted) reference.
+All Bluey runs below happened **on the Server Mac mini** (files and tools
+live there; fetching to the Admin MacBook is still blocked — see
+`media/bluey/catalog.json`). Every `run.json` names its machine.
+References are **subtitle-derived drafts** (stream-3 SRT, SDH-cleaned,
+sung lines flagged) — **not yet ear-checked by a human**, so treat these
+scores as provisional: subtitle wording vs actually-spoken words is part
+of what is being measured. One 55 s dialogue-dense clip per episode;
+the picker excludes sung/chorus characters from its density score.
+
+| Episode clip | Tool | Words wrong (WER) | Sentence-start timing error | Time / peak memory | Speakers found (Senko) |
+| --- | --- | --- | --- | --- | --- |
+| S01E01 “The Magic Xylophone” (45–100 s, 21 cues, 8 sung) | whispermlx-medium-mlx-4bit | 47.7% all-in; **32.4% dialogue-only**, CER 22.9% d-o (ref 74 dialogue words, hyp 70) | 0.37 s mean (end 0.59 s) | 41.7 s / 1953 MB | — (ASR only) |
+| S01E01 same clip | senko-diarize | — (no words) | turn timing vs cues ±~2.4 s (merged turns, weak measure) | 143 s* / 790 MB | **3 speakers, 14 turns** |
+| S02E01 “Dance Mode” (135–190 s, 26 cues, 0 sung) | whispermlx-medium-mlx-4bit | **32.2%**, CER 30.8% (ref 146 words, hyp 107 — overlapping/fast dialogue missed) | 0.23 s mean (end 0.70 s) | 45.5 s / 1857 MB | — |
+| S02E01 same clip | senko-diarize | — | — | 22.9 s / 404 MB | **6 speakers, 17 turns** |
+| S03E01 “Bedroom” (115–170 s, 20 cues, 0 sung) | whispermlx-medium-mlx-4bit | **16.1%**, CER 9.1% (ref 137, hyp 134) | 0.18 s mean (end 0.65 s) | 36.4 s / 1862 MB | — |
+| S03E01 same clip | senko-diarize | — | — | 27.1 s / 410 MB | **2 speakers, 15 turns** |
+
+\* First Senko run on that machine included model loading/caching;
+later Senko runs on the same Mac took 23–27 s.
+
+**Who-spoke-when accuracy is not scoreable yet for any Bluey clip:**
+none of the three chosen windows contains subtitle speaker labels
+(`NAME:` cues), so every reference speaker is null and diarization
+accuracy is null — only detected speaker counts are reported.
+Next clips should deliberately include label-rich windows.
+
+**Voice fingerprints (Senko, 192-dim):** separation is much weaker on
+real children’s voices + singing than on the synthetic voices.
+Same-speaker turn cosine means: S01 0.635, S02 0.613, S03 0.660.
+Different-speaker means: S01 0.532, S02 0.447, S03 0.574 — ranges
+overlap, and S03’s two speaker centroids are 0.820 apart in cosine
+(very similar). See each `embedding-similarity.json`.
+
+Headline in plain words: on these draft references, Whisper MLX gets
+roughly 5 of 6 spoken words right on the calmest clip (S03E01) and
+about 2 of 3 on the busiest overlapping-dialogue clip (S02E01),
+sentence timing is usually within half a second, and Senko finds
+plausible speaker counts but its voice fingerprints do not cleanly
+separate these young speakers yet. All provisional until ear-checked.
