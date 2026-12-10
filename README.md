@@ -251,6 +251,41 @@ labels, so only detected counts are reported. Fingerprint lesson:
 separation that looked clean on synthetic adult voices is weak on real
 children’s voices with singing.
 
+<!-- GENERATED:RESULTS:START (tools/report_readme.py from dataset/runs.json — do not hand-edit) -->
+### Generated results tables (from `dataset/runs.json`)
+
+_123 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
+
+**Best ASR per hand-checked clip (dialogue words wrong):**
+
+| Clip | Best | 2nd | 3rd (dialogue WER) |
+|---|---|---|---|
+| bluey/season-01/s01e01/clip-01 | whispermlx-large-v3-turbo 24.4% | whispercpp-large-v3-turbo-q5_0-seg 30.5% | whispermlx-medium-mlx-4bit 30.5% |
+| bluey/season-02/s02e01/clip-01 | mlx-whisper-large-v3-turbo 19.2% | whispercpp-large-v3-turbo-q5_0-seg 19.2% | whispercpp-large-v3-turbo-q5_0 19.2% |
+| bluey/season-03/s03e01/clip-01 | whispermlx-large-v3-turbo 10.6% | mlx-whisper-large-v3-turbo 11.3% | whispercpp-large-v3-turbo-q5_0-seg 11.3% |
+
+**Diarization accuracy (share of lines with correct speaker, best mapping):**
+
+| Reference (hand-checked/synthetic) | Senko | sherpa-diarize |
+|---|---|---|
+| bluey/season-01/s01e01/clip-01 | 62.5% | 33.3% |
+| bluey/season-02/s02e01/clip-01 | 57.7% | 34.6% |
+| bluey/season-03/s03e01/clip-01 | 65.4% | 46.2% |
+| synthetic-speech/clip-01 | 100.0% | — |
+| synthetic-speech/clip-01-srv | 100.0% | 100.0% |
+
+**Best full-episode ASR (subtitle draft references; dialogue WER where timed tools allow):**
+
+| Episode | Best dialogue WER | Best all-in WER |
+|---|---|---|
+| bluey/season-01/s01e01/full | 35.4% (whispercpp-large-v3-turbo-q5_0-seg) | 30.7% (hex-qwen3-asr-0-6b) |
+| bluey/season-02/s02e01/full | 29.8% (whispercpp-large-v3-turbo-q5_0-seg) | 28.1% (hex-parakeet-unified-en) |
+| bluey/season-03/s03e01/full | 15.3% (whispermlx-large-v3-turbo) | 15.3% (whispermlx-large-v3-turbo) |
+
+**Synthetic (known script):** best WER 0.0% across all synthetic runs in dataset.
+
+<!-- GENERATED:RESULTS:END -->
+
 ### Tools found / tested so far
 
 - **Tested:** whispermlx (medium-mlx-4bit), Senko diarization,

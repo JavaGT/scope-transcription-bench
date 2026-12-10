@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-11",
+  "generated_from_head": "687b067b9aa8c89e9695692b45f37ea199e2a00d",
+  "counts": {
+    "runs": 123,
+    "references": 8,
+    "manifests": 3,
+    "done_runs": 121
+  },
+  "machines": [
+    "Admins-MacBook-Air-6.local",
+    "servers-Mac-mini.local"
+  ],
+  "tools": [
+    "hex-cohere-transcribe",
+    "hex-fluid-speech-pro",
+    "hex-granite-speech-5.0",
+    "hex-nemotron-3-5",
+    "hex-orukeet",
+    "hex-parakeet-ultra",
+    "hex-parakeet-unified-en",
+    "hex-parakeet-v3",
+    "hex-qwen3-asr-0-6b",
+    "hex-qwen3-asr-1-7b",
+    "hex-sensevoice-small",
+    "hex-underdog-bark-3-pro",
+    "hex-whisper-large-v3-turbo",
+    "insanely-fast-whisper-large-v3",
+    "mlx-whisper-large-v3-turbo",
+    "senko-diarize",
+    "sherpa-diarize",
+    "sherpa-moonshine-base-int8",
+    "sherpa-parakeet-v3-int8",
+    "whispercpp-large-v3-turbo-q5_0",
+    "whispercpp-large-v3-turbo-q5_0-seg",
+    "whispermlx-large-v3-turbo",
+    "whispermlx-large-v3-turbo-diarized",
+    "whispermlx-medium-mlx-4bit"
+  ],
+  "episodes": [
+    "bluey/season-01/s01e01/clip-01",
+    "bluey/season-01/s01e01/clip-01-admin",
+    "bluey/season-01/s01e01/full",
+    "bluey/season-02/s02e01/clip-01",
+    "bluey/season-02/s02e01/clip-01-admin",
+    "bluey/season-02/s02e01/full",
+    "bluey/season-03/s03e01/clip-01",
+    "bluey/season-03/s03e01/clip-01-admin",
+    "bluey/season-03/s03e01/full",
+    "synthetic-speech/clip-01",
+    "synthetic-speech/clip-01-srv"
+  ]
+}
