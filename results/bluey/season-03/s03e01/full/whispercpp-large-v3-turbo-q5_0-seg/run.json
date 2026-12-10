@@ -60,10 +60,18 @@
     "peak_rss_mb": 940.8,
     "peak_memory_footprint_bytes": 978437704,
     "peak_memory_footprint_mb": 933.1,
-    "time_l_real_seconds": 21.06
+    "time_l_real_seconds": 97.16,
+    "elapsed_real_s": 97.16,
+    "cpu_user_s": 21.06,
+    "cpu_sys_s": 2.04,
+    "cpu_total_s": 23.1,
+    "page_faults": 2422,
+    "instructions_retired": 82179157118,
+    "cycles_elapsed": 18815412034
   },
   "raw_output": "results/bluey/season-03/s03e01/full/whispercpp-large-v3-turbo-q5_0-seg/full.whispercpp.json",
   "log": "results/bluey/season-03/s03e01/full/whispercpp-large-v3-turbo-q5_0-seg/run.log",
   "normalized_output": "results/bluey/season-03/s03e01/full/whispercpp-large-v3-turbo-q5_0-seg/transcript.normalized.json",
-  "segments": 214
+  "segments": 214,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

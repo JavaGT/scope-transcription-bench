@@ -53,10 +53,18 @@
     "peak_rss_mb": 30.0,
     "peak_memory_footprint_bytes": 1212728,
     "peak_memory_footprint_mb": 1.2,
-    "time_l_real_seconds": 0.11
+    "time_l_real_seconds": 23.6,
+    "elapsed_real_s": 23.6,
+    "cpu_user_s": 0.11,
+    "cpu_sys_s": 0.06,
+    "cpu_total_s": 0.17,
+    "page_faults": 87,
+    "instructions_retired": 26758798,
+    "cycles_elapsed": 14109895
   },
   "raw_output": "results/bluey/season-03/s03e01/clip-01/hex-orukeet/clip-01.hex.json",
   "log": "results/bluey/season-03/s03e01/clip-01/hex-orukeet/run.log",
   "normalized_output": "results/bluey/season-03/s03e01/clip-01/hex-orukeet/transcript.normalized.json",
-  "segments": 1
+  "segments": 1,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

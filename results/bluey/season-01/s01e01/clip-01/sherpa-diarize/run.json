@@ -60,10 +60,18 @@
     "peak_rss_mb": 224.2,
     "peak_memory_footprint_bytes": 207241912,
     "peak_memory_footprint_mb": 197.6,
-    "time_l_real_seconds": 59.88
+    "time_l_real_seconds": 18.7,
+    "elapsed_real_s": 18.7,
+    "cpu_user_s": 59.88,
+    "cpu_sys_s": 0.75,
+    "cpu_total_s": 60.63,
+    "page_faults": 10,
+    "instructions_retired": 171539674572,
+    "cycles_elapsed": 48224218733
   },
   "raw_output": "results/bluey/season-01/s01e01/clip-01/sherpa-diarize/clip-01.sherpa-diarize.json",
   "log": "results/bluey/season-01/s01e01/clip-01/sherpa-diarize/run.log",
   "normalized_output": "results/bluey/season-01/s01e01/clip-01/sherpa-diarize/transcript.normalized.json",
-  "segments": 22
+  "segments": 22,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

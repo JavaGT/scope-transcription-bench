@@ -53,10 +53,18 @@
     "peak_rss_mb": 35.2,
     "peak_memory_footprint_bytes": 1196344,
     "peak_memory_footprint_mb": 1.1,
-    "time_l_real_seconds": 0.35
+    "time_l_real_seconds": 53.72,
+    "elapsed_real_s": 53.72,
+    "cpu_user_s": 0.35,
+    "cpu_sys_s": 0.07,
+    "cpu_total_s": 0.42,
+    "page_faults": 82,
+    "instructions_retired": 24265506,
+    "cycles_elapsed": 8806334
   },
   "raw_output": "results/bluey/season-03/s03e01/full/hex-parakeet-unified-en/full.hex.json",
   "log": "results/bluey/season-03/s03e01/full/hex-parakeet-unified-en/run.log",
   "normalized_output": "results/bluey/season-03/s03e01/full/hex-parakeet-unified-en/transcript.normalized.json",
-  "segments": 1
+  "segments": 1,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

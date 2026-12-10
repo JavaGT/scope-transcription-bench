@@ -53,10 +53,18 @@
     "peak_rss_mb": 33.4,
     "peak_memory_footprint_bytes": 1196344,
     "peak_memory_footprint_mb": 1.1,
-    "time_l_real_seconds": 0.08
+    "time_l_real_seconds": 3.0,
+    "elapsed_real_s": 3.0,
+    "cpu_user_s": 0.08,
+    "cpu_sys_s": 0.04,
+    "cpu_total_s": 0.12,
+    "page_faults": 86,
+    "instructions_retired": 25469873,
+    "cycles_elapsed": 10746714
   },
   "raw_output": "results/bluey/season-02/s02e01/clip-01/hex-sensevoice-small/clip-01.hex.json",
   "log": "results/bluey/season-02/s02e01/clip-01/hex-sensevoice-small/run.log",
   "normalized_output": "results/bluey/season-02/s02e01/clip-01/hex-sensevoice-small/transcript.normalized.json",
-  "segments": 1
+  "segments": 1,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }

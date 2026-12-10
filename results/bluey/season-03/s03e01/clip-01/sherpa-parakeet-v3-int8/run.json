@@ -60,10 +60,18 @@
     "peak_rss_mb": 1931.1,
     "peak_memory_footprint_bytes": 2524515448,
     "peak_memory_footprint_mb": 2407.6,
-    "time_l_real_seconds": 36.46
+    "time_l_real_seconds": 16.62,
+    "elapsed_real_s": 16.62,
+    "cpu_user_s": 36.46,
+    "cpu_sys_s": 2.47,
+    "cpu_total_s": 38.93,
+    "page_faults": 1584,
+    "instructions_retired": 123898399894,
+    "cycles_elapsed": 31566260648
   },
   "raw_output": "results/bluey/season-03/s03e01/clip-01/sherpa-parakeet-v3-int8/clip-01.sherpa.json",
   "log": "results/bluey/season-03/s03e01/clip-01/sherpa-parakeet-v3-int8/run.log",
   "normalized_output": "results/bluey/season-03/s03e01/clip-01/sherpa-parakeet-v3-int8/transcript.normalized.json",
-  "segments": 1
+  "segments": 1,
+  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
 }
