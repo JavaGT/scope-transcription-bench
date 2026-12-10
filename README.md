@@ -210,9 +210,10 @@ S02 clip and all full-episode references remain subtitle drafts.
 **Hand-checked update — S03E01 clip-01 (owner ear-check, 2026-12-10):**
 reference hand-checked with speakers (6 embedded speaker-change lines
 split by the importer, incl. lowercase `dad:`/`bingo` tags). Rescored:
-Senko diarization accuracy **69.2%** (frame error 32.7%, 2 speakers
-found) vs sherpa-diarize **42.3%** (58.3%, 3 speakers). ASR scores are
-unchanged from the draft reference (turbo best at 15.3% WER).
+Senko diarization accuracy **65.4%** (frame error 34.5%, 2 speakers
+found) vs sherpa-diarize **46.2%** (53.3%, 3 speakers). With owner typo
+fixes applied (`what about Gloria?`, `So you said,`), ASR improves too:
+turbo best at **10.6% WER** (medium/whisper.cpp/Qwen-1.7B 11.4%).
 
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker

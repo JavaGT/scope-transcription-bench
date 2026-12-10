@@ -57,7 +57,7 @@
       "end": 10.248,
       "speaker": "DAD",
       "sung": false,
-      "text": "Phew, done! -",
+      "text": "Phew, done!",
       "words": []
     },
     {
@@ -87,7 +87,7 @@
     {
       "start": 16.16,
       "end": 17.24,
-      "speaker": "BINGO",
+      "speaker": "BLUEY",
       "sung": false,
       "text": "Sure, that's fine.",
       "words": []
@@ -161,7 +161,7 @@
       "end": 39.0,
       "speaker": "BINGO",
       "sung": false,
-      "text": "Yes, whataboutGloria?",
+      "text": "Yes, what about Gloria?",
       "words": []
     },
     {
@@ -201,7 +201,7 @@
       "end": 54.68,
       "speaker": "BINGO",
       "sung": false,
-      "text": "Soyousaid, \"It's okay, Bingo. She can be both of ours.\"",
+      "text": "So you said, \"It's okay, Bingo. She can be both of ours.\"",
       "words": []
     },
     {
