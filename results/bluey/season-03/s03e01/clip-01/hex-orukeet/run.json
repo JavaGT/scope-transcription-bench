@@ -1,0 +1,62 @@
+{
+  "tool": "hex-orukeet",
+  "episode": "bluey/season-03/s03e01/clip-01",
+  "audio": "work/bluey/season-03/s03e01/clip-01.wav",
+  "audio_sha256": "1ed338402a0823f841892ac934c1830bc87fe1a5d19b08c20203d5d7ec9f8c84",
+  "status": "done",
+  "started_at": "2026-12-10T15:09:12.008873+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        3.58,
+        3.38,
+        4.77
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 69.6,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "bash",
+    "-c",
+    "hex transcribe --model orukeet --json work/bluey/season-03/s03e01/clip-01.wav > /Users/server/Development/scope-transcription-bench/results/bluey/season-03/s03e01/clip-01/hex-orukeet/clip-01.hex.json"
+  ],
+  "finished_at": "2026-12-10T15:09:35.704104+00:00",
+  "elapsed_seconds": 23.66,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      3.21337890625,
+      3.31787109375,
+      4.70654296875
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 31440896,
+    "peak_rss_mb": 30.0,
+    "peak_memory_footprint_bytes": 1212728,
+    "peak_memory_footprint_mb": 1.2,
+    "time_l_real_seconds": 0.11
+  },
+  "raw_output": "results/bluey/season-03/s03e01/clip-01/hex-orukeet/clip-01.hex.json",
+  "log": "results/bluey/season-03/s03e01/clip-01/hex-orukeet/run.log",
+  "normalized_output": "results/bluey/season-03/s03e01/clip-01/hex-orukeet/transcript.normalized.json",
+  "segments": 1
+}
