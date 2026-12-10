@@ -1,0 +1,127 @@
+{
+  "tool": "senko-diarize",
+  "model": "senko (CAM++, per-turn embeddings)",
+  "kind": "diarization",
+  "speakers_detected": 6,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.556875000000001,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 6.556875000000001,
+      "end": 8.049375000000001,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 8.101875000000001,
+      "end": 11.333125,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 11.485,
+      "end": 13.134999999999998,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 13.134999999999998,
+      "end": 16.21,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 16.395625000000003,
+      "end": 18.825625000000002,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 22.818125000000002,
+      "end": 25.686875,
+      "speaker": "SPEAKER_06",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 26.429375,
+      "end": 29.585,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 30.0,
+      "end": 31.650000000000002,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 31.650000000000002,
+      "end": 33.45,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 34.650000000000006,
+      "end": 37.239375,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 37.3575,
+      "end": 39.939375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 40.204375,
+      "end": 41.704375,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 41.723125,
+      "end": 43.223125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 44.71,
+      "end": 46.21,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 47.695,
+      "end": 51.14500000000001,
+      "speaker": "SPEAKER_05",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 51.14500000000001,
+      "end": 53.324375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    }
+  ]
+}
