@@ -1,0 +1,850 @@
+{
+  "tool": "whispercpp-large-v3-turbo-q5_0-seg",
+  "model": "ggml-large-v3-turbo-q5_0 (segment mode, no -ml)",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "speaker": null,
+      "text": "Hey! Piano!",
+      "words": [
+        {
+          "word": "Hey!",
+          "start": 0.09,
+          "end": 1.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Piano!",
+          "start": 1.0,
+          "end": 2.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "speaker": null,
+      "text": "Ladies and gentlemen, I'm terribly sorry.",
+      "words": [
+        {
+          "word": "Ladies",
+          "start": 2.09,
+          "end": 2.56,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "and",
+          "start": 2.63,
+          "end": 2.9,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "gentlemen,",
+          "start": 2.9,
+          "end": 4.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I'm",
+          "start": 4.0,
+          "end": 4.18,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "terribly",
+          "start": 4.18,
+          "end": 4.66,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "sorry.",
+          "start": 4.71,
+          "end": 5.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 5.0,
+      "end": 9.0,
+      "speaker": null,
+      "text": "I seem to be having a little bit of trouble with my piano.",
+      "words": [
+        {
+          "word": "I",
+          "start": 5.08,
+          "end": 5.08,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "seem",
+          "start": 5.09,
+          "end": 5.39,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": 5.39,
+          "end": 5.54,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": 5.55,
+          "end": 5.71,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "having",
+          "start": 5.71,
+          "end": 6.18,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "a",
+          "start": 6.18,
+          "end": 6.26,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "little",
+          "start": 6.26,
+          "end": 6.73,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bit",
+          "start": 6.73,
+          "end": 7.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": 7.0,
+          "end": 7.2,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "trouble",
+          "start": 7.2,
+          "end": 7.71,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "with",
+          "start": 7.9,
+          "end": 8.29,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": 8.29,
+          "end": 8.48,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "piano.",
+          "start": 8.48,
+          "end": 9.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "speaker": null,
+      "text": "Dad, I want to be the piano.",
+      "words": [
+        {
+          "word": "Dad,",
+          "start": 12.0,
+          "end": 12.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "I",
+          "start": 12.0,
+          "end": 12.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "want",
+          "start": 12.0,
+          "end": 12.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "to",
+          "start": 12.0,
+          "end": 12.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": 12.0,
+          "end": 12.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": 12.09,
+          "end": 12.38,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "piano.",
+          "start": 12.38,
+          "end": 14.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "speaker": null,
+      "text": "No, it's still my turn.",
+      "words": [
+        {
+          "word": "No,",
+          "start": 14.08,
+          "end": 14.36,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "it's",
+          "start": 14.36,
+          "end": 14.72,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "still",
+          "start": 14.72,
+          "end": 15.17,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "my",
+          "start": 15.17,
+          "end": 15.35,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "turn.",
+          "start": 15.35,
+          "end": 16.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 16.0,
+      "end": 19.0,
+      "speaker": null,
+      "text": "Taking turns can be difficult.",
+      "words": [
+        {
+          "word": "Taking",
+          "start": 16.09,
+          "end": 16.64,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "turns",
+          "start": 16.64,
+          "end": 17.17,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": 17.17,
+          "end": 17.49,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": 17.49,
+          "end": 17.7,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "difficult.",
+          "start": 17.7,
+          "end": 19.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 19.0,
+      "end": 22.0,
+      "speaker": null,
+      "text": "Dad, she's had this many turns.",
+      "words": [
+        {
+          "word": "Dad,",
+          "start": 19.09,
+          "end": 19.51,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "she's",
+          "start": 19.51,
+          "end": 20.02,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "had",
+          "start": 20.02,
+          "end": 20.33,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "this",
+          "start": 20.33,
+          "end": 20.74,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "many",
+          "start": 20.74,
+          "end": 21.15,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "turns.",
+          "start": 21.15,
+          "end": 22.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "speaker": null,
+      "text": "You can be the bambongos.",
+      "words": [
+        {
+          "word": "You",
+          "start": 22.09,
+          "end": 22.26,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "can",
+          "start": 22.26,
+          "end": 22.52,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "be",
+          "start": 22.52,
+          "end": 22.68,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "the",
+          "start": 22.69,
+          "end": 22.95,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "bambongos.",
+          "start": 22.95,
+          "end": 24.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 24.0,
+      "end": 42.0,
+      "speaker": null,
+      "text": "Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! Bungos! This episode of Bluey is called The Magic Golophone!",
+      "words": [
+        {
+          "word": "Bungos!",
+          "start": 24.09,
+          "end": 26.49,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 26.49,
+          "end": 27.96,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 27.96,
+          "end": 29.41,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 29.43,
+          "end": 31.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 31.0,
+          "end": 31.37,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 31.37,
+          "end": 31.76,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 31.76,
+          "end": 32.14,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 32.14,
+          "end": 32.52,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 32.52,
+          "end": 33.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 33.0,
+          "end": 33.23,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 33.23,
+          "end": 33.46,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 33.46,
+          "end": 33.69,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 33.69,
+          "end": 34.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 34.0,
+          "end": 35.31,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 35.31,
+          "end": 36.62,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 36.62,
+          "end": 37.94,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.01,
+          "end": 38.09,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.09,
+          "end": 38.18,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.18,
+          "end": 38.27,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.27,
+          "end": 38.36,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.36,
+          "end": 38.45,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.45,
+          "end": 38.54,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.54,
+          "end": 38.61,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.64,
+          "end": 38.72,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.72,
+          "end": 38.81,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.81,
+          "end": 38.9,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.9,
+          "end": 38.99,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 38.99,
+          "end": 39.08,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.08,
+          "end": 39.17,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.17,
+          "end": 39.26,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.27,
+          "end": 39.35,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.36,
+          "end": 39.44,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.44,
+          "end": 39.53,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.54,
+          "end": 39.62,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.62,
+          "end": 39.71,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.71,
+          "end": 39.8,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.8,
+          "end": 39.89,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.9,
+          "end": 39.98,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 39.98,
+          "end": 40.07,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.07,
+          "end": 40.16,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.16,
+          "end": 40.25,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.25,
+          "end": 40.34,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.34,
+          "end": 40.42,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.42,
+          "end": 40.5,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.51,
+          "end": 40.61,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.61,
+          "end": 40.7,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.71,
+          "end": 40.77,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.79,
+          "end": 40.88,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 40.88,
+          "end": 40.97,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "This",
+          "start": 40.97,
+          "end": 40.99,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "episode",
+          "start": 41.01,
+          "end": 41.09,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "of",
+          "start": 41.09,
+          "end": 41.11,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bluey",
+          "start": 41.11,
+          "end": 41.16,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "is",
+          "start": 41.18,
+          "end": 41.18,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "called",
+          "start": 41.22,
+          "end": 41.25,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "The",
+          "start": 41.25,
+          "end": 41.28,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Magic",
+          "start": 41.28,
+          "end": 41.33,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Golophone!",
+          "start": 41.33,
+          "end": 42.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    },
+    {
+      "start": 42.0,
+      "end": 72.0,
+      "speaker": null,
+      "text": "Bungos! Bungos!",
+      "words": [
+        {
+          "word": "Bungos!",
+          "start": 42.08,
+          "end": 43.0,
+          "speaker": null,
+          "score": null
+        },
+        {
+          "word": "Bungos!",
+          "start": 43.0,
+          "end": 72.0,
+          "speaker": null,
+          "score": null
+        }
+      ]
+    }
+  ]
+}
