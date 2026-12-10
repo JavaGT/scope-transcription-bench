@@ -82,7 +82,7 @@ its `results/<episode>/<tool>/run.json` (and outputs) first.
 
 ## Blockers (exact)
 
-- **Bluey fetch Administration MacBook ← Server Mac mini:** Bard is not
+- **Bluey fetch, Admin MacBook ← Server Mac mini:** Bard is not
   SMB-shared (`sharing -l` on the mini shows only its Public Folder).
   Tested 2026-12-10: Admin→mini SSH = Permission denied (publickey), no
   keypair on Admin MacBook; mini→Admin SSH = Permission denied
@@ -91,8 +91,13 @@ its `results/<episode>/<tool>/run.json` (and outputs) first.
   the Public share in Finder as the server account and copy
   `scope-transcription-bench-bluey/` across; (b) authorise an SSH key
   between the Macs; (c) share Bard (or that bench folder) over SMB to the
-  Admin account. Until then Bluey runs cannot start here — synth runs prove
-  the harness only.
+  Admin account. Password-card attempt 2026-12-10 (owner entered sign-in
+  via T3 private card, user `server`): SMB mount of Public = Authentication
+  error; SSH offers publickey only (no password prompt at all). No further
+  password guessing was attempted (lockout risk). Workaround in progress:
+  run the Bluey clips ON the Server Mac mini (files + tools there),
+  receipts labelled with that machine — see results/. Fetching to the
+  Admin MacBook remains an owner option above, not a blocker for data.
 - **insanely-fast-whisper-large-v3 on MPS** produced no transcript within
   900 s on this 8 GB Mac (log stops after model load). Recorded, not retried
   blindly.
