@@ -1,0 +1,71 @@
+{
+  "tool": "whispermlx-medium-mlx-4bit",
+  "episode": "bluey/season-03/s03e01/clip-01-admin",
+  "audio": "work/bluey/season-03/s03e01/clip-01.wav",
+  "audio_sha256": "3ade707d2516ca3301b32a94cc004dc1947181e4391bd0b4f8a2ff1b0cbdff6c",
+  "status": "done",
+  "started_at": "2026-12-10T22:35:40.081520+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        9.59,
+        10.52,
+        6.28
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 41.1,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "whispermlx",
+    "work/bluey/season-03/s03e01/clip-01.wav",
+    "--model",
+    "mlx-community/whisper-medium-mlx-4bit",
+    "--output_dir",
+    "/Users/admin/Development/scope-transcription-bench/results/bluey/season-03/s03e01/clip-01-admin/whispermlx-medium-mlx-4bit",
+    "--output_format",
+    "json",
+    "--language",
+    "en",
+    "--verbose",
+    "False"
+  ],
+  "finished_at": "2026-12-10T22:36:02.495804+00:00",
+  "elapsed_seconds": 22.4,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      8.01025390625,
+      10.09521484375,
+      6.22705078125
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 1133920256,
+    "peak_rss_mb": 1081.4,
+    "peak_memory_footprint_bytes": 4572109248,
+    "peak_memory_footprint_mb": 4360.3,
+    "time_l_real_seconds": 8.98
+  },
+  "raw_output": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-medium-mlx-4bit/clip-01.json",
+  "log": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-medium-mlx-4bit/run.log",
+  "normalized_output": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-medium-mlx-4bit/transcript.normalized.json",
+  "segments": 27
+}
