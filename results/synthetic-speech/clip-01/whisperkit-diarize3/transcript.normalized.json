@@ -1,0 +1,57 @@
+{
+  "tool": "whisperkit-diarize3",
+  "model": "argmaxinc/speakerkit-coreml (standalone diarize, forced --num-speakers 3)",
+  "kind": "diarization",
+  "speakers_detected": 3,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.99,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 2.988,
+      "end": 4.414,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 4.924,
+      "end": 9.253,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 9.576,
+      "end": 13.09,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 13.497,
+      "end": 17.045,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 17.25,
+      "end": 21.019,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 21.511,
+      "end": 24.109,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    }
+  ]
+}

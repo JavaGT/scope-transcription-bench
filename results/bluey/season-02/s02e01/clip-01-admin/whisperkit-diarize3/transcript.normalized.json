@@ -1,0 +1,162 @@
+{
+  "tool": "whisperkit-diarize3",
+  "model": "argmaxinc/speakerkit-coreml (standalone diarize, forced --num-speakers 3)",
+  "kind": "diarization",
+  "speakers_detected": 3,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.226,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 3.633,
+      "end": 5.246,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 6.01,
+      "end": 6.604,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 8.591,
+      "end": 9.627,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 8.998,
+      "end": 9.609,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 10.357,
+      "end": 11.257,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 11.477,
+      "end": 13.429,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 13.514,
+      "end": 16.281,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 16.401,
+      "end": 18.863,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 22.835,
+      "end": 25.721,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 26.452,
+      "end": 29.695,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 30.102,
+      "end": 33.956,
+      "speaker": "B",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 33.243,
+      "end": 37.216,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 37.368,
+      "end": 39.864,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 40.492,
+      "end": 41.799,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 41.952,
+      "end": 43.191,
+      "speaker": "C",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 45.637,
+      "end": 46.299,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 46.655,
+      "end": 47.436,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 47.725,
+      "end": 50.441,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 51.036,
+      "end": 51.274,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 51.596,
+      "end": 53.345,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 53.752,
+      "end": 53.99,
+      "speaker": "A",
+      "text": "",
+      "words": []
+    }
+  ]
+}
