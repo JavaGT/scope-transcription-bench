@@ -133,6 +133,18 @@ def test_whispercpp_and_hex_normalizers():
     hx = {"_plain_text": "hello there friend"}
     out2 = normalize_mod.normalize("hex-parakeet-unified-en", hx)
     assert out2["segments"][0]["text"] == "hello there friend", out2
+    wk = {"segments": [{"start": 0.08, "end": 0.98,
+                        "text": "<|startoftranscript|><|en|> - Okay, bed's in.<|1.36|>",
+                        "words": [{"word": "Okay,", "start": 0.08, "end": 0.5, "probability": 0.9},
+                                  {"word": "bed's", "start": 0.5, "end": 0.9, "probability": 0.8},
+                                  {"word": "in.", "start": 0.9, "end": 0.98, "probability": 0.99}]}]}
+    out3 = normalize_mod.normalize("whisperkit-turbo-ane", wk)
+    assert out3["segments"][0]["text"] == "Okay, bed's in.", out3
+    assert out3["segments"][0]["words"][0]["score"] == 0.9, out3
+    rttm = {"_plain_text": "SPEAKER clip-01 1 0.000 2.500 <NA> <NA> 0 <NA> <NA>\nSPEAKER clip-01 1 2.500 1.000 <NA> <NA> 1 <NA> <NA>\n"}
+    out4 = normalize_mod.normalize("whisperkit-diarize", rttm)
+    assert [s["speaker"] for s in out4["segments"]] == ["0", "1"], out4
+    assert out4["segments"][0]["end"] == 2.5, out4
     assert out2["segments"][0]["start"] is None, out2
 
 

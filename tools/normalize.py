@@ -147,6 +147,50 @@ def from_whispercpp(data, tool, model):
     return {"tool": tool, "model": model, "kind": "asr", "segments": segments}
 
 
+def from_whisperkit(data, tool, model):
+    # whisperkit-cli --report JSON: {segments:[{start,end,text,words:[{word,start,end,probability?}]}], text, ...}
+    # Segment text carries special tokens (<|startoftranscript|>...) and a
+    # leading '- ' list marker — strip both. Speaker appears only when
+    # --diarization was used (key name varies: speaker/speakerId).
+    import re as _re
+    def clean(t):
+        t = _re.sub(r"<\|[^|]*\|>", "", str(t or ""))
+        return t.strip().lstrip("- ").strip()
+    segments = []
+    for seg in data.get("segments") or []:
+        words = []
+        for w in seg.get("words") or []:
+            if isinstance(w, dict):
+                words.append({"word": clean(w.get("word", w.get("text", ""))),
+                              "start": _f(w.get("start")), "end": _f(w.get("end")),
+                              "speaker": seg.get("speaker", seg.get("speakerId")),
+                              "score": _f(w.get("probability", w.get("score")))})
+        words = [w for w in words if w["word"]]
+        segments.append({"start": _f(seg.get("start")), "end": _f(seg.get("end")),
+                         "speaker": seg.get("speaker", seg.get("speakerId")),
+                         "text": clean(seg.get("text")) or " ".join(w["word"] for w in words),
+                         "words": words})
+    return {"tool": tool, "model": model, "kind": "asr", "segments": segments}
+
+
+def from_rttm(data, tool, model):
+    # whisperkit-cli diarize --rttm-path output, captured as _plain_text by run_one.
+    text = data.get("_plain_text", "") if isinstance(data, dict) else str(data)
+    segments = []
+    for line in str(text).splitlines():
+        parts = line.split()
+        if len(parts) >= 8 and parts[0] == "SPEAKER":
+            try:
+                start, dur = float(parts[3]), float(parts[4])
+            except ValueError:
+                continue
+            segments.append({"start": start, "end": round(start + dur, 3),
+                             "speaker": parts[7], "text": "", "words": []})
+    segments.sort(key=lambda s: s["start"])
+    return {"tool": tool, "model": model, "kind": "diarization",
+            "speakers_detected": len({s['speaker'] for s in segments}), "segments": segments}
+
+
 def from_hex(data, tool, model):
     # hex transcribe --json: exact shape to be confirmed from first sample;
     # defensively handle {text}, {segments/transcript: [...]}, and plain text
@@ -240,6 +284,11 @@ NORMALIZERS = {
     "whispermlx-large-v3-turbo": from_whispermlx,
     "whispermlx-large-v3-turbo-diarized": from_whispermlx,
     "mlx-whisper-large-v3-turbo": from_whispermlx,
+    "whisperkit-turbo-ane": from_whisperkit,
+    "whisperkit-turbo-cpuonly": from_whisperkit,
+    "whisperkit-turbo-diarized": from_whisperkit,
+    "whisperkit-diarize": from_rttm,
+    "apple-speech-analyzer-en": from_whispermlx,
     "whispercpp-large-v3-turbo-q5_0": from_whispercpp,
     "whispercpp-large-v3-turbo-q5_0-seg": from_whispercpp,
     "hex-parakeet-unified-en": from_hex,
@@ -266,6 +315,11 @@ MODELS = {
     "whispermlx-large-v3-turbo": "mlx-community/whisper-large-v3-turbo",
     "whispermlx-large-v3-turbo-diarized": "mlx-community/whisper-large-v3-turbo + pyannote/speaker-diarization-community-1",
     "mlx-whisper-large-v3-turbo": "mlx-community/whisper-large-v3-turbo (mlx-whisper plain, timestamp-token word times)",
+    "whisperkit-turbo-ane": "argmaxinc/whisperkit-coreml large-v3-v20240930_626MB (ANE default)",
+    "whisperkit-turbo-cpuonly": "argmaxinc/whisperkit-coreml large-v3-v20240930_626MB (cpuOnly A/B)",
+    "whisperkit-turbo-diarized": "argmaxinc/whisperkit-coreml large-v3-v20240930_626MB + SpeakerKit diarization",
+    "whisperkit-diarize": "argmaxinc/speakerkit-coreml (standalone diarize, RTTM)",
+    "apple-speech-analyzer-en": "Apple SpeechTranscriber en-US (SpeechAnalyzer, system asset)",
     "whispercpp-large-v3-turbo-q5_0": "ggml-large-v3-turbo-q5_0 (token mode -ml 1)",
     "whispercpp-large-v3-turbo-q5_0-seg": "ggml-large-v3-turbo-q5_0 (segment mode, no -ml)",
     "hex-parakeet-unified-en": "hex: parakeet-unified-en-0.6b (verify via hex model list)",

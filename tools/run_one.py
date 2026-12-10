@@ -110,6 +110,25 @@ def build_command(tool, audio, out_dir):
                "--output-dir", out_dir, "--output-format", "json",
                "--language", "en", "--word-timestamps", "True"]
         return cmd, os.path.join(out_dir, stem + ".json")
+    if tool in ("whisperkit-turbo-ane", "whisperkit-turbo-cpuonly", "whisperkit-turbo-diarized"):
+        cmd = ["whisperkit-cli", "transcribe", "--audio-path", audio,
+               "--model", "large-v3-v20240930_626MB", "--word-timestamps",
+               "--report", "--report-path", out_dir, "--language", "en"]
+        if tool == "whisperkit-turbo-cpuonly":
+            cmd += ["--audio-encoder-compute-units", "cpuOnly",
+                    "--text-decoder-compute-units", "cpuOnly"]
+        if tool == "whisperkit-turbo-diarized":
+            cmd += ["--diarization"]
+        return cmd, os.path.join(out_dir, stem + ".json")
+    if tool == "whisperkit-diarize":
+        out = os.path.join(out_dir, stem + ".rttm")
+        cmd = ["whisperkit-cli", "diarize", "--audio-path", audio, "--rttm-path", out]
+        return cmd, out
+    if tool == "apple-speech-analyzer-en":
+        binary = os.environ.get("APPLE_SA_BIN",
+                                os.path.join(REPO, "work", "apple-speech-analyzer", "transcribe"))
+        out = os.path.join(out_dir, stem + ".applesa.json")
+        return [binary, audio, "--lang", "en-US", "--out", out], out
     if tool == "insanely-fast-whisper-large-v3":
         out = os.path.join(out_dir, stem + ".insanely.json")
         cmd = ["insanely-fast-whisper", "--file-name", audio,
