@@ -180,6 +180,23 @@ over-splits badly at episode scale (31–52 speakers vs Senko’s sane 4–6)
 Senko full-episode voice separation stays weak-to-moderate
 (same-speaker 0.62–0.68 vs different 0.47–0.56).
 
+### Wave 10 — retry + Hex full Parakeet + synthetic grid complete
+
+Hex Qwen3 S01 full retry: **30.7% all-in** (best all-in on that episode;
+dialogue-only n/a, untimed). Hex Parakeet Unified full episodes:
+S03 **15.4%**, S02 28.1% all-in, S01 45.7% all-in (34–54 s each).
+
+Synthetic-srv grid finished (known script, 75 words):
+**Hex Qwen3-ASR 0.6B and 1.7B both scored 0.0% WER (perfect)**
+(26 s / 116 s). Others: Hex Whisper-turbo / Parakeet-v3 / Fluid 2.7%,
+Granite 4.0%, SenseVoice / Orukeet / Ultra / Underdog 5.3%,
+Nemotron 9.3%. Combined with Wave 7 (Whisper turbo + whisper.cpp-seg
+2.7%, Hex Parakeet Unified + Cohere 8.0%, Senko + sherpa-diarize both
+100% speaker accuracy), every tool in the matrix now has a synthetic
+score. Remaining gaps are deliberate: gated pyannote diarization
+(needs an HF token on the Mac mini) and the human ear-check that turns
+draft subtitle references into final ones (see `docs/RESUME.md`).
+
 Who-spoke-when *accuracy* is
 not scored yet on Bluey — none of these windows contains subtitle speaker
 labels, so only detected counts are reported. Fingerprint lesson:

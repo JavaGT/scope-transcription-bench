@@ -64,6 +64,17 @@ Written in plain words so any future session (human or agent) can pick up.
    character names — full-episode scan done in Stage D1d: 6/4/0 labels).
    Existing Senko + sherpa-diarize turns can then be graded with no reruns.
    Until then scores stay provisional.
+   Practical how-to: on the Server Mac mini clone
+   (`~/Development/scope-transcription-bench`), play
+   `work/bluey/season-XX/sXXeYY/clip-01.wav`, edit
+   `references/bluey/season-XX/sXXeYY/clip-01/reference.json`
+   (fix `text`, set `speaker` per segment e.g. BLUEY/BINGO/DAD/MUM,
+   set `checked_by`/`checked_on` and change `kind` method note to
+   hand-checked), commit + push. A follow-up stage then rescores every
+   committed transcript against the final references (no re-transcription
+   needed) and republishes the tables. Full-episode references
+   (`.../full/reference.json`) can be ear-checked the same way later,
+   or only sampled.
 3. **Fetch the staged Bluey files to the Admin MacBook** (owner sign-in
    path — exact options in Blockers; on-mini runs above are the working
    alternative). Files:
