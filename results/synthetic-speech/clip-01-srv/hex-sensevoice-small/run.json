@@ -1,0 +1,62 @@
+{
+  "tool": "hex-sensevoice-small",
+  "episode": "synthetic-speech/clip-01-srv",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "4bb16127b13ffca019748913def143236999ba8012f016dcd10f398a0f7aa38e",
+  "status": "done",
+  "started_at": "2026-12-10T15:59:13.420472+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        4.4,
+        4.67,
+        5.87
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 64.8,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "bash",
+    "-c",
+    "hex transcribe --model sense_voice_small --json work/synthetic-speech/clip-01/audio-16k.wav > /Users/server/Development/scope-transcription-bench/results/synthetic-speech/clip-01-srv/hex-sensevoice-small/audio-16k.hex.json"
+  ],
+  "finished_at": "2026-12-10T15:59:21.083622+00:00",
+  "elapsed_seconds": 7.63,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      4.50830078125,
+      4.67919921875,
+      5.859375
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 31145984,
+    "peak_rss_mb": 29.7,
+    "peak_memory_footprint_bytes": 1196344,
+    "peak_memory_footprint_mb": 1.1,
+    "time_l_real_seconds": 0.06
+  },
+  "raw_output": "results/synthetic-speech/clip-01-srv/hex-sensevoice-small/audio-16k.hex.json",
+  "log": "results/synthetic-speech/clip-01-srv/hex-sensevoice-small/run.log",
+  "normalized_output": "results/synthetic-speech/clip-01-srv/hex-sensevoice-small/transcript.normalized.json",
+  "segments": 1
+}
