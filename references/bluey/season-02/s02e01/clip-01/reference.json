@@ -1,0 +1,224 @@
+{
+  "episode": "bluey/season-02/s02e01/clip-01",
+  "kind": "bluey-subtitle-derived",
+  "method": "Built automatically from the plain English subtitle track (stream 3, subrip) of the episode: colour tags removed, parenthesised SDH sound descriptions removed, '*'/'seg 1' markers removed, leading '-' dialogue marks removed, 'NAME:' speaker labels kept as speaker fields where present. Window chosen as the most dialogue-dense 55 s after the intro (sung/chorus cue characters do not count toward density). Cue times are subtitle times rebased to the clip; word times are absent (null), not guessed. Sung cue segments are flagged sung=true and also scored dialogue-only (see score.py).",
+  "checked_by": "subtitle-derived draft 2026-12-10, ASR-cross-checked in scoring; HUMAN EAR-CHECK STILL PENDING (owner/listener must listen and correct before any accuracy claim is treated as final)",
+  "checked_on": "2026-12-10 (draft)",
+  "window_start_seconds_in_episode": 135.0,
+  "window_duration_seconds": 55,
+  "source_srt_file_name": "bluey-s02e01-stream3.srt",
+  "source_srt_sha256": "85afb6039acd267765780ae4e56e3c3a7869ae5c53e30f50a6112256aa21c0d9",
+  "source_wav_file_name": "bluey-s02e01.wav",
+  "source_wav_sha256": "91e303f5d248d68ed2280718336c0b7a4f4c16ee029d49c6da3a1d7c50ad16e9",
+  "subtitle_speakers_detected_in_cue_labels": [],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Are you gonna use your dance mode in here, Bingo?",
+      "words": []
+    },
+    {
+      "start": 0.68,
+      "end": 3.8,
+      "speaker": null,
+      "sung": false,
+      "text": "No, I wanna save it for somewhere special.",
+      "words": []
+    },
+    {
+      "start": 3.8,
+      "end": 6.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Plus, there's no music here.",
+      "words": []
+    },
+    {
+      "start": 6.08,
+      "end": 7.24,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh yeah.",
+      "words": []
+    },
+    {
+      "start": 7.24,
+      "end": 8.72,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, what a shame.",
+      "words": []
+    },
+    {
+      "start": 8.72,
+      "end": 10.48,
+      "speaker": null,
+      "sung": false,
+      "text": "Next please.",
+      "words": []
+    },
+    {
+      "start": 10.48,
+      "end": 11.68,
+      "speaker": null,
+      "sung": false,
+      "text": "How can I help?",
+      "words": []
+    },
+    {
+      "start": 11.68,
+      "end": 13.68,
+      "speaker": null,
+      "sung": false,
+      "text": "I just need to change the address on this.",
+      "words": []
+    },
+    {
+      "start": 13.68,
+      "end": 16.48,
+      "speaker": null,
+      "sung": false,
+      "text": "OK, I'll need to see two forms of ID please.",
+      "words": []
+    },
+    {
+      "start": 16.48,
+      "end": 17.32,
+      "speaker": null,
+      "sung": false,
+      "text": "Two?",
+      "words": []
+    },
+    {
+      "start": 17.32,
+      "end": 19.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, hang on, let me have a look.",
+      "words": []
+    },
+    {
+      "start": 21.8,
+      "end": 23.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, music!",
+      "words": []
+    },
+    {
+      "start": 23.08,
+      "end": 26.88,
+      "speaker": null,
+      "sung": false,
+      "text": "Bingo, can I please use dance mode on your dad?",
+      "words": []
+    },
+    {
+      "start": 27.0,
+      "end": 28.68,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, well, it's just--",
+      "words": []
+    },
+    {
+      "start": 28.68,
+      "end": 29.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Pretty please!",
+      "words": []
+    },
+    {
+      "start": 31.08,
+      "end": 32.88,
+      "speaker": null,
+      "sung": false,
+      "text": "OK, yes.",
+      "words": []
+    },
+    {
+      "start": 32.88,
+      "end": 34.56,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, thank you, thank you, thank you.",
+      "words": []
+    },
+    {
+      "start": 34.56,
+      "end": 37.64,
+      "speaker": null,
+      "sung": false,
+      "text": "Well, I've got my gym card, it's sorta got my picture on it.",
+      "words": []
+    },
+    {
+      "start": 37.64,
+      "end": 40.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Uh, no, I can't use a gym card, mate.",
+      "words": []
+    },
+    {
+      "start": 40.92,
+      "end": 42.16,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, no!",
+      "words": []
+    },
+    {
+      "start": 42.16,
+      "end": 43.8,
+      "speaker": null,
+      "sung": false,
+      "text": "Dance mode!",
+      "words": []
+    },
+    {
+      "start": 46.12,
+      "end": 48.08,
+      "speaker": null,
+      "sung": false,
+      "text": "Er, are you OK?",
+      "words": []
+    },
+    {
+      "start": 48.08,
+      "end": 49.08,
+      "speaker": null,
+      "sung": false,
+      "text": "I'm fine, just ignore this.",
+      "words": []
+    },
+    {
+      "start": 49.08,
+      "end": 51.12,
+      "speaker": null,
+      "sung": false,
+      "text": "Now, what about my library card?",
+      "words": []
+    },
+    {
+      "start": 51.12,
+      "end": 54.2,
+      "speaker": null,
+      "sung": false,
+      "text": "Oh, I'm sorry, we can only accept...",
+      "words": []
+    },
+    {
+      "start": 54.32,
+      "end": 55,
+      "speaker": null,
+      "sung": false,
+      "text": "If you just stop dancing for a moment.",
+      "words": []
+    }
+  ]
+}
