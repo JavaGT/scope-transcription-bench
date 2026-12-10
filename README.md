@@ -240,6 +240,24 @@ repetition loop on S03 (78% WER, 207 heard words vs 104 on Mac mini —
 same model hashes, decoding instability), and the pyannote diarization
 probe failed with **401 gated** (token account hasn’t accepted the
 pyannote agreement — one owner click on its HF page unblocks it).
+
+### Wave 12 — Apple / Neural Engine tools (Admin M1, clips)
+
+Full research: `docs/RESEARCH-APPLE-ANE-2026-12-11.md`.
+
+| Tool (Admin) | S03E01 | S02E01 | S01E01 dialogue | Speed / resources |
+| --- | --- | --- | --- | --- |
+| Apple SpeechAnalyzer (SpeechTranscriber) | **12.8%** | 24.0% | 26.8% | ~1 s/clip, harness RSS 20 MB (system ANE service does the work) |
+| WhisperKit turbo (ANE) | 16.3% | 24.7% | 28.1% | 14–30 s, CPU 3–9 s, RSS ~200 MB |
+| WhisperKit turbo (CPU-only A/B) | 14.9% (34 s, CPU 69 s, RSS 3.3 GB) | 24.0% (30 s, CPU 64 s) | — | ANE is ~19× less CPU time, ~16× less RSS |
+| mlx-whisper (plain, GPU) | 11.4% | 19.2% | 40.2% | 13–25 s (Wave 11) |
+
+Diarization: WhisperKit standalone diarize defaults to 1 cluster here;
+forced `--num-speakers 3` scores S01 **70.8%** (beats Senko’s 62.5% there),
+S02 53.8%, S03 38.5%, synthetic 83.3% — in 0.6 s/clip. FluidAudio
+(ANE Parakeet + pyannote VBx + embedding export) and the Mac-mini
+WhisperKit/SpeechAnalyzer runs are the next stage. whisper.cpp CoreML
+is blocked on both CLT-only Macs (no `coremlc`).
 Full coverage audit: `docs/COVERAGE.md`. Every run’s wall time, CPU
 user/sys/total seconds, peak RSS, memory footprint, GPU utilization
 (where sampled) and accuracy scores, for both machines, are tabulated

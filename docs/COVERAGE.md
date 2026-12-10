@@ -36,6 +36,11 @@ Admin runs are labelled too. “Clips” = 3 hand-checked Bluey clip-01s
 | Handy app itself | absent | installed 0.10.3, **no file CLI exists** (models benched via equivalents) |
 | Senko diarization+embeddings | clips + full + synthetic ✔ | synthetic ✔ (100%), **Bluey clips ✔ all 3 (62.5/57.7/65.4% — identical to Mac mini)** |
 | sherpa-diarize | clips + full + synthetic ✔ | not run (26 MB models in venv already present — trivial add if wanted) |
+| WhisperKit turbo (ANE + cpuOnly A/B) | queued Stage E2 (preinstalled) | **clips ✔** (ANE: 16.3/24.7/28.1% dialogue; cpuOnly A/B done; RSS 197 MB ANE vs 3.3 GB CPU) |
+| WhisperKit diarize (standalone) | queued Stage E2 | **clips ✔** default=1 cluster (42.3% S03); forced-3: 70.8/53.8/38.5%, synthetic 83.3% |
+| Apple SpeechAnalyzer | queued Stage E2 (asset already present) | **clips + synthetic ✔** (~1 s/clip, WER 12.8–26.8%, CPU/RSS = harness only, system ANE service) |
+| FluidAudio (ANE Parakeet + diarization) | queued Stage E2 (SwiftPM build) | not built (SwiftPM build queued after Mac mini stage) |
+| whisper.cpp CoreML encoder | blocked: no `coremlc` (Xcode) either Mac | blocked: same |
 | pyannote diarization | blocked (gated/token) | probe queued (below) |
 | DiariZen / Sortformer / NeMo | skipped: NC weights / GPU-class installs (recorded in RESEARCH) | skipped |
 | Vosk | skipped: no macOS wheel | skipped |
