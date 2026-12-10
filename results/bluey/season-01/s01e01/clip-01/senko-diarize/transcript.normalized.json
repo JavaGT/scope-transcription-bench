@@ -1,0 +1,106 @@
+{
+  "tool": "senko-diarize",
+  "model": "senko (CAM++, per-turn embeddings)",
+  "kind": "diarization",
+  "speakers_detected": 3,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.849999999999998,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 12.849999999999998,
+      "end": 16.463125,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 16.6825,
+      "end": 18.758125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 19.045,
+      "end": 21.85625,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 22.32875,
+      "end": 24.578750000000003,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 24.578750000000003,
+      "end": 33.041250000000005,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 33.041250000000005,
+      "end": 34.84125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 34.84125,
+      "end": 37.84125000000002,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 37.84125000000002,
+      "end": 41.8225,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 43.07125,
+      "end": 45.214375000000004,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 45.43375,
+      "end": 48.2190625,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 48.2190625,
+      "end": 49.466875,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 51.164375,
+      "end": 52.214375000000004,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 52.214375000000004,
+      "end": 54.995,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    }
+  ]
+}
