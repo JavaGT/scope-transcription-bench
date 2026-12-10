@@ -1,0 +1,69 @@
+{
+  "tool": "sherpa-diarize",
+  "episode": "synthetic-speech/clip-01-srv",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "4bb16127b13ffca019748913def143236999ba8012f016dcd10f398a0f7aa38e",
+  "status": "done",
+  "started_at": "2026-12-10T14:59:11.434586+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        3.78,
+        5.2,
+        6.51
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 60.1,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/server/Development/bench-venv-sherpa/bin/python",
+    "/Users/server/Development/scope-transcription-bench/tools/sherpa_diarize.py",
+    "--seg-model",
+    "/Users/server/Development/scope-transcription-bench/work/models/sherpa-diarize/model.int8.onnx",
+    "--emb-model",
+    "/Users/server/Development/scope-transcription-bench/work/models/sherpa-diarize/wespeaker_en_voxceleb_resnet34_LM.onnx",
+    "--audio",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "--out",
+    "/Users/server/Development/scope-transcription-bench/results/synthetic-speech/clip-01-srv/sherpa-diarize/audio-16k.sherpa-diarize.json"
+  ],
+  "finished_at": "2026-12-10T14:59:18.109672+00:00",
+  "elapsed_seconds": 6.63,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      3.97705078125,
+      5.1923828125,
+      6.49365234375
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 195067904,
+    "peak_rss_mb": 186.0,
+    "peak_memory_footprint_bytes": 167182984,
+    "peak_memory_footprint_mb": 159.4,
+    "time_l_real_seconds": 23.09
+  },
+  "raw_output": "results/synthetic-speech/clip-01-srv/sherpa-diarize/audio-16k.sherpa-diarize.json",
+  "log": "results/synthetic-speech/clip-01-srv/sherpa-diarize/run.log",
+  "normalized_output": "results/synthetic-speech/clip-01-srv/sherpa-diarize/transcript.normalized.json",
+  "segments": 6
+}

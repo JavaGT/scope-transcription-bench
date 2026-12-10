@@ -1,0 +1,50 @@
+{
+  "tool": "sherpa-diarize",
+  "model": "csukuangfj/sherpa-onnx-pyannote-segmentation-3-0 model.int8.onnx + wespeaker_en_voxceleb_resnet34_LM.onnx (FastClustering num_clusters=-1 threshold=0.5)",
+  "kind": "diarization",
+  "speakers_detected": 2,
+  "segments": [
+    {
+      "start": 0.03096874989569187,
+      "end": 4.502843856811523,
+      "speaker": "1",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 4.874094009399414,
+      "end": 9.143468856811523,
+      "speaker": "0",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 9.514719009399414,
+      "end": 13.007843971252441,
+      "speaker": "1",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 13.429718971252441,
+      "end": 16.973468780517578,
+      "speaker": "0",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 17.260343551635742,
+      "end": 21.04034423828125,
+      "speaker": "1",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 21.529720306396484,
+      "end": 24.111595153808594,
+      "speaker": "0",
+      "text": "",
+      "words": []
+    }
+  ]
+}
