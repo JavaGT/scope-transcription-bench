@@ -1,0 +1,1899 @@
+{
+  "text" : "- Hey, piano! - Ah, ladies and gentlemen, I'm terribly sorry. I seem to be having a little bit of trouble with my piano. - Dad, I want to be the piano. - No, it's still my turn. Taking turns can be difficult. Dad, you've had this many turns! You can be the bum-bum goes. - - - - - I like her. - - This episode of Bloomy is called... \"The Magic Goal-a-Phones.\" - - - What are the real bongos? - - Look! Look! - Huh? Oh no!",
+  "timings" : {
+    "decodingPredictions" : 23.52552604675293,
+    "encoderSpecializationTime" : 0,
+    "firstTokenTime" : 818638228.598101,
+    "decodingSampling" : 1.762378215789795,
+    "decodingFallback" : 20.328498125076294,
+    "inputAudioSeconds" : 55,
+    "encoderLoadTime" : 0.7936259508132935,
+    "tokenizerLoadTime" : 0.4169360399246216,
+    "totalDecodingWindows" : 3,
+    "totalKVUpdateRuns" : 1175,
+    "fullPipeline" : 22.632054924964905,
+    "totalEncodingRuns" : 3,
+    "totalDecodingFallbacks" : 4,
+    "decoderLoadTime" : 0.16276299953460693,
+    "decodingWordTimestamps" : 0.0691080093383789,
+    "prewarmLoadTime" : 0,
+    "audioProcessing" : 0.0006729364395141602,
+    "decodingFiltering" : 0.1152346134185791,
+    "decodingLoop" : 31.309450030326843,
+    "pipelineStart" : 818638225.984436,
+    "logmels" : 0.13342785835266113,
+    "decodingKvCaching" : 0.4141829013824463,
+    "decodingWindowing" : 0.06946909427642822,
+    "decodingNonPrediction" : 2.4646530151367188,
+    "audioLoading" : 0.00653994083404541,
+    "totalLogmelRuns" : 3,
+    "totalDecodingLoops" : 1183,
+    "totalTimestampAlignmentRuns" : 3,
+    "decoderSpecializationTime" : 0,
+    "totalAudioProcessingRuns" : 3,
+    "decodingInit" : 0.011420965194702148,
+    "modelLoading" : 1.4077800512313843,
+    "encoding" : 5.10542905330658
+  },
+  "language" : "en",
+  "segments" : [
+    {
+      "tokens" : [
+        50258,
+        50259,
+        50360,
+        50365,
+        359,
+        1911,
+        11,
+        9211,
+        0,
+        50465
+      ],
+      "id" : 0,
+      "start" : 0.08,
+      "text" : "<|startoftranscript|><|en|><|transcribe|><|0.00|> - Hey, piano!<|2.00|>",
+      "temperature" : 0,
+      "avgLogprob" : -0.3115793,
+      "end" : 1.52,
+      "compressionRatio" : 1.6666666,
+      "seek" : 0,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50258" : 0
+        },
+        {
+          "50259" : 0
+        },
+        {
+          "50360" : 0
+        },
+        {
+          "50365" : 0
+        },
+        {
+          "359" : -0.96119636
+        },
+        {
+          "1911" : -0.9922866
+        },
+        {
+          "11" : -0.2486828
+        },
+        {
+          "9211" : -0.13593762
+        },
+        {
+          "0" : -0.2727579
+        },
+        {
+          "50465" : -3.1562774
+        }
+      ],
+      "words" : [
+        {
+          "word" : " - Hey,",
+          "end" : 0.84,
+          "tokens" : [
+            359,
+            1911,
+            11
+          ],
+          "probability" : 0.37,
+          "start" : 0.08
+        },
+        {
+          "word" : " piano!",
+          "end" : 1.52,
+          "tokens" : [
+            9211,
+            0
+          ],
+          "probability" : 0.87,
+          "start" : 1.26
+        }
+      ]
+    },
+    {
+      "id" : 1,
+      "tokens" : [
+        50465,
+        359,
+        2438,
+        11,
+        9974,
+        293,
+        11669,
+        11,
+        286,
+        478,
+        22903,
+        2597,
+        13,
+        50615
+      ],
+      "start" : 2.16,
+      "text" : "<|2.00|> - Ah, ladies and gentlemen, I'm terribly sorry.<|5.00|>",
+      "temperature" : 0,
+      "avgLogprob" : -0.3115793,
+      "end" : 5.54,
+      "compressionRatio" : 1.6666666,
+      "seek" : 0,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50465" : -1.3233075
+        },
+        {
+          "359" : -0.3319941
+        },
+        {
+          "2438" : -0.9420273
+        },
+        {
+          "11" : -0.50481135
+        },
+        {
+          "9974" : -0.03899705
+        },
+        {
+          "293" : -0.0024615997
+        },
+        {
+          "11669" : -0.07681507
+        },
+        {
+          "11" : -0.16845572
+        },
+        {
+          "286" : -0.33134174
+        },
+        {
+          "478" : -0.00803381
+        },
+        {
+          "22903" : -0.007936116
+        },
+        {
+          "2597" : -0.010439457
+        },
+        {
+          "13" : -0.46211287
+        },
+        {
+          "50615" : -2.748881
+        }
+      ],
+      "words" : [
+        {
+          "word" : " - Ah,",
+          "end" : 2.52,
+          "tokens" : [
+            359,
+            2438,
+            11
+          ],
+          "probability" : 0.39,
+          "start" : 2.16
+        },
+        {
+          "word" : " ladies",
+          "end" : 3.36,
+          "tokens" : [
+            9974
+          ],
+          "probability" : 0.96,
+          "start" : 2.58
+        },
+        {
+          "word" : " and",
+          "end" : 3.66,
+          "tokens" : [
+            293
+          ],
+          "probability" : 1,
+          "start" : 3.36
+        },
+        {
+          "word" : " gentlemen,",
+          "end" : 4.2,
+          "tokens" : [
+            11669,
+            11
+          ],
+          "probability" : 0.93,
+          "start" : 3.66
+        },
+        {
+          "word" : " I'm",
+          "end" : 4.56,
+          "tokens" : [
+            286,
+            478
+          ],
+          "probability" : 0.84,
+          "start" : 4.38
+        },
+        {
+          "word" : " terribly",
+          "end" : 5.08,
+          "tokens" : [
+            22903
+          ],
+          "probability" : 0.99,
+          "start" : 4.56
+        },
+        {
+          "word" : " sorry.",
+          "end" : 5.54,
+          "tokens" : [
+            2597,
+            13
+          ],
+          "probability" : 0.99,
+          "start" : 5.08
+        }
+      ]
+    },
+    {
+      "id" : 2,
+      "tokens" : [
+        50615,
+        286,
+        1643,
+        281,
+        312,
+        1419,
+        257,
+        707,
+        857,
+        295,
+        5253,
+        365,
+        452,
+        9211,
+        13,
+        50815
+      ],
+      "start" : 5.61,
+      "text" : "<|5.00|> I seem to be having a little bit of trouble with my piano.<|9.00|>",
+      "temperature" : 0,
+      "avgLogprob" : -0.3115793,
+      "end" : 8.74,
+      "compressionRatio" : 1.6666666,
+      "seek" : 0,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50615" : -0.4110819
+        },
+        {
+          "286" : -0.048636153
+        },
+        {
+          "1643" : -0.022293529
+        },
+        {
+          "281" : -0.0020390064
+        },
+        {
+          "312" : -0.009240934
+        },
+        {
+          "1419" : -0.0038278555
+        },
+        {
+          "257" : -0.028548127
+        },
+        {
+          "707" : -0.021444269
+        },
+        {
+          "857" : -0.012747247
+        },
+        {
+          "295" : -0.07435375
+        },
+        {
+          "5253" : -0.004834278
+        },
+        {
+          "365" : -0.5821752
+        },
+        {
+          "452" : -0.014921394
+        },
+        {
+          "9211" : -0.010969563
+        },
+        {
+          "13" : -0.122729234
+        },
+        {
+          "50815" : -1.2723906
+        }
+      ],
+      "words" : [
+        {
+          "tokens" : [
+            286
+          ],
+          "word" : " I",
+          "start" : 5.61,
+          "probability" : 0.95,
+          "end" : 5.74
+        },
+        {
+          "tokens" : [
+            1643
+          ],
+          "word" : " seem",
+          "start" : 5.74,
+          "probability" : 0.98,
+          "end" : 6.12
+        },
+        {
+          "tokens" : [
+            281
+          ],
+          "word" : " to",
+          "start" : 6.12,
+          "probability" : 1,
+          "end" : 6.26
+        },
+        {
+          "tokens" : [
+            312
+          ],
+          "word" : " be",
+          "start" : 6.26,
+          "probability" : 0.99,
+          "end" : 6.38
+        },
+        {
+          "tokens" : [
+            1419
+          ],
+          "word" : " having",
+          "start" : 6.38,
+          "probability" : 1,
+          "end" : 6.56
+        },
+        {
+          "tokens" : [
+            257
+          ],
+          "word" : " a",
+          "start" : 6.56,
+          "probability" : 0.97,
+          "end" : 6.68
+        },
+        {
+          "tokens" : [
+            707
+          ],
+          "word" : " little",
+          "start" : 6.68,
+          "probability" : 0.98,
+          "end" : 6.92
+        },
+        {
+          "tokens" : [
+            857
+          ],
+          "word" : " bit",
+          "start" : 6.92,
+          "probability" : 0.99,
+          "end" : 7.2
+        },
+        {
+          "tokens" : [
+            295
+          ],
+          "word" : " of",
+          "start" : 7.2,
+          "probability" : 0.93,
+          "end" : 7.34
+        },
+        {
+          "tokens" : [
+            5253
+          ],
+          "word" : " trouble",
+          "start" : 7.34,
+          "probability" : 1,
+          "end" : 7.74
+        },
+        {
+          "tokens" : [
+            365
+          ],
+          "word" : " with",
+          "start" : 7.74,
+          "probability" : 0.56,
+          "end" : 7.88
+        },
+        {
+          "tokens" : [
+            452
+          ],
+          "word" : " my",
+          "start" : 7.88,
+          "probability" : 0.99,
+          "end" : 8.14
+        },
+        {
+          "tokens" : [
+            9211,
+            13
+          ],
+          "word" : " piano.",
+          "start" : 8.14,
+          "probability" : 0.99,
+          "end" : 8.74
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        50965,
+        359,
+        5639,
+        11,
+        286,
+        528,
+        281,
+        312,
+        264,
+        9211,
+        13,
+        51065
+      ],
+      "id" : 3,
+      "start" : 12.24,
+      "text" : "<|12.00|> - Dad, I want to be the piano.<|14.00|>",
+      "temperature" : 0,
+      "avgLogprob" : -0.3115793,
+      "end" : 14.4,
+      "compressionRatio" : 1.6666666,
+      "seek" : 0,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50965" : -1.6327623
+        },
+        {
+          "359" : -0.29383555
+        },
+        {
+          "5639" : -0.012150071
+        },
+        {
+          "11" : -0.48353788
+        },
+        {
+          "286" : -0.012292829
+        },
+        {
+          "528" : -0.0034996043
+        },
+        {
+          "281" : -0.0012120794
+        },
+        {
+          "312" : -0.01135845
+        },
+        {
+          "264" : -0.0022105551
+        },
+        {
+          "9211" : -0.0036306046
+        },
+        {
+          "13" : -0.017107677
+        },
+        {
+          "51065" : -1.6608512
+        }
+      ],
+      "words" : [
+        {
+          "tokens" : [
+            359,
+            5639,
+            11
+          ],
+          "word" : " - Dad,",
+          "start" : 12.24,
+          "probability" : 0.99,
+          "end" : 12.44
+        },
+        {
+          "tokens" : [
+            286
+          ],
+          "word" : " I",
+          "start" : 12.9,
+          "probability" : 0.99,
+          "end" : 13.12
+        },
+        {
+          "tokens" : [
+            528
+          ],
+          "word" : " want",
+          "start" : 13.12,
+          "probability" : 1,
+          "end" : 13.46
+        },
+        {
+          "tokens" : [
+            281
+          ],
+          "word" : " to",
+          "start" : 13.46,
+          "probability" : 1,
+          "end" : 13.56
+        },
+        {
+          "tokens" : [
+            312
+          ],
+          "word" : " be",
+          "start" : 13.56,
+          "probability" : 0.99,
+          "end" : 13.76
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "word" : " the",
+          "start" : 13.76,
+          "probability" : 1,
+          "end" : 13.92
+        },
+        {
+          "tokens" : [
+            9211,
+            13
+          ],
+          "word" : " piano.",
+          "start" : 13.92,
+          "probability" : 1,
+          "end" : 14.4
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        51065,
+        359,
+        883,
+        11,
+        309,
+        311,
+        920,
+        452,
+        1261,
+        13,
+        51190
+      ],
+      "id" : 4,
+      "start" : 14.7,
+      "text" : "<|14.00|> - No, it's still my turn.<|16.50|>",
+      "temperature" : 0,
+      "avgLogprob" : -0.3115793,
+      "end" : 16.3,
+      "compressionRatio" : 1.6666666,
+      "seek" : 0,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "51065" : -0.06403746
+        },
+        {
+          "359" : -0.04263079
+        },
+        {
+          "883" : -0.00207992
+        },
+        {
+          "11" : -0.044296164
+        },
+        {
+          "309" : -0.006114122
+        },
+        {
+          "311" : -0.0038313258
+        },
+        {
+          "920" : -0.0023075123
+        },
+        {
+          "452" : -0.0008338589
+        },
+        {
+          "1261" : -0.0009465524
+        },
+        {
+          "13" : -0.08864392
+        },
+        {
+          "51190" : -0.1839224
+        }
+      ],
+      "words" : [
+        {
+          "start" : 14.7,
+          "end" : 14.96,
+          "word" : " - No,",
+          "tokens" : [
+            359,
+            883,
+            11
+          ],
+          "probability" : 1
+        },
+        {
+          "start" : 15.12,
+          "end" : 15.34,
+          "word" : " it's",
+          "tokens" : [
+            309,
+            311
+          ],
+          "probability" : 1
+        },
+        {
+          "start" : 15.34,
+          "end" : 15.48,
+          "word" : " still",
+          "tokens" : [
+            920
+          ],
+          "probability" : 1
+        },
+        {
+          "start" : 15.48,
+          "end" : 15.8,
+          "word" : " my",
+          "tokens" : [
+            452
+          ],
+          "probability" : 1
+        },
+        {
+          "start" : 15.8,
+          "end" : 16.3,
+          "word" : " turn.",
+          "tokens" : [
+            1261,
+            13
+          ],
+          "probability" : 1
+        }
+      ]
+    },
+    {
+      "id" : 1,
+      "tokens" : [
+        50258,
+        50259,
+        50360,
+        50365,
+        17837,
+        4523,
+        393,
+        312,
+        2252,
+        13,
+        50492
+      ],
+      "start" : 16.58,
+      "text" : "<|startoftranscript|><|en|><|transcribe|><|0.00|> Taking turns can be difficult.<|2.54|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 18.48,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50258" : 0
+        },
+        {
+          "50259" : 0
+        },
+        {
+          "50360" : 0
+        },
+        {
+          "50365" : 0
+        },
+        {
+          "17837" : -0.74434185
+        },
+        {
+          "4523" : -0.003738648
+        },
+        {
+          "393" : -0.008421016
+        },
+        {
+          "312" : -0.0035613338
+        },
+        {
+          "2252" : -0.0025594775
+        },
+        {
+          "13" : -0.3159188
+        },
+        {
+          "50492" : -3.0590382
+        }
+      ],
+      "words" : [
+        {
+          "start" : 16.58,
+          "end" : 16.98,
+          "word" : " Taking",
+          "tokens" : [
+            17837
+          ],
+          "probability" : 0.48
+        },
+        {
+          "start" : 16.98,
+          "end" : 17.42,
+          "word" : " turns",
+          "tokens" : [
+            4523
+          ],
+          "probability" : 1
+        },
+        {
+          "start" : 17.42,
+          "end" : 17.7,
+          "word" : " can",
+          "tokens" : [
+            393
+          ],
+          "probability" : 0.99
+        },
+        {
+          "start" : 17.7,
+          "end" : 18,
+          "word" : " be",
+          "tokens" : [
+            312
+          ],
+          "probability" : 1
+        },
+        {
+          "start" : 18,
+          "end" : 18.48,
+          "word" : " difficult.",
+          "tokens" : [
+            2252,
+            13
+          ],
+          "probability" : 1
+        }
+      ]
+    },
+    {
+      "id" : 2,
+      "tokens" : [
+        50492,
+        5639,
+        11,
+        291,
+        600,
+        632,
+        341,
+        867,
+        4523,
+        0,
+        50650
+      ],
+      "start" : 19.2,
+      "text" : "<|2.54|> Dad, you've had this many turns!<|5.70|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 21.7,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50492" : -0.4073701
+        },
+        {
+          "5639" : -0.12306724
+        },
+        {
+          "11" : -0.25741524
+        },
+        {
+          "291" : -1.0100497
+        },
+        {
+          "600" : -0.16785419
+        },
+        {
+          "632" : -0.004957307
+        },
+        {
+          "341" : -0.021680392
+        },
+        {
+          "867" : -0.0039632074
+        },
+        {
+          "4523" : -0.14325972
+        },
+        {
+          "0" : -1.3096645
+        },
+        {
+          "50650" : -2.6002312
+        }
+      ],
+      "words" : [
+        {
+          "end" : 19.619999,
+          "tokens" : [
+            5639,
+            11
+          ],
+          "probability" : 0.88,
+          "word" : " Dad,",
+          "start" : 19.2
+        },
+        {
+          "end" : 20.3,
+          "tokens" : [
+            291,
+            600
+          ],
+          "probability" : 0.55,
+          "word" : " you've",
+          "start" : 19.86
+        },
+        {
+          "end" : 20.46,
+          "tokens" : [
+            632
+          ],
+          "probability" : 1,
+          "word" : " had",
+          "start" : 20.3
+        },
+        {
+          "end" : 20.86,
+          "tokens" : [
+            341
+          ],
+          "probability" : 0.98,
+          "word" : " this",
+          "start" : 20.46
+        },
+        {
+          "end" : 21.2,
+          "tokens" : [
+            867
+          ],
+          "probability" : 1,
+          "word" : " many",
+          "start" : 20.86
+        },
+        {
+          "end" : 21.7,
+          "tokens" : [
+            4523,
+            0
+          ],
+          "probability" : 0.87,
+          "word" : " turns!",
+          "start" : 21.2
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        50650,
+        509,
+        393,
+        312,
+        264,
+        13309,
+        12,
+        5559,
+        1709,
+        13,
+        50749
+      ],
+      "id" : 3,
+      "start" : 22.28,
+      "text" : "<|5.70|> You can be the bum-bum goes.<|7.68|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 23.96,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50650" : -0.052308794
+        },
+        {
+          "509" : -0.019669611
+        },
+        {
+          "393" : -0.0045477287
+        },
+        {
+          "312" : -0.002785147
+        },
+        {
+          "264" : -0.010571792
+        },
+        {
+          "13309" : -2.226284
+        },
+        {
+          "12" : -0.09386974
+        },
+        {
+          "5559" : -1.8296883
+        },
+        {
+          "1709" : -4.134754
+        },
+        {
+          "13" : -0.6009592
+        },
+        {
+          "50749" : -2.6997187
+        }
+      ],
+      "words" : [
+        {
+          "end" : 22.54,
+          "tokens" : [
+            509
+          ],
+          "probability" : 0.98,
+          "word" : " You",
+          "start" : 22.28
+        },
+        {
+          "end" : 22.7,
+          "tokens" : [
+            393
+          ],
+          "probability" : 1,
+          "word" : " can",
+          "start" : 22.54
+        },
+        {
+          "end" : 22.84,
+          "tokens" : [
+            312
+          ],
+          "probability" : 1,
+          "word" : " be",
+          "start" : 22.7
+        },
+        {
+          "end" : 22.92,
+          "tokens" : [
+            264
+          ],
+          "probability" : 0.99,
+          "word" : " the",
+          "start" : 22.84
+        },
+        {
+          "end" : 23.22,
+          "tokens" : [
+            13309
+          ],
+          "probability" : 0.11,
+          "word" : " bum",
+          "start" : 22.92
+        },
+        {
+          "end" : 23.48,
+          "tokens" : [
+            12,
+            5559
+          ],
+          "probability" : 0.38,
+          "word" : "-bum",
+          "start" : 23.22
+        },
+        {
+          "end" : 23.96,
+          "tokens" : [
+            1709,
+            13
+          ],
+          "probability" : 0.02,
+          "word" : " goes.",
+          "start" : 23.48
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        50749,
+        359,
+        359,
+        50849
+      ],
+      "id" : 4,
+      "start" : 26.619999,
+      "text" : "<|7.68|> - -<|9.68|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 28.060001,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50749" : -0.4986743
+        },
+        {
+          "359" : -2.0158658
+        },
+        {
+          "359" : -0.28248814
+        },
+        {
+          "50849" : -3.7032607
+        }
+      ],
+      "words" : [
+        {
+          "tokens" : [
+            359
+          ],
+          "start" : 26.619999,
+          "word" : " -",
+          "end" : 27.34,
+          "probability" : 0.02
+        },
+        {
+          "start" : 27.34,
+          "word" : " -",
+          "probability" : 0.02,
+          "end" : 28.060001,
+          "tokens" : [
+            359
+          ]
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        50849,
+        359,
+        50951
+      ],
+      "id" : 5,
+      "start" : 32.559998,
+      "text" : "<|9.68|> -<|11.72|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 32.739998,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50849" : -0.49447367
+        },
+        {
+          "359" : -0.46435603
+        },
+        {
+          "50951" : -4.1337905
+        }
+      ],
+      "words" : [
+        {
+          "end" : 32.739998,
+          "probability" : 0.03,
+          "word" : " -",
+          "tokens" : [
+            359
+          ],
+          "start" : 32.559998
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        50951,
+        359,
+        359,
+        51199
+      ],
+      "id" : 6,
+      "start" : 32.739998,
+      "text" : "<|11.72|> - -<|16.68|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 34.28,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "50951" : -0.5073112
+        },
+        {
+          "359" : -0.19520102
+        },
+        {
+          "359" : -1.0941939
+        },
+        {
+          "51199" : -3.5774527
+        }
+      ],
+      "words" : [
+        {
+          "end" : 34.02,
+          "probability" : 0.03,
+          "word" : " I",
+          "tokens" : [
+            286
+          ],
+          "start" : 32.739998
+        },
+        {
+          "end" : 34.28,
+          "probability" : 0.07,
+          "word" : " like",
+          "tokens" : [
+            411
+          ],
+          "start" : 34.02
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        51199,
+        286,
+        411,
+        720,
+        13,
+        51308
+      ],
+      "id" : 7,
+      "start" : 34.28,
+      "text" : "<|16.68|> I like her.<|18.86|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 38.14,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "51199" : -0.16288291
+        },
+        {
+          "286" : -3.3761437
+        },
+        {
+          "411" : -2.6811323
+        },
+        {
+          "720" : -4.1133847
+        },
+        {
+          "13" : -3.7853715
+        },
+        {
+          "51308" : -3.1106074
+        }
+      ],
+      "words" : [
+        {
+          "end" : 34.64,
+          "probability" : 0.02,
+          "word" : " her.",
+          "tokens" : [
+            720,
+            13
+          ],
+          "start" : 34.28
+        },
+        {
+          "end" : 37.86,
+          "probability" : 0.06,
+          "word" : " -",
+          "tokens" : [
+            359
+          ],
+          "start" : 36.22
+        },
+        {
+          "end" : 38.14,
+          "probability" : 0.84,
+          "word" : " This",
+          "tokens" : [
+            639
+          ],
+          "start" : 37.86
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        51308,
+        359,
+        359,
+        51436
+      ],
+      "id" : 8,
+      "start" : 38.14,
+      "text" : "<|18.86|> - -<|21.42|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 38.82,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "51308" : -0.17611444
+        },
+        {
+          "359" : -0.12400522
+        },
+        {
+          "359" : -0.5907199
+        },
+        {
+          "51436" : -2.760998
+        }
+      ],
+      "words" : [
+        {
+          "end" : 38.52,
+          "probability" : 0.99,
+          "word" : " episode",
+          "tokens" : [
+            3500
+          ],
+          "start" : 38.14
+        },
+        {
+          "end" : 38.82,
+          "probability" : 0.98,
+          "word" : " of",
+          "tokens" : [
+            295
+          ],
+          "start" : 38.52
+        }
+      ]
+    },
+    {
+      "tokens" : [
+        51436,
+        639,
+        3500,
+        295,
+        9865,
+        8488,
+        307,
+        1219,
+        485,
+        51545
+      ],
+      "id" : 9,
+      "start" : 38.82,
+      "text" : "<|21.42|> This episode of Bloomy is called...<|23.60|>",
+      "temperature" : 1,
+      "avgLogprob" : -0.9755155,
+      "end" : 40.48,
+      "compressionRatio" : 1.5539569,
+      "seek" : 264000,
+      "noSpeechProb" : 0,
+      "tokenLogProbs" : [
+        {
+          "51436" : -0.019355444
+        },
+        {
+          "639" : -0.17977466
+        },
+        {
+          "3500" : -0.009970014
+        },
+        {
+          "295" : -0.023096114
+        },
+        {
+          "9865" : -0.576775
+        },
+        {
+          "8488" : -0.5540214
+        },
+        {
+          "307" : -0.014767492
+        },
+        {
+          "1219" : -0.14982548
+        },
+        {
+          "485" : -2.1116085
+        },
+        {
+          "51545" : -2.4969716
+        }
+      ],
+      "words" : [
+        {
+          "end" : 39.1,
+          "probability" : 0.57,
+          "word" : " Bloomy",
+          "tokens" : [
+            9865,
+            8488
+          ],
+          "start" : 38.82
+        },
+        {
+          "end" : 39.239998,
+          "probability" : 0.99,
+          "word" : " is",
+          "tokens" : [
+            307
+          ],
+          "start" : 39.1
+        },
+        {
+          "probability" : 0.32,
+          "word" : " called...",
+          "start" : 39.239998,
+          "tokens" : [
+            1219,
+            485
+          ],
+          "end" : 40.22
+        },
+        {
+          "probability" : 0.46,
+          "word" : " \"The",
+          "start" : 40.22,
+          "tokens" : [
+            503,
+            2278
+          ],
+          "end" : 40.239998
+        },
+        {
+          "probability" : 0.96,
+          "word" : " Magic",
+          "start" : 40.239998,
+          "tokens" : [
+            16154
+          ],
+          "end" : 40.48
+        }
+      ]
+    },
+    {
+      "text" : "<|23.60|> \"The Magic Goal-a-Phones.\"<|25.80|>",
+      "avgLogprob" : -0.9755155,
+      "compressionRatio" : 1.5539569,
+      "id" : 10,
+      "start" : 40.48,
+      "end" : 42.3,
+      "tokenLogProbs" : [
+        {
+          "51545" : -0.026740871
+        },
+        {
+          "503" : -1.5156775
+        },
+        {
+          "2278" : -0.01783475
+        },
+        {
+          "16154" : -0.038206685
+        },
+        {
+          "1037" : -2.2473276
+        },
+        {
+          "304" : -1.7973666
+        },
+        {
+          "12" : -1.5427015
+        },
+        {
+          "64" : -0.6811489
+        },
+        {
+          "12" : -0.015771426
+        },
+        {
+          "24382" : -1.5074868
+        },
+        {
+          "2213" : -0.16003038
+        },
+        {
+          "889" : -0.6901808
+        },
+        {
+          "51655" : -0.0028860453
+        }
+      ],
+      "tokens" : [
+        51545,
+        503,
+        2278,
+        16154,
+        1037,
+        304,
+        12,
+        64,
+        12,
+        24382,
+        2213,
+        889,
+        51655
+      ],
+      "noSpeechProb" : 0,
+      "words" : [
+        {
+          "probability" : 0.13,
+          "word" : " Goal",
+          "start" : 40.48,
+          "tokens" : [
+            1037,
+            304
+          ],
+          "end" : 41.08
+        },
+        {
+          "probability" : 0.33,
+          "word" : "-a",
+          "start" : 41.08,
+          "tokens" : [
+            12,
+            64
+          ],
+          "end" : 41.1
+        },
+        {
+          "probability" : 0.55,
+          "word" : "-Phones.\"",
+          "start" : 41.1,
+          "tokens" : [
+            12,
+            24382,
+            2213,
+            889
+          ],
+          "end" : 42.3
+        }
+      ],
+      "temperature" : 1,
+      "seek" : 264000
+    },
+    {
+      "text" : "<|startoftranscript|><|en|><|transcribe|><|0.00|> -<|2.00|>",
+      "avgLogprob" : -0.46959227,
+      "compressionRatio" : 1.735849,
+      "id" : 2,
+      "start" : 43.16,
+      "end" : 43.219997,
+      "tokenLogProbs" : [
+        {
+          "50258" : 0
+        },
+        {
+          "50259" : 0
+        },
+        {
+          "50360" : 0
+        },
+        {
+          "50365" : 0
+        },
+        {
+          "359" : -1.7188137
+        },
+        {
+          "50465" : -3.1385243
+        }
+      ],
+      "tokens" : [
+        50258,
+        50259,
+        50360,
+        50365,
+        359,
+        50465
+      ],
+      "noSpeechProb" : 0,
+      "words" : [
+        {
+          "probability" : 0.04,
+          "word" : " -",
+          "start" : 43.16,
+          "tokens" : [
+            359
+          ],
+          "end" : 43.219997
+        }
+      ],
+      "temperature" : 0,
+      "seek" : 676800
+    },
+    {
+      "text" : "<|2.00|> -<|4.00|>",
+      "avgLogprob" : -0.46959227,
+      "compressionRatio" : 1.735849,
+      "id" : 3,
+      "start" : 45.3,
+      "end" : 46.1,
+      "tokenLogProbs" : [
+        {
+          "50465" : -2.4328957
+        },
+        {
+          "359" : -0.38611627
+        },
+        {
+          "50565" : -1.0046335
+        }
+      ],
+      "tokens" : [
+        50465,
+        359,
+        50565
+      ],
+      "noSpeechProb" : 0,
+      "words" : [
+        {
+          "probability" : 0.37,
+          "word" : " -",
+          "start" : 45.3,
+          "tokens" : [
+            359
+          ],
+          "end" : 46.1
+        }
+      ],
+      "temperature" : 0,
+      "seek" : 676800
+    },
+    {
+      "text" : "<|4.00|> - What are the real bongos?<|6.00|>",
+      "avgLogprob" : -0.46959227,
+      "compressionRatio" : 1.735849,
+      "id" : 4,
+      "start" : 46.1,
+      "end" : 48.239998,
+      "tokenLogProbs" : [
+        {
+          "50565" : -0.27685708
+        },
+        {
+          "359" : -0.1481466
+        },
+        {
+          "708" : -1.0431097
+        },
+        {
+          "366" : -0.014011092
+        },
+        {
+          "264" : -0.06497724
+        },
+        {
+          "957" : -0.03288982
+        },
+        {
+          "272" : -0.33111048
+        },
+        {
+          "556" : -0.020320687
+        },
+        {
+          "329" : -0.0002618775
+        },
+        {
+          "30" : -0.042892005
+        },
+        {
+          "50665" : -1.4657897
+        }
+      ],
+      "tokens" : [
+        50565,
+        359,
+        708,
+        366,
+        264,
+        957,
+        272,
+        556,
+        329,
+        30,
+        50665
+      ],
+      "noSpeechProb" : 0,
+      "words" : [
+        {
+          "word" : " - What",
+          "probability" : 0.35,
+          "end" : 46.559998,
+          "start" : 46.1,
+          "tokens" : [
+            359,
+            708
+          ]
+        },
+        {
+          "word" : " are",
+          "probability" : 0.99,
+          "end" : 46.7,
+          "start" : 46.559998,
+          "tokens" : [
+            366
+          ]
+        },
+        {
+          "word" : " the",
+          "probability" : 0.94,
+          "end" : 46.96,
+          "start" : 46.7,
+          "tokens" : [
+            264
+          ]
+        },
+        {
+          "word" : " real",
+          "probability" : 0.97,
+          "end" : 47.36,
+          "start" : 46.96,
+          "tokens" : [
+            957
+          ]
+        },
+        {
+          "word" : " bongos?",
+          "probability" : 0.89,
+          "end" : 48.239998,
+          "start" : 47.36,
+          "tokens" : [
+            272,
+            556,
+            329,
+            30
+          ]
+        }
+      ],
+      "temperature" : 0,
+      "seek" : 676800
+    },
+    {
+      "text" : "<|6.00|> -<|8.00|>",
+      "avgLogprob" : -0.46959227,
+      "compressionRatio" : 1.735849,
+      "id" : 5,
+      "start" : 49.079998,
+      "end" : 49.879997,
+      "tokenLogProbs" : [
+        {
+          "50665" : -0.8358302
+        },
+        {
+          "359" : -0.11835611
+        },
+        {
+          "50765" : -1.2325082
+        }
+      ],
+      "tokens" : [
+        50665,
+        359,
+        50765
+      ],
+      "noSpeechProb" : 0,
+      "words" : [
+        {
+          "word" : " -",
+          "probability" : 0.29,
+          "end" : 49.879997,
+          "start" : 49.079998,
+          "tokens" : [
+            359
+          ]
+        }
+      ],
+      "temperature" : 0,
+      "seek" : 676800
+    },
+    {
+      "text" : "<|8.00|> - Look! Look!<|10.00|>",
+      "avgLogprob" : -0.46959227,
+      "compressionRatio" : 1.735849,
+      "id" : 6,
+      "start" : 51.14,
+      "end" : 52.02,
+      "tokenLogProbs" : [
+        {
+          "50765" : -0.40944067
+        },
+        {
+          "359" : -0.11510247
+        },
+        {
+          "2053" : -0.6912734
+        },
+        {
+          "0" : -0.82298917
+        },
+        {
+          "2053" : -0.21019591
+        },
+        {
+          "0" : -0.03550961
+        },
+        {
+          "50865" : -0.21591547
+        }
+      ],
+      "tokens" : [
+        50765,
+        359,
+        2053,
+        0,
+        2053,
+        0,
+        50865
+      ],
+      "noSpeechProb" : 0,
+      "words" : [
+        {
+          "word" : " - Look!",
+          "probability" : 0.5,
+          "end" : 51.34,
+          "start" : 51.14,
+          "tokens" : [
+            359,
+            2053,
+            0
+          ]
+        },
+        {
+          "word" : " Look!",
+          "probability" : 0.81,
+          "end" : 52.02,
+          "start" : 51.579998,
+          "tokens" : [
+            2053,
+            0
+          ]
+        }
+      ],
+      "temperature" : 0,
+      "seek" : 676800
+    },
+    {
+      "text" : "<|10.00|> - Huh? Oh no!<|12.70|>",
+      "avgLogprob" : -0.46959227,
+      "compressionRatio" : 1.735849,
+      "id" : 7,
+      "start" : 52.559998,
+      "end" : 54,
+      "tokenLogProbs" : [
+        {
+          "50865" : -0.063317865
+        },
+        {
+          "359" : -0.01083326
+        },
+        {
+          "8063" : -0.22088706
+        },
+        {
+          "30" : -0.1517195
+        },
+        {
+          "876" : -0.11650812
+        },
+        {
+          "572" : -0.44201443
+        },
+        {
+          "0" : -0.19529203
+        },
+        {
+          "51000" : -0.30505258
+        }
+      ],
+      "tokens" : [
+        50865,
+        359,
+        8063,
+        30,
+        876,
+        572,
+        0,
+        51000
+      ],
+      "noSpeechProb" : 0,
+      "words" : [
+        {
+          "word" : " - Huh?",
+          "probability" : 0.8,
+          "end" : 52.9,
+          "start" : 52.559998,
+          "tokens" : [
+            359,
+            8063,
+            30
+          ]
+        },
+        {
+          "word" : " Oh",
+          "probability" : 0.89,
+          "end" : 53.739998,
+          "start" : 53.1,
+          "tokens" : [
+            876
+          ]
+        },
+        {
+          "word" : " no!",
+          "probability" : 0.64,
+          "end" : 54,
+          "start" : 53.739998,
+          "tokens" : [
+            572,
+            0
+          ]
+        }
+      ],
+      "temperature" : 0,
+      "seek" : 676800
+    }
+  ],
+  "seekTime" : null
+}
