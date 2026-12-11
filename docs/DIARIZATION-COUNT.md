@@ -69,3 +69,42 @@ scale (errors −2…+1 on clips), with post-hoc re-clustering at distance
 ≈0.40 as a possible small improvement for speaker *count* specifically.
 Nothing tested yet is reliable enough to trust blindly on an unknown
 cast — that is exactly what stages 1–3 above are for.
+
+## Sweep results 2026-12-11 (Admin MacBook, clips + synthetic)
+
+Sherpa FastClustering threshold (auto count, Admin clips; true 4/5/4/2):
+
+| Threshold | S01 n (acc) | S02 n (acc) | S03 n (acc) | Synthetic n (acc) | Full-episode counts (S01/S02/S03) |
+| --- | --- | --- | --- | --- | --- |
+| 0.5 (default) | 7 (.33) | 7 (.35) | 3 (.46) | 2 (1.00) | 36 / 52 / 31 |
+| 0.6 | 5 (.54) | 5 (.42) | 2 (.46) | 2 (1.00) | not run full |
+| 0.7 | 4 (.54) | 5 (.42) | 1 (.42) | 2 (1.00) | 15 / 29 / 14 |
+| 0.8 | 3 (.58) | 4 (.42) | 1 (.42) | 2 (1.00) | 11 / 17 / 11 |
+
+Higher thresholds fix clip counts (≤1 error on S01/S02 at 0.6–0.7) but
+S03 collapses to 1–2 and full episodes still over-split 11–29. No
+single threshold is safe for unknown casts.
+
+WhisperKit cluster-distance threshold (auto count, Admin clips):
+default 0.6 collapses S03 to 1; 0.2/0.3/0.45 still collapse S03 to 1
+(all acc .42 = majority luck), S01 splits to 3–4 (acc .71 at 0.2/0.45,
+.50 at 0.3), S02 splits to 2–3 (acc .42). Threshold tuning does not
+rescue its S03 segmentation.
+
+FluidAudio diarization (Admin, ANE): offline VBx auto-count collapses
+to 1 on S02/S03 (S01: 2, acc .63; synthetic exact 2, 100%); streaming
+auto-count finds 2–3 everywhere (acc .35–.63 clips, .83 synthetic);
+forced-3 offline splits sensibly (acc .58/.50/.38) but is forced, so
+out of scope for the unknown-count requirement. Its offline segment
+embeddings are per-speaker centroids repeated per segment
+(same-speaker cosine = 1.0 by construction) — not comparable to
+Senko’s per-turn vectors. Streaming embeddings are per-segment
+(same .43–.59).
+
+**Updated verdict:** Senko automatic remains the least-bad unknown-count
+method tested (clip count errors −2…+1, sane full counts, synthetic
+exact). Sherpa needs threshold ≥0.6 *and* still fails episode-scale
+counting; WhisperKit/FluidAudio auto modes collapse on the quiet
+bedroom clip. Any production use needs a count sanity guard
+(e.g. reject 1-speaker or >10-speaker results for multi-party audio)
+plus the ear-check labelled references this bench now has for clips.
