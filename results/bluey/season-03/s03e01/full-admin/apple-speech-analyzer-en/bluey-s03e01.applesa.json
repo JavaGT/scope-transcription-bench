@@ -1,0 +1,4848 @@
+{
+  "language" : "en-US",
+  "segments" : [
+    {
+      "end" : 12.72,
+      "start" : 6,
+      "text" : "Mom! Dad!",
+      "words" : [
+        {
+          "end" : 7.26,
+          "start" : 6,
+          "word" : "Mom!"
+        },
+        {
+          "end" : 12.66,
+          "start" : 7.26,
+          "word" : " Dad!"
+        }
+      ]
+    },
+    {
+      "end" : 18.18,
+      "start" : 16.14,
+      "text" : " Bingo!",
+      "words" : [
+        {
+          "end" : 18.12,
+          "start" : 16.14,
+          "word" : " Bingo!"
+        }
+      ]
+    },
+    {
+      "end" : 23.7,
+      "start" : 21.84,
+      "text" : " Ruby!",
+      "words" : [
+        {
+          "end" : 23.64,
+          "start" : 21.84,
+          "word" : " Ruby!"
+        }
+      ]
+    },
+    {
+      "end" : 27.54,
+      "start" : 26.7,
+      "text" : " That one can go.",
+      "words" : [
+        {
+          "end" : 27,
+          "start" : 26.7,
+          "word" : " That"
+        },
+        {
+          "end" : 27.12,
+          "start" : 27,
+          "word" : " one"
+        },
+        {
+          "end" : 27.24,
+          "start" : 27.12,
+          "word" : " can"
+        },
+        {
+          "end" : 27.42,
+          "start" : 27.24,
+          "word" : " go."
+        }
+      ]
+    },
+    {
+      "end" : 28.56,
+      "start" : 27.54,
+      "text" : " Yes, boss.",
+      "words" : [
+        {
+          "end" : 28.08,
+          "start" : 27.54,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 28.5,
+          "start" : 28.08,
+          "word" : " boss."
+        }
+      ]
+    },
+    {
+      "end" : 29.82,
+      "start" : 28.56,
+      "text" : " Thanks, babe.",
+      "words" : [
+        {
+          "end" : 29.46,
+          "start" : 28.56,
+          "word" : " Thanks,"
+        },
+        {
+          "end" : 29.7,
+          "start" : 29.46,
+          "word" : " babe."
+        }
+      ]
+    },
+    {
+      "end" : 35.82,
+      "start" : 33.9,
+      "text" : " Why are you crying?",
+      "words" : [
+        {
+          "end" : 35.16,
+          "start" : 33.9,
+          "word" : " Why"
+        },
+        {
+          "end" : 35.34,
+          "start" : 35.16,
+          "word" : " are"
+        },
+        {
+          "end" : 35.46,
+          "start" : 35.34,
+          "word" : " you"
+        },
+        {
+          "end" : 35.76,
+          "start" : 35.46,
+          "word" : " crying?"
+        }
+      ]
+    },
+    {
+      "end" : 39.06,
+      "start" : 35.82,
+      "text" : " Oh, it's just this room, sweetheart.",
+      "words" : [
+        {
+          "end" : 37.38,
+          "start" : 35.82,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 37.8,
+          "start" : 37.38,
+          "word" : " it's"
+        },
+        {
+          "end" : 37.92,
+          "start" : 37.8,
+          "word" : " just"
+        },
+        {
+          "end" : 38.16,
+          "start" : 37.92,
+          "word" : " this"
+        },
+        {
+          "end" : 38.58,
+          "start" : 38.16,
+          "word" : " room,"
+        },
+        {
+          "end" : 38.94,
+          "start" : 38.58,
+          "word" : " sweetheart."
+        }
+      ]
+    },
+    {
+      "end" : 41.28,
+      "start" : 39.06,
+      "text" : " How does a room make you cry?",
+      "words" : [
+        {
+          "end" : 40.02,
+          "start" : 39.06,
+          "word" : " How"
+        },
+        {
+          "end" : 40.14,
+          "start" : 40.02,
+          "word" : " does"
+        },
+        {
+          "end" : 40.32,
+          "start" : 40.14,
+          "word" : " a"
+        },
+        {
+          "end" : 40.44,
+          "start" : 40.32,
+          "word" : " room"
+        },
+        {
+          "end" : 40.74,
+          "start" : 40.44,
+          "word" : " make"
+        },
+        {
+          "end" : 40.92,
+          "start" : 40.74,
+          "word" : " you"
+        },
+        {
+          "end" : 41.16,
+          "start" : 40.92,
+          "word" : " cry?"
+        }
+      ]
+    },
+    {
+      "end" : 44.22,
+      "start" : 41.28,
+      "text" : " Well, I guess it's not the room.",
+      "words" : [
+        {
+          "end" : 42.6,
+          "start" : 41.28,
+          "word" : " Well,"
+        },
+        {
+          "end" : 43.02,
+          "start" : 42.6,
+          "word" : " I"
+        },
+        {
+          "end" : 43.14,
+          "start" : 43.02,
+          "word" : " guess"
+        },
+        {
+          "end" : 43.44,
+          "start" : 43.14,
+          "word" : " it's"
+        },
+        {
+          "end" : 43.5,
+          "start" : 43.44,
+          "word" : " not"
+        },
+        {
+          "end" : 43.68,
+          "start" : 43.5,
+          "word" : " the"
+        },
+        {
+          "end" : 44.1,
+          "start" : 43.68,
+          "word" : " room."
+        }
+      ]
+    },
+    {
+      "end" : 46.14,
+      "start" : 44.22,
+      "text" : " It's who's been in it?",
+      "words" : [
+        {
+          "end" : 45.24,
+          "start" : 44.22,
+          "word" : " It's"
+        },
+        {
+          "end" : 45.6,
+          "start" : 45.24,
+          "word" : " who's"
+        },
+        {
+          "end" : 45.66,
+          "start" : 45.6,
+          "word" : " been"
+        },
+        {
+          "end" : 45.78,
+          "start" : 45.66,
+          "word" : " in"
+        },
+        {
+          "end" : 46.02,
+          "start" : 45.78,
+          "word" : " it?"
+        }
+      ]
+    },
+    {
+      "end" : 47.22,
+      "start" : 46.14,
+      "text" : " Oh.",
+      "words" : [
+        {
+          "end" : 47.04,
+          "start" : 46.14,
+          "word" : " Oh."
+        }
+      ]
+    },
+    {
+      "end" : 49.02,
+      "start" : 47.22,
+      "text" : " This was your first bed?",
+      "words" : [
+        {
+          "end" : 47.88,
+          "start" : 47.22,
+          "word" : " This"
+        },
+        {
+          "end" : 48.12,
+          "start" : 47.88,
+          "word" : " was"
+        },
+        {
+          "end" : 48.3,
+          "start" : 48.12,
+          "word" : " your"
+        },
+        {
+          "end" : 48.48,
+          "start" : 48.3,
+          "word" : " first"
+        },
+        {
+          "end" : 48.96,
+          "start" : 48.48,
+          "word" : " bed?"
+        }
+      ]
+    },
+    {
+      "end" : 51.3,
+      "start" : 49.02,
+      "text" : " Yeah, then I moved into my room.",
+      "words" : [
+        {
+          "end" : 50.1,
+          "start" : 49.02,
+          "word" : " Yeah,"
+        },
+        {
+          "end" : 50.28,
+          "start" : 50.1,
+          "word" : " then"
+        },
+        {
+          "end" : 50.52,
+          "start" : 50.28,
+          "word" : " I"
+        },
+        {
+          "end" : 50.64,
+          "start" : 50.52,
+          "word" : " moved"
+        },
+        {
+          "end" : 50.82,
+          "start" : 50.64,
+          "word" : " into"
+        },
+        {
+          "end" : 51,
+          "start" : 50.82,
+          "word" : " my"
+        },
+        {
+          "end" : 51.24,
+          "start" : 51,
+          "word" : " room."
+        }
+      ]
+    },
+    {
+      "end" : 53.94,
+      "start" : 51.3,
+      "text" : " And then it was Bingo's first bed.",
+      "words" : [
+        {
+          "end" : 52.02,
+          "start" : 51.3,
+          "word" : " And"
+        },
+        {
+          "end" : 52.14,
+          "start" : 52.02,
+          "word" : " then"
+        },
+        {
+          "end" : 52.32,
+          "start" : 52.14,
+          "word" : " it"
+        },
+        {
+          "end" : 52.38,
+          "start" : 52.32,
+          "word" : " was"
+        },
+        {
+          "end" : 53.16,
+          "start" : 52.38,
+          "word" : " Bingo's"
+        },
+        {
+          "end" : 53.28,
+          "start" : 53.16,
+          "word" : " first"
+        },
+        {
+          "end" : 53.88,
+          "start" : 53.28,
+          "word" : " bed."
+        }
+      ]
+    },
+    {
+      "end" : 55.92,
+      "start" : 53.94,
+      "text" : " Then she moved into my room.",
+      "words" : [
+        {
+          "end" : 54.6,
+          "start" : 53.94,
+          "word" : " Then"
+        },
+        {
+          "end" : 54.84,
+          "start" : 54.6,
+          "word" : " she"
+        },
+        {
+          "end" : 55.08,
+          "start" : 54.84,
+          "word" : " moved"
+        },
+        {
+          "end" : 55.38,
+          "start" : 55.08,
+          "word" : " into"
+        },
+        {
+          "end" : 55.56,
+          "start" : 55.38,
+          "word" : " my"
+        },
+        {
+          "end" : 55.8,
+          "start" : 55.56,
+          "word" : " room."
+        }
+      ]
+    },
+    {
+      "end" : 58.44,
+      "start" : 55.92,
+      "text" : " And now it's no one's.",
+      "words" : [
+        {
+          "end" : 57.06,
+          "start" : 55.92,
+          "word" : " And"
+        },
+        {
+          "end" : 57.24,
+          "start" : 57.06,
+          "word" : " now"
+        },
+        {
+          "end" : 57.66,
+          "start" : 57.24,
+          "word" : " it's"
+        },
+        {
+          "end" : 57.78,
+          "start" : 57.66,
+          "word" : " no"
+        },
+        {
+          "end" : 58.2,
+          "start" : 57.78,
+          "word" : " one's."
+        }
+      ]
+    },
+    {
+      "end" : 62.16,
+      "start" : 59.1,
+      "text" : " All right, so we're dumping the cot.",
+      "words" : [
+        {
+          "end" : 60.36,
+          "start" : 59.1,
+          "word" : " All"
+        },
+        {
+          "end" : 60.6,
+          "start" : 60.36,
+          "word" : " right,"
+        },
+        {
+          "end" : 60.78,
+          "start" : 60.6,
+          "word" : " so"
+        },
+        {
+          "end" : 61.2,
+          "start" : 60.78,
+          "word" : " we're"
+        },
+        {
+          "end" : 61.62,
+          "start" : 61.2,
+          "word" : " dumping"
+        },
+        {
+          "end" : 61.74,
+          "start" : 61.62,
+          "word" : " the"
+        },
+        {
+          "end" : 62.04,
+          "start" : 61.74,
+          "word" : " cot."
+        }
+      ]
+    },
+    {
+      "end" : 63.12,
+      "start" : 62.16,
+      "text" : " Mm hmm.",
+      "words" : [
+        {
+          "end" : 62.46,
+          "start" : 62.16,
+          "word" : " Mm"
+        },
+        {
+          "end" : 63,
+          "start" : 62.46,
+          "word" : " hmm."
+        }
+      ]
+    },
+    {
+      "end" : 64.26,
+      "start" : 63.12,
+      "text" : " Okay, okay.",
+      "words" : [
+        {
+          "end" : 63.72,
+          "start" : 63.12,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 64.14,
+          "start" : 63.72,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 66.54,
+      "start" : 64.26,
+      "text" : " Okay, you see it.",
+      "words" : [
+        {
+          "end" : 65.58,
+          "start" : 64.26,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 65.76,
+          "start" : 65.58,
+          "word" : " you"
+        },
+        {
+          "end" : 65.88,
+          "start" : 65.76,
+          "word" : " see"
+        },
+        {
+          "end" : 66.24,
+          "start" : 65.88,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 68.88,
+      "start" : 66.54,
+      "text" : " Mum, what's this room going to be now?",
+      "words" : [
+        {
+          "end" : 66.96,
+          "start" : 66.54,
+          "word" : " Mum,"
+        },
+        {
+          "end" : 67.38,
+          "start" : 66.96,
+          "word" : " what's"
+        },
+        {
+          "end" : 67.5,
+          "start" : 67.38,
+          "word" : " this"
+        },
+        {
+          "end" : 67.74,
+          "start" : 67.5,
+          "word" : " room"
+        },
+        {
+          "end" : 68.04,
+          "start" : 67.74,
+          "word" : " going"
+        },
+        {
+          "end" : 68.22,
+          "start" : 68.04,
+          "word" : " to"
+        },
+        {
+          "end" : 68.34,
+          "start" : 68.22,
+          "word" : " be"
+        },
+        {
+          "end" : 68.76,
+          "start" : 68.34,
+          "word" : " now?"
+        }
+      ]
+    },
+    {
+      "end" : 70.56,
+      "start" : 68.88,
+      "text" : " It'll just be a spare room.",
+      "words" : [
+        {
+          "end" : 69.78,
+          "start" : 68.88,
+          "word" : " It'll"
+        },
+        {
+          "end" : 69.9,
+          "start" : 69.78,
+          "word" : " just"
+        },
+        {
+          "end" : 70.02,
+          "start" : 69.9,
+          "word" : " be"
+        },
+        {
+          "end" : 70.14,
+          "start" : 70.02,
+          "word" : " a"
+        },
+        {
+          "end" : 70.32,
+          "start" : 70.14,
+          "word" : " spare"
+        },
+        {
+          "end" : 70.5,
+          "start" : 70.32,
+          "word" : " room."
+        }
+      ]
+    },
+    {
+      "end" : 73.08,
+      "start" : 70.56,
+      "text" : " Can it be my bedroom?",
+      "words" : [
+        {
+          "end" : 71.46,
+          "start" : 70.56,
+          "word" : " Can"
+        },
+        {
+          "end" : 71.64,
+          "start" : 71.46,
+          "word" : " it"
+        },
+        {
+          "end" : 71.82,
+          "start" : 71.64,
+          "word" : " be"
+        },
+        {
+          "end" : 72.12,
+          "start" : 71.82,
+          "word" : " my"
+        },
+        {
+          "end" : 73.02,
+          "start" : 72.12,
+          "word" : " bedroom?"
+        }
+      ]
+    },
+    {
+      "end" : 73.62,
+      "start" : 73.08,
+      "text" : " What?",
+      "words" : [
+        {
+          "end" : 73.56,
+          "start" : 73.08,
+          "word" : " What?"
+        }
+      ]
+    },
+    {
+      "end" : 75.18,
+      "start" : 73.62,
+      "text" : " You two want to change bedrooms?",
+      "words" : [
+        {
+          "end" : 74.16,
+          "start" : 73.62,
+          "word" : " You"
+        },
+        {
+          "end" : 74.28,
+          "start" : 74.16,
+          "word" : " two"
+        },
+        {
+          "end" : 74.46,
+          "start" : 74.28,
+          "word" : " want"
+        },
+        {
+          "end" : 74.58,
+          "start" : 74.46,
+          "word" : " to"
+        },
+        {
+          "end" : 74.64,
+          "start" : 74.58,
+          "word" : " change"
+        },
+        {
+          "end" : 75.12,
+          "start" : 74.64,
+          "word" : " bedrooms?"
+        }
+      ]
+    },
+    {
+      "end" : 76.44,
+      "start" : 75.18,
+      "text" : " No, no, just me.",
+      "words" : [
+        {
+          "end" : 75.78,
+          "start" : 75.18,
+          "word" : " No,"
+        },
+        {
+          "end" : 76.02,
+          "start" : 75.78,
+          "word" : " no,"
+        },
+        {
+          "end" : 76.14,
+          "start" : 76.02,
+          "word" : " just"
+        },
+        {
+          "end" : 76.32,
+          "start" : 76.14,
+          "word" : " me."
+        }
+      ]
+    },
+    {
+      "end" : 80.7,
+      "start" : 76.44,
+      "text" : " I'll move into this room, and bingo will stay in that room.",
+      "words" : [
+        {
+          "end" : 77.46,
+          "start" : 76.44,
+          "word" : " I'll"
+        },
+        {
+          "end" : 77.58,
+          "start" : 77.46,
+          "word" : " move"
+        },
+        {
+          "end" : 77.76,
+          "start" : 77.58,
+          "word" : " into"
+        },
+        {
+          "end" : 77.94,
+          "start" : 77.76,
+          "word" : " this"
+        },
+        {
+          "end" : 78.24,
+          "start" : 77.94,
+          "word" : " room,"
+        },
+        {
+          "end" : 79.02,
+          "start" : 78.24,
+          "word" : " and"
+        },
+        {
+          "end" : 79.5,
+          "start" : 79.02,
+          "word" : " bingo"
+        },
+        {
+          "end" : 79.74,
+          "start" : 79.5,
+          "word" : " will"
+        },
+        {
+          "end" : 79.92,
+          "start" : 79.74,
+          "word" : " stay"
+        },
+        {
+          "end" : 80.04,
+          "start" : 79.92,
+          "word" : " in"
+        },
+        {
+          "end" : 80.22,
+          "start" : 80.04,
+          "word" : " that"
+        },
+        {
+          "end" : 80.58,
+          "start" : 80.22,
+          "word" : " room."
+        }
+      ]
+    },
+    {
+      "end" : 82.92,
+      "start" : 80.7,
+      "text" : " Then we'll each have our own bedroom.",
+      "words" : [
+        {
+          "end" : 81.3,
+          "start" : 80.7,
+          "word" : " Then"
+        },
+        {
+          "end" : 81.66,
+          "start" : 81.3,
+          "word" : " we'll"
+        },
+        {
+          "end" : 81.78,
+          "start" : 81.66,
+          "word" : " each"
+        },
+        {
+          "end" : 82.08,
+          "start" : 81.78,
+          "word" : " have"
+        },
+        {
+          "end" : 82.2,
+          "start" : 82.08,
+          "word" : " our"
+        },
+        {
+          "end" : 82.38,
+          "start" : 82.2,
+          "word" : " own"
+        },
+        {
+          "end" : 82.86,
+          "start" : 82.38,
+          "word" : " bedroom."
+        }
+      ]
+    },
+    {
+      "end" : 84.78,
+      "start" : 82.92,
+      "text" : " Well, okay.",
+      "words" : [
+        {
+          "end" : 84.24,
+          "start" : 82.92,
+          "word" : " Well,"
+        },
+        {
+          "end" : 84.66,
+          "start" : 84.24,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 85.62,
+      "start" : 84.78,
+      "text" : " Hooray!",
+      "words" : [
+        {
+          "end" : 85.56,
+          "start" : 84.78,
+          "word" : " Hooray!"
+        }
+      ]
+    },
+    {
+      "end" : 86.76,
+      "start" : 85.62,
+      "text" : " As long as you're sure.",
+      "words" : [
+        {
+          "end" : 86.1,
+          "start" : 85.62,
+          "word" : " As"
+        },
+        {
+          "end" : 86.22,
+          "start" : 86.1,
+          "word" : " long"
+        },
+        {
+          "end" : 86.34,
+          "start" : 86.22,
+          "word" : " as"
+        },
+        {
+          "end" : 86.52,
+          "start" : 86.34,
+          "word" : " you're"
+        },
+        {
+          "end" : 86.7,
+          "start" : 86.52,
+          "word" : " sure."
+        }
+      ]
+    },
+    {
+      "end" : 87.9,
+      "start" : 86.76,
+      "text" : " Okay.",
+      "words" : [
+        {
+          "end" : 87.78,
+          "start" : 86.76,
+          "word" : " Okay."
+        }
+      ]
+    },
+    {
+      "end" : 88.62,
+      "start" : 87.9,
+      "text" : " Done.",
+      "words" : [
+        {
+          "end" : 88.56,
+          "start" : 87.9,
+          "word" : " Done."
+        }
+      ]
+    },
+    {
+      "end" : 90.9,
+      "start" : 88.62,
+      "text" : " Dad, can you move Bluey's bed into here, please?",
+      "words" : [
+        {
+          "end" : 89.28,
+          "start" : 88.62,
+          "word" : " Dad,"
+        },
+        {
+          "end" : 89.46,
+          "start" : 89.28,
+          "word" : " can"
+        },
+        {
+          "end" : 89.58,
+          "start" : 89.46,
+          "word" : " you"
+        },
+        {
+          "end" : 89.7,
+          "start" : 89.58,
+          "word" : " move"
+        },
+        {
+          "end" : 90.24,
+          "start" : 89.7,
+          "word" : " Bluey's"
+        },
+        {
+          "end" : 90.3,
+          "start" : 90.24,
+          "word" : " bed"
+        },
+        {
+          "end" : 90.48,
+          "start" : 90.3,
+          "word" : " into"
+        },
+        {
+          "end" : 90.66,
+          "start" : 90.48,
+          "word" : " here,"
+        },
+        {
+          "end" : 90.84,
+          "start" : 90.66,
+          "word" : " please?"
+        }
+      ]
+    },
+    {
+      "end" : 91.86,
+      "start" : 90.9,
+      "text" : " Oh, what?",
+      "words" : [
+        {
+          "end" : 91.56,
+          "start" : 90.9,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 91.8,
+          "start" : 91.56,
+          "word" : " what?"
+        }
+      ]
+    },
+    {
+      "end" : 94.5,
+      "start" : 91.86,
+      "text" : " This episode of Blue is called Bedroom.",
+      "words" : [
+        {
+          "end" : 92.7,
+          "start" : 91.86,
+          "word" : " This"
+        },
+        {
+          "end" : 92.88,
+          "start" : 92.7,
+          "word" : " episode"
+        },
+        {
+          "end" : 93.24,
+          "start" : 92.88,
+          "word" : " of"
+        },
+        {
+          "end" : 93.48,
+          "start" : 93.24,
+          "word" : " Blue"
+        },
+        {
+          "end" : 93.78,
+          "start" : 93.48,
+          "word" : " is"
+        },
+        {
+          "end" : 93.9,
+          "start" : 93.78,
+          "word" : " called"
+        },
+        {
+          "end" : 94.44,
+          "start" : 93.9,
+          "word" : " Bedroom."
+        }
+      ]
+    },
+    {
+      "end" : 98.04,
+      "start" : 96.18,
+      "text" : " Bingo.",
+      "words" : [
+        {
+          "end" : 97.86,
+          "start" : 96.18,
+          "word" : " Bingo."
+        }
+      ]
+    },
+    {
+      "end" : 100.32,
+      "start" : 98.04,
+      "text" : " Can the watermelon rug go in my room?",
+      "words" : [
+        {
+          "end" : 98.46,
+          "start" : 98.04,
+          "word" : " Can"
+        },
+        {
+          "end" : 98.64,
+          "start" : 98.46,
+          "word" : " the"
+        },
+        {
+          "end" : 99.24,
+          "start" : 98.64,
+          "word" : " watermelon"
+        },
+        {
+          "end" : 99.54,
+          "start" : 99.24,
+          "word" : " rug"
+        },
+        {
+          "end" : 99.9,
+          "start" : 99.54,
+          "word" : " go"
+        },
+        {
+          "end" : 99.96,
+          "start" : 99.9,
+          "word" : " in"
+        },
+        {
+          "end" : 100.02,
+          "start" : 99.96,
+          "word" : " my"
+        },
+        {
+          "end" : 100.26,
+          "start" : 100.02,
+          "word" : " room?"
+        }
+      ]
+    },
+    {
+      "end" : 103.68,
+      "start" : 100.32,
+      "text" : " Um, okay, but can we have a rug race?",
+      "words" : [
+        {
+          "end" : 101.1,
+          "start" : 100.32,
+          "word" : " Um,"
+        },
+        {
+          "end" : 101.46,
+          "start" : 101.1,
+          "word" : " okay,"
+        },
+        {
+          "end" : 102.18,
+          "start" : 101.46,
+          "word" : " but"
+        },
+        {
+          "end" : 102.48,
+          "start" : 102.18,
+          "word" : " can"
+        },
+        {
+          "end" : 102.66,
+          "start" : 102.48,
+          "word" : " we"
+        },
+        {
+          "end" : 102.78,
+          "start" : 102.66,
+          "word" : " have"
+        },
+        {
+          "end" : 102.9,
+          "start" : 102.78,
+          "word" : " a"
+        },
+        {
+          "end" : 103.14,
+          "start" : 102.9,
+          "word" : " rug"
+        },
+        {
+          "end" : 103.62,
+          "start" : 103.14,
+          "word" : " race?"
+        }
+      ]
+    },
+    {
+      "end" : 103.86,
+      "start" : 103.68,
+      "text" : " first first",
+      "words" : [
+        {
+          "end" : 103.74,
+          "start" : 103.68,
+          "word" : " first"
+        },
+        {
+          "end" : 103.86,
+          "start" : 103.74,
+          "word" : " first"
+        }
+      ]
+    },
+    {
+      "end" : 104.64,
+      "start" : 103.86,
+      "text" : " Yeah.",
+      "words" : [
+        {
+          "end" : 104.58,
+          "start" : 103.86,
+          "word" : " Yeah."
+        }
+      ]
+    },
+    {
+      "end" : 106.14,
+      "start" : 104.64,
+      "text" : " Race to go.",
+      "words" : [
+        {
+          "end" : 105.6,
+          "start" : 104.64,
+          "word" : " Race"
+        },
+        {
+          "end" : 105.78,
+          "start" : 105.6,
+          "word" : " to"
+        },
+        {
+          "end" : 106.08,
+          "start" : 105.78,
+          "word" : " go."
+        }
+      ]
+    },
+    {
+      "end" : 109.08,
+      "start" : 107.1,
+      "text" : " I'm in the lead.",
+      "words" : [
+        {
+          "end" : 108.54,
+          "start" : 107.1,
+          "word" : " I'm"
+        },
+        {
+          "end" : 108.6,
+          "start" : 108.54,
+          "word" : " in"
+        },
+        {
+          "end" : 108.72,
+          "start" : 108.6,
+          "word" : " the"
+        },
+        {
+          "end" : 109.02,
+          "start" : 108.72,
+          "word" : " lead."
+        }
+      ]
+    },
+    {
+      "end" : 109.86,
+      "start" : 109.08,
+      "text" : " I'm in the lead.",
+      "words" : [
+        {
+          "end" : 109.32,
+          "start" : 109.08,
+          "word" : " I'm"
+        },
+        {
+          "end" : 109.38,
+          "start" : 109.32,
+          "word" : " in"
+        },
+        {
+          "end" : 109.5,
+          "start" : 109.38,
+          "word" : " the"
+        },
+        {
+          "end" : 109.74,
+          "start" : 109.5,
+          "word" : " lead."
+        }
+      ]
+    },
+    {
+      "end" : 111.54,
+      "start" : 109.86,
+      "text" : " Okay. Ah, no!",
+      "words" : [
+        {
+          "end" : 110.52,
+          "start" : 109.86,
+          "word" : " Okay."
+        },
+        {
+          "end" : 110.88,
+          "start" : 110.52,
+          "word" : " Ah,"
+        },
+        {
+          "end" : 111.48,
+          "start" : 110.88,
+          "word" : " no!"
+        }
+      ]
+    },
+    {
+      "end" : 115.8,
+      "start" : 114.54,
+      "text" : " Okay, bed's in.",
+      "words" : [
+        {
+          "end" : 115.26,
+          "start" : 114.54,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 115.56,
+          "start" : 115.26,
+          "word" : " bed's"
+        },
+        {
+          "end" : 115.74,
+          "start" : 115.56,
+          "word" : " in."
+        }
+      ]
+    },
+    {
+      "end" : 117.06,
+      "start" : 115.8,
+      "text" : " Thanks, big fella.",
+      "words" : [
+        {
+          "end" : 116.46,
+          "start" : 115.8,
+          "word" : " Thanks,"
+        },
+        {
+          "end" : 116.52,
+          "start" : 116.46,
+          "word" : " big"
+        },
+        {
+          "end" : 117,
+          "start" : 116.52,
+          "word" : " fella."
+        }
+      ]
+    },
+    {
+      "end" : 118.26,
+      "start" : 117.06,
+      "text" : " Don't call me, big fella.",
+      "words" : [
+        {
+          "end" : 117.48,
+          "start" : 117.06,
+          "word" : " Don't"
+        },
+        {
+          "end" : 117.54,
+          "start" : 117.48,
+          "word" : " call"
+        },
+        {
+          "end" : 117.78,
+          "start" : 117.54,
+          "word" : " me,"
+        },
+        {
+          "end" : 117.84,
+          "start" : 117.78,
+          "word" : " big"
+        },
+        {
+          "end" : 118.2,
+          "start" : 117.84,
+          "word" : " fella."
+        }
+      ]
+    },
+    {
+      "end" : 120.48,
+      "start" : 118.26,
+      "text" : " Hey, big fella, can you move my bed?",
+      "words" : [
+        {
+          "end" : 118.68,
+          "start" : 118.26,
+          "word" : " Hey,"
+        },
+        {
+          "end" : 118.8,
+          "start" : 118.68,
+          "word" : " big"
+        },
+        {
+          "end" : 119.34,
+          "start" : 118.8,
+          "word" : " fella,"
+        },
+        {
+          "end" : 119.64,
+          "start" : 119.34,
+          "word" : " can"
+        },
+        {
+          "end" : 119.82,
+          "start" : 119.64,
+          "word" : " you"
+        },
+        {
+          "end" : 119.94,
+          "start" : 119.82,
+          "word" : " move"
+        },
+        {
+          "end" : 120.12,
+          "start" : 119.94,
+          "word" : " my"
+        },
+        {
+          "end" : 120.42,
+          "start" : 120.12,
+          "word" : " bed?"
+        }
+      ]
+    },
+    {
+      "end" : 121.68,
+      "start" : 120.48,
+      "text" : " Oh, man.",
+      "words" : [
+        {
+          "end" : 121.32,
+          "start" : 120.48,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 121.56,
+          "start" : 121.32,
+          "word" : " man."
+        }
+      ]
+    },
+    {
+      "end" : 123.72,
+      "start" : 121.68,
+      "text" : " Uh, yeah.",
+      "words" : [
+        {
+          "end" : 122.82,
+          "start" : 121.68,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 123.66,
+          "start" : 122.82,
+          "word" : " yeah."
+        }
+      ]
+    },
+    {
+      "end" : 124.44,
+      "start" : 123.72,
+      "text" : " Phew.",
+      "words" : [
+        {
+          "end" : 124.38,
+          "start" : 123.72,
+          "word" : " Phew."
+        }
+      ]
+    },
+    {
+      "end" : 124.98,
+      "start" : 124.44,
+      "text" : " Done.",
+      "words" : [
+        {
+          "end" : 124.92,
+          "start" : 124.44,
+          "word" : " Done."
+        }
+      ]
+    },
+    {
+      "end" : 125.94,
+      "start" : 124.98,
+      "text" : " Thanks, Dad.",
+      "words" : [
+        {
+          "end" : 125.64,
+          "start" : 124.98,
+          "word" : " Thanks,"
+        },
+        {
+          "end" : 125.88,
+          "start" : 125.64,
+          "word" : " Dad."
+        }
+      ]
+    },
+    {
+      "end" : 128.82,
+      "start" : 125.94,
+      "text" : " Hey, bingo, you moved your bed to where mine was.",
+      "words" : [
+        {
+          "end" : 126.84,
+          "start" : 125.94,
+          "word" : " Hey,"
+        },
+        {
+          "end" : 127.38,
+          "start" : 126.84,
+          "word" : " bingo,"
+        },
+        {
+          "end" : 127.62,
+          "start" : 127.38,
+          "word" : " you"
+        },
+        {
+          "end" : 127.74,
+          "start" : 127.62,
+          "word" : " moved"
+        },
+        {
+          "end" : 127.92,
+          "start" : 127.74,
+          "word" : " your"
+        },
+        {
+          "end" : 128.04,
+          "start" : 127.92,
+          "word" : " bed"
+        },
+        {
+          "end" : 128.28,
+          "start" : 128.04,
+          "word" : " to"
+        },
+        {
+          "end" : 128.4,
+          "start" : 128.28,
+          "word" : " where"
+        },
+        {
+          "end" : 128.52,
+          "start" : 128.4,
+          "word" : " mine"
+        },
+        {
+          "end" : 128.76,
+          "start" : 128.52,
+          "word" : " was."
+        }
+      ]
+    },
+    {
+      "end" : 129.66,
+      "start" : 128.82,
+      "text" : " Yeah.",
+      "words" : [
+        {
+          "end" : 129.54,
+          "start" : 128.82,
+          "word" : " Yeah."
+        }
+      ]
+    },
+    {
+      "end" : 130.68,
+      "start" : 129.66,
+      "text" : " Is that okay?",
+      "words" : [
+        {
+          "end" : 129.9,
+          "start" : 129.66,
+          "word" : " Is"
+        },
+        {
+          "end" : 130.08,
+          "start" : 129.9,
+          "word" : " that"
+        },
+        {
+          "end" : 130.62,
+          "start" : 130.08,
+          "word" : " okay?"
+        }
+      ]
+    },
+    {
+      "end" : 131.58,
+      "start" : 130.68,
+      "text" : " Sure, that's fine.",
+      "words" : [
+        {
+          "end" : 131.1,
+          "start" : 130.68,
+          "word" : " Sure,"
+        },
+        {
+          "end" : 131.4,
+          "start" : 131.1,
+          "word" : " that's"
+        },
+        {
+          "end" : 131.52,
+          "start" : 131.4,
+          "word" : " fine."
+        }
+      ]
+    },
+    {
+      "end" : 134.1,
+      "start" : 131.58,
+      "text" : " I did it so he still watch Malcolm?",
+      "words" : [
+        {
+          "end" : 132.18,
+          "start" : 131.58,
+          "word" : " I"
+        },
+        {
+          "end" : 132.36,
+          "start" : 132.18,
+          "word" : " did"
+        },
+        {
+          "end" : 132.48,
+          "start" : 132.36,
+          "word" : " it"
+        },
+        {
+          "end" : 132.78,
+          "start" : 132.48,
+          "word" : " so"
+        },
+        {
+          "end" : 132.96,
+          "start" : 132.78,
+          "word" : " he"
+        },
+        {
+          "end" : 133.26,
+          "start" : 132.96,
+          "word" : " still"
+        },
+        {
+          "end" : 133.44,
+          "start" : 133.26,
+          "word" : " watch"
+        },
+        {
+          "end" : 134.04,
+          "start" : 133.44,
+          "word" : " Malcolm?"
+        }
+      ]
+    },
+    {
+      "end" : 135.3,
+      "start" : 134.1,
+      "text" : " Oh, yeah, good one.",
+      "words" : [
+        {
+          "end" : 134.7,
+          "start" : 134.1,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 134.82,
+          "start" : 134.7,
+          "word" : " yeah,"
+        },
+        {
+          "end" : 135,
+          "start" : 134.82,
+          "word" : " good"
+        },
+        {
+          "end" : 135.24,
+          "start" : 135,
+          "word" : " one."
+        }
+      ]
+    },
+    {
+      "end" : 136.62,
+      "start" : 135.3,
+      "text" : " What's he doing?",
+      "words" : [
+        {
+          "end" : 136.26,
+          "start" : 135.3,
+          "word" : " What's"
+        },
+        {
+          "end" : 136.32,
+          "start" : 136.26,
+          "word" : " he"
+        },
+        {
+          "end" : 136.56,
+          "start" : 136.32,
+          "word" : " doing?"
+        }
+      ]
+    },
+    {
+      "end" : 137.82,
+      "start" : 136.62,
+      "text" : " Not much.",
+      "words" : [
+        {
+          "end" : 137.46,
+          "start" : 136.62,
+          "word" : " Not"
+        },
+        {
+          "end" : 137.7,
+          "start" : 137.46,
+          "word" : " much."
+        }
+      ]
+    },
+    {
+      "end" : 139.38,
+      "start" : 137.82,
+      "text" : " Come on, Malcolm.",
+      "words" : [
+        {
+          "end" : 138.54,
+          "start" : 137.82,
+          "word" : " Come"
+        },
+        {
+          "end" : 138.78,
+          "start" : 138.54,
+          "word" : " on,"
+        },
+        {
+          "end" : 139.32,
+          "start" : 138.78,
+          "word" : " Malcolm."
+        }
+      ]
+    },
+    {
+      "end" : 139.74,
+      "start" : 139.38,
+      "text" : " Do something.",
+      "words" : [
+        {
+          "end" : 139.44,
+          "start" : 139.38,
+          "word" : " Do"
+        },
+        {
+          "end" : 139.68,
+          "start" : 139.44,
+          "word" : " something."
+        }
+      ]
+    },
+    {
+      "end" : 143.04,
+      "start" : 140.94,
+      "text" : " Oh, he heard us.",
+      "words" : [
+        {
+          "end" : 142.38,
+          "start" : 140.94,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 142.5,
+          "start" : 142.38,
+          "word" : " he"
+        },
+        {
+          "end" : 142.74,
+          "start" : 142.5,
+          "word" : " heard"
+        },
+        {
+          "end" : 142.92,
+          "start" : 142.74,
+          "word" : " us."
+        }
+      ]
+    },
+    {
+      "end" : 147.72,
+      "start" : 143.04,
+      "text" : " Okay, these teddies are all mine, and these are all mine.",
+      "words" : [
+        {
+          "end" : 144,
+          "start" : 143.04,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 144.78,
+          "start" : 144,
+          "word" : " these"
+        },
+        {
+          "end" : 145.38,
+          "start" : 144.78,
+          "word" : " teddies"
+        },
+        {
+          "end" : 145.56,
+          "start" : 145.38,
+          "word" : " are"
+        },
+        {
+          "end" : 145.62,
+          "start" : 145.56,
+          "word" : " all"
+        },
+        {
+          "end" : 146.1,
+          "start" : 145.62,
+          "word" : " mine,"
+        },
+        {
+          "end" : 146.64,
+          "start" : 146.1,
+          "word" : " and"
+        },
+        {
+          "end" : 146.82,
+          "start" : 146.64,
+          "word" : " these"
+        },
+        {
+          "end" : 147.18,
+          "start" : 146.82,
+          "word" : " are"
+        },
+        {
+          "end" : 147.36,
+          "start" : 147.18,
+          "word" : " all"
+        },
+        {
+          "end" : 147.6,
+          "start" : 147.36,
+          "word" : " mine."
+        }
+      ]
+    },
+    {
+      "end" : 149.04,
+      "start" : 147.72,
+      "text" : " Yes, now.",
+      "words" : [
+        {
+          "end" : 148.68,
+          "start" : 147.72,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 148.98,
+          "start" : 148.68,
+          "word" : " now."
+        }
+      ]
+    },
+    {
+      "end" : 151.02,
+      "start" : 149.04,
+      "text" : " What about Gloria?",
+      "words" : [
+        {
+          "end" : 150.06,
+          "start" : 149.04,
+          "word" : " What"
+        },
+        {
+          "end" : 150.3,
+          "start" : 150.06,
+          "word" : " about"
+        },
+        {
+          "end" : 150.96,
+          "start" : 150.3,
+          "word" : " Gloria?"
+        }
+      ]
+    },
+    {
+      "end" : 153.9,
+      "start" : 151.02,
+      "text" : " Yes, what about Gloria?",
+      "words" : [
+        {
+          "end" : 152.1,
+          "start" : 151.02,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 152.58,
+          "start" : 152.1,
+          "word" : " what"
+        },
+        {
+          "end" : 152.88,
+          "start" : 152.58,
+          "word" : " about"
+        },
+        {
+          "end" : 153.84,
+          "start" : 152.88,
+          "word" : " Gloria?"
+        }
+      ]
+    },
+    {
+      "end" : 157.44,
+      "start" : 153.9,
+      "text" : " She was a Christmas present to me from Granddad.",
+      "words" : [
+        {
+          "end" : 154.74,
+          "start" : 153.9,
+          "word" : " She"
+        },
+        {
+          "end" : 154.98,
+          "start" : 154.74,
+          "word" : " was"
+        },
+        {
+          "end" : 155.1,
+          "start" : 154.98,
+          "word" : " a"
+        },
+        {
+          "end" : 155.28,
+          "start" : 155.1,
+          "word" : " Christmas"
+        },
+        {
+          "end" : 155.64,
+          "start" : 155.28,
+          "word" : " present"
+        },
+        {
+          "end" : 156.12,
+          "start" : 155.64,
+          "word" : " to"
+        },
+        {
+          "end" : 156.24,
+          "start" : 156.12,
+          "word" : " me"
+        },
+        {
+          "end" : 156.66,
+          "start" : 156.24,
+          "word" : " from"
+        },
+        {
+          "end" : 157.38,
+          "start" : 156.66,
+          "word" : " Granddad."
+        }
+      ]
+    },
+    {
+      "end" : 160.98,
+      "start" : 157.44,
+      "text" : " But you didn't get a Christmas present from Granddad.",
+      "words" : [
+        {
+          "end" : 158.16,
+          "start" : 157.44,
+          "word" : " But"
+        },
+        {
+          "end" : 158.94,
+          "start" : 158.16,
+          "word" : " you"
+        },
+        {
+          "end" : 159.18,
+          "start" : 158.94,
+          "word" : " didn't"
+        },
+        {
+          "end" : 159.36,
+          "start" : 159.18,
+          "word" : " get"
+        },
+        {
+          "end" : 159.54,
+          "start" : 159.36,
+          "word" : " a"
+        },
+        {
+          "end" : 159.72,
+          "start" : 159.54,
+          "word" : " Christmas"
+        },
+        {
+          "end" : 160.08,
+          "start" : 159.72,
+          "word" : " present"
+        },
+        {
+          "end" : 160.44,
+          "start" : 160.08,
+          "word" : " from"
+        },
+        {
+          "end" : 160.86,
+          "start" : 160.44,
+          "word" : " Granddad."
+        }
+      ]
+    },
+    {
+      "end" : 162.54,
+      "start" : 160.98,
+      "text" : " 'Cause he forgot I was born.",
+      "words" : [
+        {
+          "end" : 161.64,
+          "start" : 160.98,
+          "word" : " 'Cause"
+        },
+        {
+          "end" : 161.76,
+          "start" : 161.64,
+          "word" : " he"
+        },
+        {
+          "end" : 161.88,
+          "start" : 161.76,
+          "word" : " forgot"
+        },
+        {
+          "end" : 162.12,
+          "start" : 161.88,
+          "word" : " I"
+        },
+        {
+          "end" : 162.24,
+          "start" : 162.12,
+          "word" : " was"
+        },
+        {
+          "end" : 162.42,
+          "start" : 162.24,
+          "word" : " born."
+        }
+      ]
+    },
+    {
+      "end" : 164.34,
+      "start" : 162.54,
+      "text" : " Yes, he forgot you were born.",
+      "words" : [
+        {
+          "end" : 163.38,
+          "start" : 162.54,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 163.5,
+          "start" : 163.38,
+          "word" : " he"
+        },
+        {
+          "end" : 163.74,
+          "start" : 163.5,
+          "word" : " forgot"
+        },
+        {
+          "end" : 163.92,
+          "start" : 163.74,
+          "word" : " you"
+        },
+        {
+          "end" : 164.04,
+          "start" : 163.92,
+          "word" : " were"
+        },
+        {
+          "end" : 164.22,
+          "start" : 164.04,
+          "word" : " born."
+        }
+      ]
+    },
+    {
+      "end" : 167.88,
+      "start" : 164.34,
+      "text" : " So you said, It's okay, Bingo.",
+      "words" : [
+        {
+          "end" : 165.3,
+          "start" : 164.34,
+          "word" : " So"
+        },
+        {
+          "end" : 165.6,
+          "start" : 165.3,
+          "word" : " you"
+        },
+        {
+          "end" : 166.26,
+          "start" : 165.6,
+          "word" : " said,"
+        },
+        {
+          "end" : 166.86,
+          "start" : 166.26,
+          "word" : " It's"
+        },
+        {
+          "end" : 167.16,
+          "start" : 166.86,
+          "word" : " okay,"
+        },
+        {
+          "end" : 167.82,
+          "start" : 167.16,
+          "word" : " Bingo."
+        }
+      ]
+    },
+    {
+      "end" : 169.32,
+      "start" : 167.88,
+      "text" : " She can be both of us.",
+      "words" : [
+        {
+          "end" : 168.24,
+          "start" : 167.88,
+          "word" : " She"
+        },
+        {
+          "end" : 168.48,
+          "start" : 168.24,
+          "word" : " can"
+        },
+        {
+          "end" : 168.6,
+          "start" : 168.48,
+          "word" : " be"
+        },
+        {
+          "end" : 169.02,
+          "start" : 168.6,
+          "word" : " both"
+        },
+        {
+          "end" : 169.08,
+          "start" : 169.02,
+          "word" : " of"
+        },
+        {
+          "end" : 169.26,
+          "start" : 169.08,
+          "word" : " us."
+        }
+      ]
+    },
+    {
+      "end" : 170.34,
+      "start" : 169.32,
+      "text" : " Yes, that's right.",
+      "words" : [
+        {
+          "end" : 169.86,
+          "start" : 169.32,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 170.1,
+          "start" : 169.86,
+          "word" : " that's"
+        },
+        {
+          "end" : 170.22,
+          "start" : 170.1,
+          "word" : " right."
+        }
+      ]
+    },
+    {
+      "end" : 173.22,
+      "start" : 170.34,
+      "text" : " So, whose room should she go in?",
+      "words" : [
+        {
+          "end" : 171.36,
+          "start" : 170.34,
+          "word" : " So,"
+        },
+        {
+          "end" : 171.96,
+          "start" : 171.36,
+          "word" : " whose"
+        },
+        {
+          "end" : 172.2,
+          "start" : 171.96,
+          "word" : " room"
+        },
+        {
+          "end" : 172.56,
+          "start" : 172.2,
+          "word" : " should"
+        },
+        {
+          "end" : 172.92,
+          "start" : 172.56,
+          "word" : " she"
+        },
+        {
+          "end" : 172.98,
+          "start" : 172.92,
+          "word" : " go"
+        },
+        {
+          "end" : 173.16,
+          "start" : 172.98,
+          "word" : " in?"
+        }
+      ]
+    },
+    {
+      "end" : 174.66,
+      "start" : 173.22,
+      "text" : " Hmm...",
+      "words" : [
+        {
+          "end" : 174.6,
+          "start" : 173.22,
+          "word" : " Hmm..."
+        }
+      ]
+    },
+    {
+      "end" : 175.38,
+      "start" : 174.66,
+      "text" : " She can go to yours.",
+      "words" : [
+        {
+          "end" : 174.78,
+          "start" : 174.66,
+          "word" : " She"
+        },
+        {
+          "end" : 174.96,
+          "start" : 174.78,
+          "word" : " can"
+        },
+        {
+          "end" : 175.08,
+          "start" : 174.96,
+          "word" : " go"
+        },
+        {
+          "end" : 175.14,
+          "start" : 175.08,
+          "word" : " to"
+        },
+        {
+          "end" : 175.32,
+          "start" : 175.14,
+          "word" : " yours."
+        }
+      ]
+    },
+    {
+      "end" : 176.82,
+      "start" : 175.38,
+      "text" : " Thanks, Bluey.",
+      "words" : [
+        {
+          "end" : 176.16,
+          "start" : 175.38,
+          "word" : " Thanks,"
+        },
+        {
+          "end" : 176.58,
+          "start" : 176.16,
+          "word" : " Bluey."
+        }
+      ]
+    },
+    {
+      "end" : 179.46,
+      "start" : 176.82,
+      "text" : " But how about she sleeps over at yours tonight?",
+      "words" : [
+        {
+          "end" : 177.42,
+          "start" : 176.82,
+          "word" : " But"
+        },
+        {
+          "end" : 177.66,
+          "start" : 177.42,
+          "word" : " how"
+        },
+        {
+          "end" : 177.96,
+          "start" : 177.66,
+          "word" : " about"
+        },
+        {
+          "end" : 178.14,
+          "start" : 177.96,
+          "word" : " she"
+        },
+        {
+          "end" : 178.5,
+          "start" : 178.14,
+          "word" : " sleeps"
+        },
+        {
+          "end" : 178.68,
+          "start" : 178.5,
+          "word" : " over"
+        },
+        {
+          "end" : 178.86,
+          "start" : 178.68,
+          "word" : " at"
+        },
+        {
+          "end" : 178.98,
+          "start" : 178.86,
+          "word" : " yours"
+        },
+        {
+          "end" : 179.4,
+          "start" : 178.98,
+          "word" : " tonight?"
+        }
+      ]
+    },
+    {
+      "end" : 180.84,
+      "start" : 179.46,
+      "text" : " Oh, okay.",
+      "words" : [
+        {
+          "end" : 180.54,
+          "start" : 179.46,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 180.72,
+          "start" : 180.54,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 184.74,
+      "start" : 183.84,
+      "text" : " Lily?",
+      "words" : [
+        {
+          "end" : 184.62,
+          "start" : 183.84,
+          "word" : " Lily?"
+        }
+      ]
+    },
+    {
+      "end" : 187.08,
+      "start" : 184.74,
+      "text" : " Who keeps Lampy?",
+      "words" : [
+        {
+          "end" : 185.94,
+          "start" : 184.74,
+          "word" : " Who"
+        },
+        {
+          "end" : 186.3,
+          "start" : 185.94,
+          "word" : " keeps"
+        },
+        {
+          "end" : 187.02,
+          "start" : 186.3,
+          "word" : " Lampy?"
+        }
+      ]
+    },
+    {
+      "end" : 189.54,
+      "start" : 187.08,
+      "text" : " Oh, um, you can keep her.",
+      "words" : [
+        {
+          "end" : 187.98,
+          "start" : 187.08,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 188.58,
+          "start" : 187.98,
+          "word" : " um,"
+        },
+        {
+          "end" : 189,
+          "start" : 188.58,
+          "word" : " you"
+        },
+        {
+          "end" : 189.12,
+          "start" : 189,
+          "word" : " can"
+        },
+        {
+          "end" : 189.24,
+          "start" : 189.12,
+          "word" : " keep"
+        },
+        {
+          "end" : 189.48,
+          "start" : 189.24,
+          "word" : " her."
+        }
+      ]
+    },
+    {
+      "end" : 190.98,
+      "start" : 189.54,
+      "text" : " No, it's okay.",
+      "words" : [
+        {
+          "end" : 190.5,
+          "start" : 189.54,
+          "word" : " No,"
+        },
+        {
+          "end" : 190.74,
+          "start" : 190.5,
+          "word" : " it's"
+        },
+        {
+          "end" : 190.92,
+          "start" : 190.74,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 192.24,
+      "start" : 190.98,
+      "text" : " You take lampy.",
+      "words" : [
+        {
+          "end" : 191.28,
+          "start" : 190.98,
+          "word" : " You"
+        },
+        {
+          "end" : 191.52,
+          "start" : 191.28,
+          "word" : " take"
+        },
+        {
+          "end" : 192.18,
+          "start" : 191.52,
+          "word" : " lampy."
+        }
+      ]
+    },
+    {
+      "end" : 192.72,
+      "start" : 192.24,
+      "text" : " Thanks.",
+      "words" : [
+        {
+          "end" : 192.66,
+          "start" : 192.24,
+          "word" : " Thanks."
+        }
+      ]
+    },
+    {
+      "end" : 195,
+      "start" : 192.72,
+      "text" : " But can we play asleep awake?",
+      "words" : [
+        {
+          "end" : 193.38,
+          "start" : 192.72,
+          "word" : " But"
+        },
+        {
+          "end" : 193.68,
+          "start" : 193.38,
+          "word" : " can"
+        },
+        {
+          "end" : 193.8,
+          "start" : 193.68,
+          "word" : " we"
+        },
+        {
+          "end" : 193.98,
+          "start" : 193.8,
+          "word" : " play"
+        },
+        {
+          "end" : 194.4,
+          "start" : 193.98,
+          "word" : " asleep"
+        },
+        {
+          "end" : 194.88,
+          "start" : 194.4,
+          "word" : " awake?"
+        }
+      ]
+    },
+    {
+      "end" : 196.08,
+      "start" : 195,
+      "text" : " Oh, okay.",
+      "words" : [
+        {
+          "end" : 195.66,
+          "start" : 195,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 196.02,
+          "start" : 195.66,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 197.22,
+      "start" : 196.08,
+      "text" : " Uh, see?",
+      "words" : [
+        {
+          "end" : 196.68,
+          "start" : 196.08,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 197.16,
+          "start" : 196.68,
+          "word" : " see?"
+        }
+      ]
+    },
+    {
+      "end" : 199.8,
+      "start" : 197.7,
+      "text" : " Oh, wait, that.",
+      "words" : [
+        {
+          "end" : 199.08,
+          "start" : 197.7,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 199.26,
+          "start" : 199.08,
+          "word" : " wait,"
+        },
+        {
+          "end" : 199.68,
+          "start" : 199.26,
+          "word" : " that."
+        }
+      ]
+    },
+    {
+      "end" : 200.64,
+      "start" : 199.8,
+      "text" : " A see?",
+      "words" : [
+        {
+          "end" : 200.1,
+          "start" : 199.8,
+          "word" : " A"
+        },
+        {
+          "end" : 200.52,
+          "start" : 200.1,
+          "word" : " see?"
+        }
+      ]
+    },
+    {
+      "end" : 202.56,
+      "start" : 200.64,
+      "text" : " Oi, that.",
+      "words" : [
+        {
+          "end" : 202.08,
+          "start" : 200.64,
+          "word" : " Oi,"
+        },
+        {
+          "end" : 202.5,
+          "start" : 202.08,
+          "word" : " that."
+        }
+      ]
+    },
+    {
+      "end" : 203.58,
+      "start" : 202.56,
+      "text" : " That's it.",
+      "words" : [
+        {
+          "end" : 202.98,
+          "start" : 202.56,
+          "word" : " That's"
+        },
+        {
+          "end" : 203.34,
+          "start" : 202.98,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 206.28,
+      "start" : 203.58,
+      "text" : " Wait, wait, wait, wait, wait, wait, wait, wait, wait, wait.",
+      "words" : [
+        {
+          "end" : 203.7,
+          "start" : 203.58,
+          "word" : " Wait,"
+        },
+        {
+          "end" : 203.82,
+          "start" : 203.7,
+          "word" : " wait,"
+        },
+        {
+          "end" : 204.3,
+          "start" : 203.82,
+          "word" : " wait,"
+        },
+        {
+          "end" : 204.6,
+          "start" : 204.3,
+          "word" : " wait,"
+        },
+        {
+          "end" : 204.9,
+          "start" : 204.6,
+          "word" : " wait,"
+        },
+        {
+          "end" : 205.14,
+          "start" : 204.9,
+          "word" : " wait,"
+        },
+        {
+          "end" : 205.44,
+          "start" : 205.14,
+          "word" : " wait,"
+        },
+        {
+          "end" : 205.68,
+          "start" : 205.44,
+          "word" : " wait,"
+        },
+        {
+          "end" : 205.92,
+          "start" : 205.68,
+          "word" : " wait,"
+        },
+        {
+          "end" : 206.16,
+          "start" : 205.92,
+          "word" : " wait."
+        }
+      ]
+    },
+    {
+      "end" : 215.4,
+      "start" : 212.76,
+      "text" : " Okay, kids, in the bed.",
+      "words" : [
+        {
+          "end" : 214.26,
+          "start" : 212.76,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 214.68,
+          "start" : 214.26,
+          "word" : " kids,"
+        },
+        {
+          "end" : 215.1,
+          "start" : 214.68,
+          "word" : " in"
+        },
+        {
+          "end" : 215.16,
+          "start" : 215.1,
+          "word" : " the"
+        },
+        {
+          "end" : 215.34,
+          "start" : 215.16,
+          "word" : " bed."
+        }
+      ]
+    },
+    {
+      "end" : 215.7,
+      "start" : 215.4,
+      "text" : " Come on.",
+      "words" : [
+        {
+          "end" : 215.46,
+          "start" : 215.4,
+          "word" : " Come"
+        },
+        {
+          "end" : 215.64,
+          "start" : 215.46,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 217.26,
+      "start" : 215.7,
+      "text" : " Big D's ready for knockoff.",
+      "words" : [
+        {
+          "end" : 216.06,
+          "start" : 215.7,
+          "word" : " Big"
+        },
+        {
+          "end" : 216.54,
+          "start" : 216.06,
+          "word" : " D's"
+        },
+        {
+          "end" : 216.66,
+          "start" : 216.54,
+          "word" : " ready"
+        },
+        {
+          "end" : 216.78,
+          "start" : 216.66,
+          "word" : " for"
+        },
+        {
+          "end" : 217.2,
+          "start" : 216.78,
+          "word" : " knockoff."
+        }
+      ]
+    },
+    {
+      "end" : 219.06,
+      "start" : 217.26,
+      "text" : " Hey, hey, hey, where you going?",
+      "words" : [
+        {
+          "end" : 217.92,
+          "start" : 217.26,
+          "word" : " Hey,"
+        },
+        {
+          "end" : 218.16,
+          "start" : 217.92,
+          "word" : " hey,"
+        },
+        {
+          "end" : 218.34,
+          "start" : 218.16,
+          "word" : " hey,"
+        },
+        {
+          "end" : 218.46,
+          "start" : 218.34,
+          "word" : " where"
+        },
+        {
+          "end" : 218.64,
+          "start" : 218.46,
+          "word" : " you"
+        },
+        {
+          "end" : 219,
+          "start" : 218.64,
+          "word" : " going?"
+        }
+      ]
+    },
+    {
+      "end" : 219.96,
+      "start" : 219.06,
+      "text" : " Oh, yeah, I forgot.",
+      "words" : [
+        {
+          "end" : 219.42,
+          "start" : 219.06,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 219.54,
+          "start" : 219.42,
+          "word" : " yeah,"
+        },
+        {
+          "end" : 219.72,
+          "start" : 219.54,
+          "word" : " I"
+        },
+        {
+          "end" : 219.9,
+          "start" : 219.72,
+          "word" : " forgot."
+        }
+      ]
+    },
+    {
+      "end" : 222.06,
+      "start" : 220.14,
+      "text" : " Night, Bluey.",
+      "words" : [
+        {
+          "end" : 221.58,
+          "start" : 220.14,
+          "word" : " Night,"
+        },
+        {
+          "end" : 222,
+          "start" : 221.58,
+          "word" : " Bluey."
+        }
+      ]
+    },
+    {
+      "end" : 223.26,
+      "start" : 222.06,
+      "text" : " Night, bingo.",
+      "words" : [
+        {
+          "end" : 222.78,
+          "start" : 222.06,
+          "word" : " Night,"
+        },
+        {
+          "end" : 223.14,
+          "start" : 222.78,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 224.58,
+      "start" : 223.26,
+      "text" : " Sleep tight.",
+      "words" : [
+        {
+          "end" : 224.04,
+          "start" : 223.26,
+          "word" : " Sleep"
+        },
+        {
+          "end" : 224.52,
+          "start" : 224.04,
+          "word" : " tight."
+        }
+      ]
+    },
+    {
+      "end" : 225.24,
+      "start" : 224.58,
+      "text" : " You too.",
+      "words" : [
+        {
+          "end" : 224.94,
+          "start" : 224.58,
+          "word" : " You"
+        },
+        {
+          "end" : 225.18,
+          "start" : 224.94,
+          "word" : " too."
+        }
+      ]
+    },
+    {
+      "end" : 227.22,
+      "start" : 225.24,
+      "text" : " Don't let the bed bugs bite.",
+      "words" : [
+        {
+          "end" : 225.96,
+          "start" : 225.24,
+          "word" : " Don't"
+        },
+        {
+          "end" : 226.08,
+          "start" : 225.96,
+          "word" : " let"
+        },
+        {
+          "end" : 226.26,
+          "start" : 226.08,
+          "word" : " the"
+        },
+        {
+          "end" : 226.38,
+          "start" : 226.26,
+          "word" : " bed"
+        },
+        {
+          "end" : 226.8,
+          "start" : 226.38,
+          "word" : " bugs"
+        },
+        {
+          "end" : 227.16,
+          "start" : 226.8,
+          "word" : " bite."
+        }
+      ]
+    },
+    {
+      "end" : 228.84,
+      "start" : 227.22,
+      "text" : " Take care of Gloria.",
+      "words" : [
+        {
+          "end" : 227.82,
+          "start" : 227.22,
+          "word" : " Take"
+        },
+        {
+          "end" : 228.06,
+          "start" : 227.82,
+          "word" : " care"
+        },
+        {
+          "end" : 228.18,
+          "start" : 228.06,
+          "word" : " of"
+        },
+        {
+          "end" : 228.72,
+          "start" : 228.18,
+          "word" : " Gloria."
+        }
+      ]
+    },
+    {
+      "end" : 230.34,
+      "start" : 228.84,
+      "text" : " And Lampy.",
+      "words" : [
+        {
+          "end" : 229.5,
+          "start" : 228.84,
+          "word" : " And"
+        },
+        {
+          "end" : 230.22,
+          "start" : 229.5,
+          "word" : " Lampy."
+        }
+      ]
+    },
+    {
+      "end" : 231.54,
+      "start" : 230.34,
+      "text" : " Yes, I will, and.",
+      "words" : [
+        {
+          "end" : 230.64,
+          "start" : 230.34,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 230.7,
+          "start" : 230.64,
+          "word" : " I"
+        },
+        {
+          "end" : 230.88,
+          "start" : 230.7,
+          "word" : " will,"
+        },
+        {
+          "end" : 231.12,
+          "start" : 230.88,
+          "word" : " and."
+        }
+      ]
+    },
+    {
+      "end" : 232.44,
+      "start" : 231.54,
+      "text" : " All right, come on, come on.",
+      "words" : [
+        {
+          "end" : 231.6,
+          "start" : 231.54,
+          "word" : " All"
+        },
+        {
+          "end" : 231.78,
+          "start" : 231.6,
+          "word" : " right,"
+        },
+        {
+          "end" : 231.9,
+          "start" : 231.78,
+          "word" : " come"
+        },
+        {
+          "end" : 232.08,
+          "start" : 231.9,
+          "word" : " on,"
+        },
+        {
+          "end" : 232.2,
+          "start" : 232.08,
+          "word" : " come"
+        },
+        {
+          "end" : 232.38,
+          "start" : 232.2,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 235.86,
+      "start" : 233.64,
+      "text" : " You all set, Bluey?",
+      "words" : [
+        {
+          "end" : 234.9,
+          "start" : 233.64,
+          "word" : " You"
+        },
+        {
+          "end" : 235.14,
+          "start" : 234.9,
+          "word" : " all"
+        },
+        {
+          "end" : 235.38,
+          "start" : 235.14,
+          "word" : " set,"
+        },
+        {
+          "end" : 235.8,
+          "start" : 235.38,
+          "word" : " Bluey?"
+        }
+      ]
+    },
+    {
+      "end" : 236.46,
+      "start" : 235.86,
+      "text" : " Yep.",
+      "words" : [
+        {
+          "end" : 236.4,
+          "start" : 235.86,
+          "word" : " Yep."
+        }
+      ]
+    },
+    {
+      "end" : 237.84,
+      "start" : 236.46,
+      "text" : " Excited?",
+      "words" : [
+        {
+          "end" : 237.72,
+          "start" : 236.46,
+          "word" : " Excited?"
+        }
+      ]
+    },
+    {
+      "end" : 239.64,
+      "start" : 237.84,
+      "text" : " Night.",
+      "words" : [
+        {
+          "end" : 239.52,
+          "start" : 238.02,
+          "word" : " Night."
+        }
+      ]
+    },
+    {
+      "end" : 240.48,
+      "start" : 239.64,
+      "text" : " Night. Night.",
+      "words" : [
+        {
+          "end" : 239.94,
+          "start" : 239.64,
+          "word" : " Night."
+        },
+        {
+          "end" : 240.36,
+          "start" : 239.94,
+          "word" : " Night."
+        }
+      ]
+    },
+    {
+      "end" : 241.08,
+      "start" : 240.48,
+      "text" : " Ooh.",
+      "words" : [
+        {
+          "end" : 240.96,
+          "start" : 240.48,
+          "word" : " Ooh."
+        }
+      ]
+    },
+    {
+      "end" : 243.78,
+      "start" : 241.08,
+      "text" : " Tell Bingo to say good night to Malcolm for me.",
+      "words" : [
+        {
+          "end" : 241.5,
+          "start" : 241.08,
+          "word" : " Tell"
+        },
+        {
+          "end" : 242.1,
+          "start" : 241.5,
+          "word" : " Bingo"
+        },
+        {
+          "end" : 242.28,
+          "start" : 242.1,
+          "word" : " to"
+        },
+        {
+          "end" : 242.34,
+          "start" : 242.28,
+          "word" : " say"
+        },
+        {
+          "end" : 242.58,
+          "start" : 242.34,
+          "word" : " good"
+        },
+        {
+          "end" : 242.76,
+          "start" : 242.58,
+          "word" : " night"
+        },
+        {
+          "end" : 242.94,
+          "start" : 242.76,
+          "word" : " to"
+        },
+        {
+          "end" : 243.42,
+          "start" : 242.94,
+          "word" : " Malcolm"
+        },
+        {
+          "end" : 243.54,
+          "start" : 243.42,
+          "word" : " for"
+        },
+        {
+          "end" : 243.72,
+          "start" : 243.54,
+          "word" : " me."
+        }
+      ]
+    },
+    {
+      "end" : 244.44,
+      "start" : 243.78,
+      "text" : " Okay.",
+      "words" : [
+        {
+          "end" : 244.38,
+          "start" : 243.78,
+          "word" : " Okay."
+        }
+      ]
+    },
+    {
+      "end" : 245.94,
+      "start" : 244.44,
+      "text" : " Night, bingo.",
+      "words" : [
+        {
+          "end" : 245.28,
+          "start" : 244.44,
+          "word" : " Night,"
+        },
+        {
+          "end" : 245.88,
+          "start" : 245.28,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 246.54,
+      "start" : 245.94,
+      "text" : " Good night.",
+      "words" : [
+        {
+          "end" : 246.24,
+          "start" : 245.94,
+          "word" : " Good"
+        },
+        {
+          "end" : 246.48,
+          "start" : 246.24,
+          "word" : " night."
+        }
+      ]
+    },
+    {
+      "end" : 247.56,
+      "start" : 246.54,
+      "text" : " Clear.",
+      "words" : [
+        {
+          "end" : 247.44,
+          "start" : 246.54,
+          "word" : " Clear."
+        }
+      ]
+    },
+    {
+      "end" : 248.58,
+      "start" : 247.56,
+      "text" : " Bingo.",
+      "words" : [
+        {
+          "end" : 248.52,
+          "start" : 247.56,
+          "word" : " Bingo."
+        }
+      ]
+    },
+    {
+      "end" : 250.92,
+      "start" : 248.58,
+      "text" : " Bluey wants you to say good night to Malcolm for her.",
+      "words" : [
+        {
+          "end" : 248.88,
+          "start" : 248.58,
+          "word" : " Bluey"
+        },
+        {
+          "end" : 249.18,
+          "start" : 248.88,
+          "word" : " wants"
+        },
+        {
+          "end" : 249.3,
+          "start" : 249.18,
+          "word" : " you"
+        },
+        {
+          "end" : 249.42,
+          "start" : 249.3,
+          "word" : " to"
+        },
+        {
+          "end" : 249.66,
+          "start" : 249.42,
+          "word" : " say"
+        },
+        {
+          "end" : 249.78,
+          "start" : 249.66,
+          "word" : " good"
+        },
+        {
+          "end" : 249.96,
+          "start" : 249.78,
+          "word" : " night"
+        },
+        {
+          "end" : 250.08,
+          "start" : 249.96,
+          "word" : " to"
+        },
+        {
+          "end" : 250.56,
+          "start" : 250.08,
+          "word" : " Malcolm"
+        },
+        {
+          "end" : 250.68,
+          "start" : 250.56,
+          "word" : " for"
+        },
+        {
+          "end" : 250.86,
+          "start" : 250.68,
+          "word" : " her."
+        }
+      ]
+    },
+    {
+      "end" : 251.88,
+      "start" : 250.92,
+      "text" : " Ooh, okay.",
+      "words" : [
+        {
+          "end" : 251.64,
+          "start" : 250.92,
+          "word" : " Ooh,"
+        },
+        {
+          "end" : 251.82,
+          "start" : 251.64,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 256.2,
+      "start" : 251.88,
+      "text" : " Good night from Louie, Malcolm, because he might be wondering where I am.",
+      "words" : [
+        {
+          "end" : 252.72,
+          "start" : 251.88,
+          "word" : " Good"
+        },
+        {
+          "end" : 252.84,
+          "start" : 252.72,
+          "word" : " night"
+        },
+        {
+          "end" : 253.02,
+          "start" : 252.84,
+          "word" : " from"
+        },
+        {
+          "end" : 253.68,
+          "start" : 253.02,
+          "word" : " Louie,"
+        },
+        {
+          "end" : 254.16,
+          "start" : 253.68,
+          "word" : " Malcolm,"
+        },
+        {
+          "end" : 254.76,
+          "start" : 254.16,
+          "word" : " because"
+        },
+        {
+          "end" : 254.94,
+          "start" : 254.76,
+          "word" : " he"
+        },
+        {
+          "end" : 255.12,
+          "start" : 254.94,
+          "word" : " might"
+        },
+        {
+          "end" : 255.24,
+          "start" : 255.12,
+          "word" : " be"
+        },
+        {
+          "end" : 255.42,
+          "start" : 255.24,
+          "word" : " wondering"
+        },
+        {
+          "end" : 255.72,
+          "start" : 255.42,
+          "word" : " where"
+        },
+        {
+          "end" : 255.9,
+          "start" : 255.72,
+          "word" : " I"
+        },
+        {
+          "end" : 256.08,
+          "start" : 255.9,
+          "word" : " am."
+        }
+      ]
+    },
+    {
+      "end" : 257.52,
+      "start" : 256.2,
+      "text" : " Okay, come on.",
+      "words" : [
+        {
+          "end" : 256.92,
+          "start" : 256.2,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 257.34,
+          "start" : 256.92,
+          "word" : " come"
+        },
+        {
+          "end" : 257.46,
+          "start" : 257.34,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 258.18,
+      "start" : 257.52,
+      "text" : " Into bed.",
+      "words" : [
+        {
+          "end" : 257.88,
+          "start" : 257.52,
+          "word" : " Into"
+        },
+        {
+          "end" : 258.06,
+          "start" : 257.88,
+          "word" : " bed."
+        }
+      ]
+    },
+    {
+      "end" : 259.38,
+      "start" : 258.18,
+      "text" : " Night, bingo.",
+      "words" : [
+        {
+          "end" : 258.9,
+          "start" : 258.18,
+          "word" : " Night,"
+        },
+        {
+          "end" : 259.32,
+          "start" : 258.9,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 260.28,
+      "start" : 259.38,
+      "text" : " Night.",
+      "words" : [
+        {
+          "end" : 260.16,
+          "start" : 259.38,
+          "word" : " Night."
+        }
+      ]
+    },
+    {
+      "end" : 262.74,
+      "start" : 260.4,
+      "text" : " Now, off to sleep, honey.",
+      "words" : [
+        {
+          "end" : 261.84,
+          "start" : 260.4,
+          "word" : " Now,"
+        },
+        {
+          "end" : 261.96,
+          "start" : 261.84,
+          "word" : " off"
+        },
+        {
+          "end" : 262.2,
+          "start" : 261.96,
+          "word" : " to"
+        },
+        {
+          "end" : 262.44,
+          "start" : 262.2,
+          "word" : " sleep,"
+        },
+        {
+          "end" : 262.68,
+          "start" : 262.44,
+          "word" : " honey."
+        }
+      ]
+    },
+    {
+      "end" : 263.94,
+      "start" : 262.74,
+      "text" : " Okay, Mum.",
+      "words" : [
+        {
+          "end" : 263.4,
+          "start" : 262.74,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 263.82,
+          "start" : 263.4,
+          "word" : " Mum."
+        }
+      ]
+    },
+    {
+      "end" : 270.06,
+      "start" : 267.96,
+      "text" : " Oh, yeah.",
+      "words" : [
+        {
+          "end" : 269.46,
+          "start" : 267.96,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 269.94,
+          "start" : 269.46,
+          "word" : " yeah."
+        }
+      ]
+    },
+    {
+      "end" : 271.14,
+      "start" : 270.06,
+      "text" : " Couch.",
+      "words" : [
+        {
+          "end" : 271.08,
+          "start" : 270.06,
+          "word" : " Couch."
+        }
+      ]
+    },
+    {
+      "end" : 274.74,
+      "start" : 274.08,
+      "text" : " Biscuits.",
+      "words" : [
+        {
+          "end" : 274.62,
+          "start" : 274.08,
+          "word" : " Biscuits."
+        }
+      ]
+    },
+    {
+      "end" : 276.36,
+      "start" : 274.74,
+      "text" : " Careful.",
+      "words" : [
+        {
+          "end" : 276.24,
+          "start" : 274.74,
+          "word" : " Careful."
+        }
+      ]
+    },
+    {
+      "end" : 277.32,
+      "start" : 276.36,
+      "text" : " What's going on?",
+      "words" : [
+        {
+          "end" : 276.96,
+          "start" : 276.36,
+          "word" : " What's"
+        },
+        {
+          "end" : 277.02,
+          "start" : 276.96,
+          "word" : " going"
+        },
+        {
+          "end" : 277.26,
+          "start" : 277.02,
+          "word" : " on?"
+        }
+      ]
+    },
+    {
+      "end" : 278.52,
+      "start" : 277.32,
+      "text" : " It's okay.",
+      "words" : [
+        {
+          "end" : 278.22,
+          "start" : 277.32,
+          "word" : " It's"
+        },
+        {
+          "end" : 278.46,
+          "start" : 278.22,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 279.78,
+      "start" : 278.52,
+      "text" : " Bingo said I can have them.",
+      "words" : [
+        {
+          "end" : 279,
+          "start" : 278.52,
+          "word" : " Bingo"
+        },
+        {
+          "end" : 279.18,
+          "start" : 279,
+          "word" : " said"
+        },
+        {
+          "end" : 279.36,
+          "start" : 279.18,
+          "word" : " I"
+        },
+        {
+          "end" : 279.42,
+          "start" : 279.36,
+          "word" : " can"
+        },
+        {
+          "end" : 279.54,
+          "start" : 279.42,
+          "word" : " have"
+        },
+        {
+          "end" : 279.72,
+          "start" : 279.54,
+          "word" : " them."
+        }
+      ]
+    },
+    {
+      "end" : 281.22,
+      "start" : 279.78,
+      "text" : " It's bedtime, kids.",
+      "words" : [
+        {
+          "end" : 280.5,
+          "start" : 279.78,
+          "word" : " It's"
+        },
+        {
+          "end" : 280.92,
+          "start" : 280.5,
+          "word" : " bedtime,"
+        },
+        {
+          "end" : 281.16,
+          "start" : 280.92,
+          "word" : " kids."
+        }
+      ]
+    },
+    {
+      "end" : 281.7,
+      "start" : 281.22,
+      "text" : " Come on.",
+      "words" : [
+        {
+          "end" : 281.4,
+          "start" : 281.22,
+          "word" : " Come"
+        },
+        {
+          "end" : 281.64,
+          "start" : 281.4,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 282.9,
+      "start" : 281.7,
+      "text" : " You should have done this earlier.",
+      "words" : [
+        {
+          "end" : 282.06,
+          "start" : 281.7,
+          "word" : " You"
+        },
+        {
+          "end" : 282.18,
+          "start" : 282.06,
+          "word" : " should"
+        },
+        {
+          "end" : 282.3,
+          "start" : 282.18,
+          "word" : " have"
+        },
+        {
+          "end" : 282.42,
+          "start" : 282.3,
+          "word" : " done"
+        },
+        {
+          "end" : 282.54,
+          "start" : 282.42,
+          "word" : " this"
+        },
+        {
+          "end" : 282.84,
+          "start" : 282.54,
+          "word" : " earlier."
+        }
+      ]
+    },
+    {
+      "end" : 285.12,
+      "start" : 282.9,
+      "text" : " But Blue needs books?",
+      "words" : [
+        {
+          "end" : 283.74,
+          "start" : 282.9,
+          "word" : " But"
+        },
+        {
+          "end" : 283.92,
+          "start" : 283.74,
+          "word" : " Blue"
+        },
+        {
+          "end" : 284.4,
+          "start" : 283.92,
+          "word" : " needs"
+        },
+        {
+          "end" : 284.82,
+          "start" : 284.4,
+          "word" : " books?"
+        }
+      ]
+    },
+    {
+      "end" : 287.1,
+      "start" : 285.12,
+      "text" : " Come on, hurry up.",
+      "words" : [
+        {
+          "end" : 286.2,
+          "start" : 285.12,
+          "word" : " Come"
+        },
+        {
+          "end" : 286.5,
+          "start" : 286.2,
+          "word" : " on,"
+        },
+        {
+          "end" : 286.86,
+          "start" : 286.5,
+          "word" : " hurry"
+        },
+        {
+          "end" : 287.04,
+          "start" : 286.86,
+          "word" : " up."
+        }
+      ]
+    },
+    {
+      "end" : 290.46,
+      "start" : 288.48,
+      "text" : " There, done.",
+      "words" : [
+        {
+          "end" : 289.92,
+          "start" : 288.48,
+          "word" : " There,"
+        },
+        {
+          "end" : 290.4,
+          "start" : 289.92,
+          "word" : " done."
+        }
+      ]
+    },
+    {
+      "end" : 291,
+      "start" : 290.46,
+      "text" : " Night.",
+      "words" : [
+        {
+          "end" : 290.88,
+          "start" : 290.46,
+          "word" : " Night."
+        }
+      ]
+    },
+    {
+      "end" : 292.26,
+      "start" : 291,
+      "text" : " Night.",
+      "words" : [
+        {
+          "end" : 292.14,
+          "start" : 291,
+          "word" : " Night."
+        }
+      ]
+    },
+    {
+      "end" : 294.3,
+      "start" : 292.5,
+      "text" : " Bingo.",
+      "words" : [
+        {
+          "end" : 294.18,
+          "start" : 292.5,
+          "word" : " Bingo."
+        }
+      ]
+    },
+    {
+      "end" : 295.08,
+      "start" : 294.3,
+      "text" : " It's okay.",
+      "words" : [
+        {
+          "end" : 294.84,
+          "start" : 294.3,
+          "word" : " It's"
+        },
+        {
+          "end" : 295.02,
+          "start" : 294.84,
+          "word" : " okay."
+        }
+      ]
+    },
+    {
+      "end" : 296.04,
+      "start" : 295.08,
+      "text" : " She can have it.",
+      "words" : [
+        {
+          "end" : 295.44,
+          "start" : 295.08,
+          "word" : " She"
+        },
+        {
+          "end" : 295.74,
+          "start" : 295.44,
+          "word" : " can"
+        },
+        {
+          "end" : 295.86,
+          "start" : 295.74,
+          "word" : " have"
+        },
+        {
+          "end" : 295.98,
+          "start" : 295.86,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 298.68,
+      "start" : 296.04,
+      "text" : " Okay, that's the last thing.",
+      "words" : [
+        {
+          "end" : 297.3,
+          "start" : 296.04,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 297.78,
+          "start" : 297.3,
+          "word" : " that's"
+        },
+        {
+          "end" : 297.9,
+          "start" : 297.78,
+          "word" : " the"
+        },
+        {
+          "end" : 298.14,
+          "start" : 297.9,
+          "word" : " last"
+        },
+        {
+          "end" : 298.62,
+          "start" : 298.14,
+          "word" : " thing."
+        }
+      ]
+    },
+    {
+      "end" : 301.38,
+      "start" : 298.8,
+      "text" : " No more leaving your rooms, OK?",
+      "words" : [
+        {
+          "end" : 300.06,
+          "start" : 298.8,
+          "word" : " No"
+        },
+        {
+          "end" : 300.3,
+          "start" : 300.06,
+          "word" : " more"
+        },
+        {
+          "end" : 300.48,
+          "start" : 300.3,
+          "word" : " leaving"
+        },
+        {
+          "end" : 300.72,
+          "start" : 300.48,
+          "word" : " your"
+        },
+        {
+          "end" : 301.02,
+          "start" : 300.72,
+          "word" : " rooms,"
+        },
+        {
+          "end" : 301.32,
+          "start" : 301.02,
+          "word" : " OK?"
+        }
+      ]
+    },
+    {
+      "end" : 302.4,
+      "start" : 301.38,
+      "text" : " It's bedtime.",
+      "words" : [
+        {
+          "end" : 301.86,
+          "start" : 301.38,
+          "word" : " It's"
+        },
+        {
+          "end" : 302.28,
+          "start" : 301.86,
+          "word" : " bedtime."
+        }
+      ]
+    },
+    {
+      "end" : 303.78,
+      "start" : 302.4,
+      "text" : " Okay, Mama.",
+      "words" : [
+        {
+          "end" : 303.3,
+          "start" : 302.4,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 303.72,
+          "start" : 303.3,
+          "word" : " Mama."
+        }
+      ]
+    },
+    {
+      "end" : 311.88,
+      "start" : 309.96,
+      "text" : " Oh.",
+      "words" : [
+        {
+          "end" : 311.64,
+          "start" : 309.96,
+          "word" : " Oh."
+        }
+      ]
+    },
+    {
+      "end" : 318.96,
+      "start" : 317.88,
+      "text" : " Hmm?",
+      "words" : [
+        {
+          "end" : 318.84,
+          "start" : 317.88,
+          "word" : " Hmm?"
+        }
+      ]
+    },
+    {
+      "end" : 323.52,
+      "start" : 321.96,
+      "text" : " Oh, yeah.",
+      "words" : [
+        {
+          "end" : 323.16,
+          "start" : 321.96,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 323.46,
+          "start" : 323.16,
+          "word" : " yeah."
+        }
+      ]
+    },
+    {
+      "end" : 330.84,
+      "start" : 327.72,
+      "text" : " Sorry, Gloria, I've got your buttle.",
+      "words" : [
+        {
+          "end" : 329.16,
+          "start" : 327.72,
+          "word" : " Sorry,"
+        },
+        {
+          "end" : 329.64,
+          "start" : 329.16,
+          "word" : " Gloria,"
+        },
+        {
+          "end" : 330,
+          "start" : 329.64,
+          "word" : " I've"
+        },
+        {
+          "end" : 330.24,
+          "start" : 330,
+          "word" : " got"
+        },
+        {
+          "end" : 330.36,
+          "start" : 330.24,
+          "word" : " your"
+        },
+        {
+          "end" : 330.72,
+          "start" : 330.36,
+          "word" : " buttle."
+        }
+      ]
+    },
+    {
+      "end" : 347.22,
+      "start" : 345.84,
+      "text" : " Bags are!",
+      "words" : [
+        {
+          "end" : 346.8,
+          "start" : 345.84,
+          "word" : " Bags"
+        },
+        {
+          "end" : 347.1,
+          "start" : 346.8,
+          "word" : " are!"
+        }
+      ]
+    },
+    {
+      "end" : 348.42,
+      "start" : 347.22,
+      "text" : " Ah, again.",
+      "words" : [
+        {
+          "end" : 347.82,
+          "start" : 347.22,
+          "word" : " Ah,"
+        },
+        {
+          "end" : 348.3,
+          "start" : 347.82,
+          "word" : " again."
+        }
+      ]
+    },
+    {
+      "end" : 350.04,
+      "start" : 348.42,
+      "text" : " Ah, too good.",
+      "words" : [
+        {
+          "end" : 349.14,
+          "start" : 348.42,
+          "word" : " Ah,"
+        },
+        {
+          "end" : 349.5,
+          "start" : 349.14,
+          "word" : " too"
+        },
+        {
+          "end" : 349.98,
+          "start" : 349.5,
+          "word" : " good."
+        }
+      ]
+    },
+    {
+      "end" : 352.98,
+      "start" : 351.12,
+      "text" : " F",
+      "words" : [
+        {
+          "end" : 352.38,
+          "start" : 351.12,
+          "word" : " F"
+        }
+      ]
+    },
+    {
+      "end" : 356.88,
+      "start" : 352.98,
+      "text" : " What is going on here?",
+      "words" : [
+        {
+          "end" : 355.92,
+          "start" : 354.66,
+          "word" : " What"
+        },
+        {
+          "end" : 356.28,
+          "start" : 355.92,
+          "word" : " is"
+        },
+        {
+          "end" : 356.46,
+          "start" : 356.28,
+          "word" : " going"
+        },
+        {
+          "end" : 356.64,
+          "start" : 356.46,
+          "word" : " on"
+        },
+        {
+          "end" : 356.82,
+          "start" : 356.64,
+          "word" : " here?"
+        }
+      ]
+    },
+    {
+      "end" : 358.2,
+      "start" : 356.88,
+      "text" : " I didn't leave the room.",
+      "words" : [
+        {
+          "end" : 357.48,
+          "start" : 356.88,
+          "word" : " I"
+        },
+        {
+          "end" : 357.66,
+          "start" : 357.48,
+          "word" : " didn't"
+        },
+        {
+          "end" : 357.78,
+          "start" : 357.66,
+          "word" : " leave"
+        },
+        {
+          "end" : 357.9,
+          "start" : 357.78,
+          "word" : " the"
+        },
+        {
+          "end" : 358.08,
+          "start" : 357.9,
+          "word" : " room."
+        }
+      ]
+    },
+    {
+      "end" : 360.36,
+      "start" : 358.2,
+      "text" : " Well, no messages, either.",
+      "words" : [
+        {
+          "end" : 359.22,
+          "start" : 358.2,
+          "word" : " Well,"
+        },
+        {
+          "end" : 359.34,
+          "start" : 359.22,
+          "word" : " no"
+        },
+        {
+          "end" : 360.06,
+          "start" : 359.34,
+          "word" : " messages,"
+        },
+        {
+          "end" : 360.3,
+          "start" : 360.06,
+          "word" : " either."
+        }
+      ]
+    },
+    {
+      "end" : 361.8,
+      "start" : 360.36,
+      "text" : " Come on, it's bedtime.",
+      "words" : [
+        {
+          "end" : 361.02,
+          "start" : 360.36,
+          "word" : " Come"
+        },
+        {
+          "end" : 361.2,
+          "start" : 361.02,
+          "word" : " on,"
+        },
+        {
+          "end" : 361.44,
+          "start" : 361.2,
+          "word" : " it's"
+        },
+        {
+          "end" : 361.74,
+          "start" : 361.44,
+          "word" : " bedtime."
+        }
+      ]
+    },
+    {
+      "end" : 363.24,
+      "start" : 361.8,
+      "text" : " Okay.",
+      "words" : [
+        {
+          "end" : 362.94,
+          "start" : 361.8,
+          "word" : " Okay."
+        }
+      ]
+    },
+    {
+      "end" : 365.88,
+      "start" : 363.66,
+      "text" : " Are you okay, sweetie?",
+      "words" : [
+        {
+          "end" : 364.92,
+          "start" : 363.66,
+          "word" : " Are"
+        },
+        {
+          "end" : 365.04,
+          "start" : 364.92,
+          "word" : " you"
+        },
+        {
+          "end" : 365.34,
+          "start" : 365.04,
+          "word" : " okay,"
+        },
+        {
+          "end" : 365.76,
+          "start" : 365.34,
+          "word" : " sweetie?"
+        }
+      ]
+    },
+    {
+      "end" : 368.7,
+      "start" : 365.88,
+      "text" : " I'm just not sure I've got everything I need.",
+      "words" : [
+        {
+          "end" : 366.78,
+          "start" : 365.88,
+          "word" : " I'm"
+        },
+        {
+          "end" : 366.9,
+          "start" : 366.78,
+          "word" : " just"
+        },
+        {
+          "end" : 367.08,
+          "start" : 366.9,
+          "word" : " not"
+        },
+        {
+          "end" : 367.32,
+          "start" : 367.08,
+          "word" : " sure"
+        },
+        {
+          "end" : 367.74,
+          "start" : 367.32,
+          "word" : " I've"
+        },
+        {
+          "end" : 367.8,
+          "start" : 367.74,
+          "word" : " got"
+        },
+        {
+          "end" : 368.04,
+          "start" : 367.8,
+          "word" : " everything"
+        },
+        {
+          "end" : 368.28,
+          "start" : 368.04,
+          "word" : " I"
+        },
+        {
+          "end" : 368.64,
+          "start" : 368.28,
+          "word" : " need."
+        }
+      ]
+    },
+    {
+      "end" : 369.54,
+      "start" : 368.7,
+      "text" : " What?",
+      "words" : [
+        {
+          "end" : 369.42,
+          "start" : 368.7,
+          "word" : " What?"
+        }
+      ]
+    },
+    {
+      "end" : 373.26,
+      "start" : 369.54,
+      "text" : " You've got your bed, you've got your books and a rug.",
+      "words" : [
+        {
+          "end" : 370.5,
+          "start" : 369.54,
+          "word" : " You've"
+        },
+        {
+          "end" : 370.62,
+          "start" : 370.5,
+          "word" : " got"
+        },
+        {
+          "end" : 370.8,
+          "start" : 370.62,
+          "word" : " your"
+        },
+        {
+          "end" : 371.16,
+          "start" : 370.8,
+          "word" : " bed,"
+        },
+        {
+          "end" : 371.82,
+          "start" : 371.16,
+          "word" : " you've"
+        },
+        {
+          "end" : 371.88,
+          "start" : 371.82,
+          "word" : " got"
+        },
+        {
+          "end" : 372,
+          "start" : 371.88,
+          "word" : " your"
+        },
+        {
+          "end" : 372.54,
+          "start" : 372,
+          "word" : " books"
+        },
+        {
+          "end" : 372.72,
+          "start" : 372.54,
+          "word" : " and"
+        },
+        {
+          "end" : 372.84,
+          "start" : 372.72,
+          "word" : " a"
+        },
+        {
+          "end" : 373.2,
+          "start" : 372.84,
+          "word" : " rug."
+        }
+      ]
+    },
+    {
+      "end" : 374.52,
+      "start" : 373.26,
+      "text" : " You've even got the ladder.",
+      "words" : [
+        {
+          "end" : 373.92,
+          "start" : 373.26,
+          "word" : " You've"
+        },
+        {
+          "end" : 373.98,
+          "start" : 373.92,
+          "word" : " even"
+        },
+        {
+          "end" : 374.16,
+          "start" : 373.98,
+          "word" : " got"
+        },
+        {
+          "end" : 374.22,
+          "start" : 374.16,
+          "word" : " the"
+        },
+        {
+          "end" : 374.46,
+          "start" : 374.22,
+          "word" : " ladder."
+        }
+      ]
+    },
+    {
+      "end" : 376.26,
+      "start" : 374.52,
+      "text" : " What else do you need?",
+      "words" : [
+        {
+          "end" : 375.48,
+          "start" : 374.52,
+          "word" : " What"
+        },
+        {
+          "end" : 375.66,
+          "start" : 375.48,
+          "word" : " else"
+        },
+        {
+          "end" : 375.84,
+          "start" : 375.66,
+          "word" : " do"
+        },
+        {
+          "end" : 375.9,
+          "start" : 375.84,
+          "word" : " you"
+        },
+        {
+          "end" : 376.2,
+          "start" : 375.9,
+          "word" : " need?"
+        }
+      ]
+    },
+    {
+      "end" : 383.1,
+      "start" : 380.52,
+      "text" : " How about one last message?",
+      "words" : [
+        {
+          "end" : 381.78,
+          "start" : 380.52,
+          "word" : " How"
+        },
+        {
+          "end" : 382.02,
+          "start" : 381.78,
+          "word" : " about"
+        },
+        {
+          "end" : 382.32,
+          "start" : 382.02,
+          "word" : " one"
+        },
+        {
+          "end" : 382.56,
+          "start" : 382.32,
+          "word" : " last"
+        },
+        {
+          "end" : 382.98,
+          "start" : 382.56,
+          "word" : " message?"
+        }
+      ]
+    },
+    {
+      "end" : 385.92,
+      "start" : 383.7,
+      "text" : " Good night, Missy.",
+      "words" : [
+        {
+          "end" : 384.96,
+          "start" : 383.7,
+          "word" : " Good"
+        },
+        {
+          "end" : 385.2,
+          "start" : 384.96,
+          "word" : " night,"
+        },
+        {
+          "end" : 385.86,
+          "start" : 385.2,
+          "word" : " Missy."
+        }
+      ]
+    },
+    {
+      "end" : 387.66,
+      "start" : 385.92,
+      "text" : " Good night, Leila.",
+      "words" : [
+        {
+          "end" : 386.52,
+          "start" : 385.92,
+          "word" : " Good"
+        },
+        {
+          "end" : 386.82,
+          "start" : 386.52,
+          "word" : " night,"
+        },
+        {
+          "end" : 387.54,
+          "start" : 386.82,
+          "word" : " Leila."
+        }
+      ]
+    },
+    {
+      "end" : 389.4,
+      "start" : 387.66,
+      "text" : " Good night, Grandpa Bob.",
+      "words" : [
+        {
+          "end" : 388.08,
+          "start" : 387.66,
+          "word" : " Good"
+        },
+        {
+          "end" : 388.32,
+          "start" : 388.08,
+          "word" : " night,"
+        },
+        {
+          "end" : 388.8,
+          "start" : 388.32,
+          "word" : " Grandpa"
+        },
+        {
+          "end" : 389.28,
+          "start" : 388.8,
+          "word" : " Bob."
+        }
+      ]
+    },
+    {
+      "end" : 390,
+      "start" : 389.4,
+      "text" : " Wherever you are.",
+      "words" : [
+        {
+          "end" : 389.64,
+          "start" : 389.4,
+          "word" : " Wherever"
+        },
+        {
+          "end" : 389.76,
+          "start" : 389.64,
+          "word" : " you"
+        },
+        {
+          "end" : 389.94,
+          "start" : 389.76,
+          "word" : " are."
+        }
+      ]
+    },
+    {
+      "end" : 392.46,
+      "start" : 390.54,
+      "text" : " Ooh.",
+      "words" : [
+        {
+          "end" : 392.28,
+          "start" : 390.54,
+          "word" : " Ooh."
+        }
+      ]
+    },
+    {
+      "end" : 393.72,
+      "start" : 392.46,
+      "text" : " All good?",
+      "words" : [
+        {
+          "end" : 393.36,
+          "start" : 392.46,
+          "word" : " All"
+        },
+        {
+          "end" : 393.66,
+          "start" : 393.36,
+          "word" : " good?"
+        }
+      ]
+    },
+    {
+      "end" : 395.28,
+      "start" : 393.72,
+      "text" : " All good, big fella.",
+      "words" : [
+        {
+          "end" : 394.32,
+          "start" : 393.72,
+          "word" : " All"
+        },
+        {
+          "end" : 394.62,
+          "start" : 394.32,
+          "word" : " good,"
+        },
+        {
+          "end" : 394.74,
+          "start" : 394.62,
+          "word" : " big"
+        },
+        {
+          "end" : 395.16,
+          "start" : 394.74,
+          "word" : " fella."
+        }
+      ]
+    },
+    {
+      "end" : 397.44,
+      "start" : 395.28,
+      "text" : " But you'll have to move Bluey's bed back in the morning.",
+      "words" : [
+        {
+          "end" : 395.82,
+          "start" : 395.28,
+          "word" : " But"
+        },
+        {
+          "end" : 396.12,
+          "start" : 395.82,
+          "word" : " you'll"
+        },
+        {
+          "end" : 396.18,
+          "start" : 396.12,
+          "word" : " have"
+        },
+        {
+          "end" : 396.24,
+          "start" : 396.18,
+          "word" : " to"
+        },
+        {
+          "end" : 396.36,
+          "start" : 396.24,
+          "word" : " move"
+        },
+        {
+          "end" : 396.84,
+          "start" : 396.36,
+          "word" : " Bluey's"
+        },
+        {
+          "end" : 396.9,
+          "start" : 396.84,
+          "word" : " bed"
+        },
+        {
+          "end" : 397.02,
+          "start" : 396.9,
+          "word" : " back"
+        },
+        {
+          "end" : 397.14,
+          "start" : 397.02,
+          "word" : " in"
+        },
+        {
+          "end" : 397.2,
+          "start" : 397.14,
+          "word" : " the"
+        },
+        {
+          "end" : 397.38,
+          "start" : 397.2,
+          "word" : " morning."
+        }
+      ]
+    },
+    {
+      "end" : 398.7,
+      "start" : 397.44,
+      "text" : " Oh, what?",
+      "words" : [
+        {
+          "end" : 398.22,
+          "start" : 397.44,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 398.58,
+          "start" : 398.22,
+          "word" : " what?"
+        }
+      ]
+    },
+    {
+      "end" : 400.02,
+      "start" : 398.7,
+      "text" : " Does she miss her old room?",
+      "words" : [
+        {
+          "end" : 399.42,
+          "start" : 398.7,
+          "word" : " Does"
+        },
+        {
+          "end" : 399.48,
+          "start" : 399.42,
+          "word" : " she"
+        },
+        {
+          "end" : 399.54,
+          "start" : 399.48,
+          "word" : " miss"
+        },
+        {
+          "end" : 399.66,
+          "start" : 399.54,
+          "word" : " her"
+        },
+        {
+          "end" : 399.78,
+          "start" : 399.66,
+          "word" : " old"
+        },
+        {
+          "end" : 399.96,
+          "start" : 399.78,
+          "word" : " room?"
+        }
+      ]
+    },
+    {
+      "end" : 400.92,
+      "start" : 400.02,
+      "text" : " No.",
+      "words" : [
+        {
+          "end" : 400.8,
+          "start" : 400.02,
+          "word" : " No."
+        }
+      ]
+    },
+    {
+      "end" : 403.86,
+      "start" : 402,
+      "text" : " It's not the room.",
+      "words" : [
+        {
+          "end" : 403.38,
+          "start" : 402,
+          "word" : " It's"
+        },
+        {
+          "end" : 403.44,
+          "start" : 403.38,
+          "word" : " not"
+        },
+        {
+          "end" : 403.5,
+          "start" : 403.44,
+          "word" : " the"
+        },
+        {
+          "end" : 403.8,
+          "start" : 403.5,
+          "word" : " room."
+        }
+      ]
+    }
+  ],
+  "text" : "Mom! Dad! Bingo! Ruby! That one can go. Yes, boss. Thanks, babe. Why are you crying? Oh, it's just this room, sweetheart. How does a room make you cry? Well, I guess it's not the room. It's who's been in it? Oh. This was your first bed? Yeah, then I moved into my room. And then it was Bingo's first bed. Then she moved into my room. And now it's no one's. All right, so we're dumping the cot. Mm hmm. Okay, okay. Okay, you see it. Mum, what's this room going to be now? It'll just be a spare room. Can it be my bedroom? What? You two want to change bedrooms? No, no, just me. I'll move into this room, and bingo will stay in that room. Then we'll each have our own bedroom. Well, okay. Hooray! As long as you're sure. Okay. Done. Dad, can you move Bluey's bed into here, please? Oh, what? This episode of Blue is called Bedroom. Bingo. Can the watermelon rug go in my room? Um, okay, but can we have a rug race? first first Yeah. Race to go. I'm in the lead. I'm in the lead. Okay. Ah, no! Okay, bed's in. Thanks, big fella. Don't call me, big fella. Hey, big fella, can you move my bed? Oh, man. Uh, yeah. Phew. Done. Thanks, Dad. Hey, bingo, you moved your bed to where mine was. Yeah. Is that okay? Sure, that's fine. I did it so he still watch Malcolm? Oh, yeah, good one. What's he doing? Not much. Come on, Malcolm. Do something. Oh, he heard us. Okay, these teddies are all mine, and these are all mine. Yes, now. What about Gloria? Yes, what about Gloria? She was a Christmas present to me from Granddad. But you didn't get a Christmas present from Granddad. 'Cause he forgot I was born. Yes, he forgot you were born. So you said, It's okay, Bingo. She can be both of us. Yes, that's right. So, whose room should she go in? Hmm... She can go to yours. Thanks, Bluey. But how about she sleeps over at yours tonight? Oh, okay. Lily? Who keeps Lampy? Oh, um, you can keep her. No, it's okay. You take lampy. Thanks. But can we play asleep awake? Oh, okay. Uh, see? Oh, wait, that. A see? Oi, that. That's it. Wait, wait, wait, wait, wait, wait, wait, wait, wait, wait. Okay, kids, in the bed. Come on. Big D's ready for knockoff. Hey, hey, hey, where you going? Oh, yeah, I forgot. Night, Bluey. Night, bingo. Sleep tight. You too. Don't let the bed bugs bite. Take care of Gloria. And Lampy. Yes, I will, and. All right, come on, come on. You all set, Bluey? Yep. Excited? Night. Night. Night. Ooh. Tell Bingo to say good night to Malcolm for me. Okay. Night, bingo. Good night. Clear. Bingo. Bluey wants you to say good night to Malcolm for her. Ooh, okay. Good night from Louie, Malcolm, because he might be wondering where I am. Okay, come on. Into bed. Night, bingo. Night. Now, off to sleep, honey. Okay, Mum. Oh, yeah. Couch. Biscuits. Careful. What's going on? It's okay. Bingo said I can have them. It's bedtime, kids. Come on. You should have done this earlier. But Blue needs books? Come on, hurry up. There, done. Night. Night. Bingo. It's okay. She can have it. Okay, that's the last thing. No more leaving your rooms, OK? It's bedtime. Okay, Mama. Oh. Hmm? Oh, yeah. Sorry, Gloria, I've got your buttle. Bags are! Ah, again. Ah, too good. F What is going on here? I didn't leave the room. Well, no messages, either. Come on, it's bedtime. Okay. Are you okay, sweetie? I'm just not sure I've got everything I need. What? You've got your bed, you've got your books and a rug. You've even got the ladder. What else do you need? How about one last message? Good night, Missy. Good night, Leila. Good night, Grandpa Bob. Wherever you are. Ooh. All good? All good, big fella. But you'll have to move Bluey's bed back in the morning. Oh, what? Does she miss her old room? No. It's not the room."
+}

@@ -1,0 +1,4740 @@
+{
+  "language" : "en-US",
+  "segments" : [
+    {
+      "end" : 18.12,
+      "start" : 10.74,
+      "text" : "Dad! Bingo!",
+      "words" : [
+        {
+          "end" : 12.6,
+          "start" : 10.74,
+          "word" : "Dad!"
+        },
+        {
+          "end" : 18.06,
+          "start" : 12.6,
+          "word" : " Bingo!"
+        }
+      ]
+    },
+    {
+      "end" : 23.76,
+      "start" : 21.84,
+      "text" : " Mummy!",
+      "words" : [
+        {
+          "end" : 23.7,
+          "start" : 21.84,
+          "word" : " Mummy!"
+        }
+      ]
+    },
+    {
+      "end" : 27.72,
+      "start" : 26.76,
+      "text" : " Excuse me?",
+      "words" : [
+        {
+          "end" : 27.36,
+          "start" : 26.76,
+          "word" : " Excuse"
+        },
+        {
+          "end" : 27.66,
+          "start" : 27.36,
+          "word" : " me?"
+        }
+      ]
+    },
+    {
+      "end" : 29.04,
+      "start" : 27.72,
+      "text" : " Yes, over here.",
+      "words" : [
+        {
+          "end" : 28.5,
+          "start" : 27.72,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 28.74,
+          "start" : 28.5,
+          "word" : " over"
+        },
+        {
+          "end" : 28.98,
+          "start" : 28.74,
+          "word" : " here."
+        }
+      ]
+    },
+    {
+      "end" : 30.96,
+      "start" : 29.04,
+      "text" : " Ooh, I eat crown.",
+      "words" : [
+        {
+          "end" : 29.82,
+          "start" : 29.04,
+          "word" : " Ooh,"
+        },
+        {
+          "end" : 30,
+          "start" : 29.82,
+          "word" : " I"
+        },
+        {
+          "end" : 30.24,
+          "start" : 30,
+          "word" : " eat"
+        },
+        {
+          "end" : 30.9,
+          "start" : 30.24,
+          "word" : " crown."
+        }
+      ]
+    },
+    {
+      "end" : 31.8,
+      "start" : 30.96,
+      "text" : " Oops.",
+      "words" : [
+        {
+          "end" : 31.74,
+          "start" : 30.96,
+          "word" : " Oops."
+        }
+      ]
+    },
+    {
+      "end" : 34.68,
+      "start" : 32.46,
+      "text" : " Oh, yes.",
+      "words" : [
+        {
+          "end" : 34.02,
+          "start" : 32.46,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 34.62,
+          "start" : 34.02,
+          "word" : " yes."
+        }
+      ]
+    },
+    {
+      "end" : 36.18,
+      "start" : 34.68,
+      "text" : " Can we get the bill, please?",
+      "words" : [
+        {
+          "end" : 35.1,
+          "start" : 34.68,
+          "word" : " Can"
+        },
+        {
+          "end" : 35.28,
+          "start" : 35.1,
+          "word" : " we"
+        },
+        {
+          "end" : 35.4,
+          "start" : 35.28,
+          "word" : " get"
+        },
+        {
+          "end" : 35.52,
+          "start" : 35.4,
+          "word" : " the"
+        },
+        {
+          "end" : 35.88,
+          "start" : 35.52,
+          "word" : " bill,"
+        },
+        {
+          "end" : 36.06,
+          "start" : 35.88,
+          "word" : " please?"
+        }
+      ]
+    },
+    {
+      "end" : 38.88,
+      "start" : 36.3,
+      "text" : " Can we get that?",
+      "words" : [
+        {
+          "end" : 37.56,
+          "start" : 36.3,
+          "word" : " Can"
+        },
+        {
+          "end" : 37.8,
+          "start" : 37.56,
+          "word" : " we"
+        },
+        {
+          "end" : 37.98,
+          "start" : 37.8,
+          "word" : " get"
+        },
+        {
+          "end" : 38.76,
+          "start" : 37.98,
+          "word" : " that?"
+        }
+      ]
+    },
+    {
+      "end" : 40.26,
+      "start" : 38.88,
+      "text" : " Louie, inside voice.",
+      "words" : [
+        {
+          "end" : 39.66,
+          "start" : 38.88,
+          "word" : " Louie,"
+        },
+        {
+          "end" : 39.96,
+          "start" : 39.66,
+          "word" : " inside"
+        },
+        {
+          "end" : 40.2,
+          "start" : 39.96,
+          "word" : " voice."
+        }
+      ]
+    },
+    {
+      "end" : 43.02,
+      "start" : 40.26,
+      "text" : " Ooh, can we get the beer?",
+      "words" : [
+        {
+          "end" : 41.4,
+          "start" : 40.26,
+          "word" : " Ooh,"
+        },
+        {
+          "end" : 41.64,
+          "start" : 41.4,
+          "word" : " can"
+        },
+        {
+          "end" : 41.82,
+          "start" : 41.64,
+          "word" : " we"
+        },
+        {
+          "end" : 42,
+          "start" : 41.82,
+          "word" : " get"
+        },
+        {
+          "end" : 42.3,
+          "start" : 42,
+          "word" : " the"
+        },
+        {
+          "end" : 42.9,
+          "start" : 42.3,
+          "word" : " beer?"
+        }
+      ]
+    },
+    {
+      "end" : 44.58,
+      "start" : 43.02,
+      "text" : " Is Bingo gonna eat that chip?",
+      "words" : [
+        {
+          "end" : 43.44,
+          "start" : 43.02,
+          "word" : " Is"
+        },
+        {
+          "end" : 43.86,
+          "start" : 43.44,
+          "word" : " Bingo"
+        },
+        {
+          "end" : 44.04,
+          "start" : 43.86,
+          "word" : " gonna"
+        },
+        {
+          "end" : 44.22,
+          "start" : 44.04,
+          "word" : " eat"
+        },
+        {
+          "end" : 44.28,
+          "start" : 44.22,
+          "word" : " that"
+        },
+        {
+          "end" : 44.52,
+          "start" : 44.28,
+          "word" : " chip?"
+        }
+      ]
+    },
+    {
+      "end" : 46.56,
+      "start" : 44.58,
+      "text" : " Uh, no, I think she's finished.",
+      "words" : [
+        {
+          "end" : 45.42,
+          "start" : 44.58,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 45.78,
+          "start" : 45.42,
+          "word" : " no,"
+        },
+        {
+          "end" : 45.96,
+          "start" : 45.78,
+          "word" : " I"
+        },
+        {
+          "end" : 46.14,
+          "start" : 45.96,
+          "word" : " think"
+        },
+        {
+          "end" : 46.38,
+          "start" : 46.14,
+          "word" : " she's"
+        },
+        {
+          "end" : 46.5,
+          "start" : 46.38,
+          "word" : " finished."
+        }
+      ]
+    },
+    {
+      "end" : 47.94,
+      "start" : 46.56,
+      "text" : " Scab.",
+      "words" : [
+        {
+          "end" : 47.88,
+          "start" : 46.56,
+          "word" : " Scab."
+        }
+      ]
+    },
+    {
+      "end" : 49.26,
+      "start" : 47.94,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 49.14,
+          "start" : 47.94,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 50.88,
+      "start" : 49.26,
+      "text" : " Hey, where's my chick?",
+      "words" : [
+        {
+          "end" : 50.16,
+          "start" : 49.26,
+          "word" : " Hey,"
+        },
+        {
+          "end" : 50.46,
+          "start" : 50.16,
+          "word" : " where's"
+        },
+        {
+          "end" : 50.52,
+          "start" : 50.46,
+          "word" : " my"
+        },
+        {
+          "end" : 50.82,
+          "start" : 50.52,
+          "word" : " chick?"
+        }
+      ]
+    },
+    {
+      "end" : 52.86,
+      "start" : 50.88,
+      "text" : " Daddy.",
+      "words" : [
+        {
+          "end" : 52.8,
+          "start" : 50.88,
+          "word" : " Daddy."
+        }
+      ]
+    },
+    {
+      "end" : 54.12,
+      "start" : 52.86,
+      "text" : " What?",
+      "words" : [
+        {
+          "end" : 54,
+          "start" : 52.86,
+          "word" : " What?"
+        }
+      ]
+    },
+    {
+      "end" : 57.24,
+      "start" : 54.6,
+      "text" : " Are you saving that to me?",
+      "words" : [
+        {
+          "end" : 55.86,
+          "start" : 54.6,
+          "word" : " Are"
+        },
+        {
+          "end" : 56.1,
+          "start" : 55.86,
+          "word" : " you"
+        },
+        {
+          "end" : 56.58,
+          "start" : 56.1,
+          "word" : " saving"
+        },
+        {
+          "end" : 56.7,
+          "start" : 56.58,
+          "word" : " that"
+        },
+        {
+          "end" : 56.88,
+          "start" : 56.7,
+          "word" : " to"
+        },
+        {
+          "end" : 57.18,
+          "start" : 56.88,
+          "word" : " me?"
+        }
+      ]
+    },
+    {
+      "end" : 58.14,
+      "start" : 57.24,
+      "text" : " I know.",
+      "words" : [
+        {
+          "end" : 57.84,
+          "start" : 57.24,
+          "word" : " I"
+        },
+        {
+          "end" : 58.08,
+          "start" : 57.84,
+          "word" : " know."
+        }
+      ]
+    },
+    {
+      "end" : 59.94,
+      "start" : 58.14,
+      "text" : " I said I was sorry, kid.",
+      "words" : [
+        {
+          "end" : 58.92,
+          "start" : 58.14,
+          "word" : " I"
+        },
+        {
+          "end" : 59.04,
+          "start" : 58.92,
+          "word" : " said"
+        },
+        {
+          "end" : 59.28,
+          "start" : 59.04,
+          "word" : " I"
+        },
+        {
+          "end" : 59.34,
+          "start" : 59.28,
+          "word" : " was"
+        },
+        {
+          "end" : 59.58,
+          "start" : 59.34,
+          "word" : " sorry,"
+        },
+        {
+          "end" : 59.82,
+          "start" : 59.58,
+          "word" : " kid."
+        }
+      ]
+    },
+    {
+      "end" : 61.56,
+      "start" : 59.94,
+      "text" : " It's my fault.",
+      "words" : [
+        {
+          "end" : 60.72,
+          "start" : 59.94,
+          "word" : " It's"
+        },
+        {
+          "end" : 60.84,
+          "start" : 60.72,
+          "word" : " my"
+        },
+        {
+          "end" : 61.5,
+          "start" : 60.84,
+          "word" : " fault."
+        }
+      ]
+    },
+    {
+      "end" : 62.76,
+      "start" : 61.56,
+      "text" : " I thought you'd finished.",
+      "words" : [
+        {
+          "end" : 62.04,
+          "start" : 61.56,
+          "word" : " I"
+        },
+        {
+          "end" : 62.16,
+          "start" : 62.04,
+          "word" : " thought"
+        },
+        {
+          "end" : 62.46,
+          "start" : 62.16,
+          "word" : " you'd"
+        },
+        {
+          "end" : 62.7,
+          "start" : 62.46,
+          "word" : " finished."
+        }
+      ]
+    },
+    {
+      "end" : 65.58,
+      "start" : 62.76,
+      "text" : " Oh, you still very hungry.",
+      "words" : [
+        {
+          "end" : 64.14,
+          "start" : 62.76,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 64.26,
+          "start" : 64.14,
+          "word" : " you"
+        },
+        {
+          "end" : 64.62,
+          "start" : 64.26,
+          "word" : " still"
+        },
+        {
+          "end" : 64.98,
+          "start" : 64.62,
+          "word" : " very"
+        },
+        {
+          "end" : 65.46,
+          "start" : 64.98,
+          "word" : " hungry."
+        }
+      ]
+    },
+    {
+      "end" : 68.82,
+      "start" : 66,
+      "text" : " How can we make it up to you, bingo?",
+      "words" : [
+        {
+          "end" : 67.26,
+          "start" : 66,
+          "word" : " How"
+        },
+        {
+          "end" : 67.44,
+          "start" : 67.26,
+          "word" : " can"
+        },
+        {
+          "end" : 67.56,
+          "start" : 67.44,
+          "word" : " we"
+        },
+        {
+          "end" : 67.68,
+          "start" : 67.56,
+          "word" : " make"
+        },
+        {
+          "end" : 67.8,
+          "start" : 67.68,
+          "word" : " it"
+        },
+        {
+          "end" : 67.92,
+          "start" : 67.8,
+          "word" : " up"
+        },
+        {
+          "end" : 68.04,
+          "start" : 67.92,
+          "word" : " to"
+        },
+        {
+          "end" : 68.22,
+          "start" : 68.04,
+          "word" : " you,"
+        },
+        {
+          "end" : 68.76,
+          "start" : 68.22,
+          "word" : " bingo?"
+        }
+      ]
+    },
+    {
+      "end" : 70.2,
+      "start" : 68.82,
+      "text" : " Yeah, name your price.",
+      "words" : [
+        {
+          "end" : 69.48,
+          "start" : 68.82,
+          "word" : " Yeah,"
+        },
+        {
+          "end" : 69.66,
+          "start" : 69.48,
+          "word" : " name"
+        },
+        {
+          "end" : 69.84,
+          "start" : 69.66,
+          "word" : " your"
+        },
+        {
+          "end" : 70.14,
+          "start" : 69.84,
+          "word" : " price."
+        }
+      ]
+    },
+    {
+      "end" : 71.46,
+      "start" : 70.2,
+      "text" : " I know.",
+      "words" : [
+        {
+          "end" : 71.16,
+          "start" : 70.2,
+          "word" : " I"
+        },
+        {
+          "end" : 71.4,
+          "start" : 71.16,
+          "word" : " know."
+        }
+      ]
+    },
+    {
+      "end" : 73.02,
+      "start" : 71.46,
+      "text" : " serious.",
+      "words" : [
+        {
+          "end" : 72.9,
+          "start" : 71.46,
+          "word" : " serious."
+        }
+      ]
+    },
+    {
+      "end" : 74.94,
+      "start" : 73.02,
+      "text" : " Dance mode.",
+      "words" : [
+        {
+          "end" : 74.22,
+          "start" : 73.02,
+          "word" : " Dance"
+        },
+        {
+          "end" : 74.88,
+          "start" : 74.22,
+          "word" : " mode."
+        }
+      ]
+    },
+    {
+      "end" : 77.46,
+      "start" : 74.94,
+      "text" : " Oh, not dance mode.",
+      "words" : [
+        {
+          "end" : 76.08,
+          "start" : 74.94,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 76.26,
+          "start" : 76.08,
+          "word" : " not"
+        },
+        {
+          "end" : 76.86,
+          "start" : 76.26,
+          "word" : " dance"
+        },
+        {
+          "end" : 77.4,
+          "start" : 76.86,
+          "word" : " mode."
+        }
+      ]
+    },
+    {
+      "end" : 81.36,
+      "start" : 77.88,
+      "text" : " This appetite is very good. That's nice.",
+      "words" : [
+        {
+          "end" : 79.14,
+          "start" : 77.88,
+          "word" : " This"
+        },
+        {
+          "end" : 79.74,
+          "start" : 79.14,
+          "word" : " appetite"
+        },
+        {
+          "end" : 79.86,
+          "start" : 79.74,
+          "word" : " is"
+        },
+        {
+          "end" : 79.98,
+          "start" : 79.86,
+          "word" : " very"
+        },
+        {
+          "end" : 80.7,
+          "start" : 79.98,
+          "word" : " good."
+        },
+        {
+          "end" : 80.94,
+          "start" : 80.7,
+          "word" : " That's"
+        },
+        {
+          "end" : 81.3,
+          "start" : 80.94,
+          "word" : " nice."
+        }
+      ]
+    },
+    {
+      "end" : 83.34,
+      "start" : 81.36,
+      "text" : " You're so excited.",
+      "words" : [
+        {
+          "end" : 82.68,
+          "start" : 81.36,
+          "word" : " You're"
+        },
+        {
+          "end" : 82.86,
+          "start" : 82.68,
+          "word" : " so"
+        },
+        {
+          "end" : 83.28,
+          "start" : 82.86,
+          "word" : " excited."
+        }
+      ]
+    },
+    {
+      "end" : 84.54,
+      "start" : 83.34,
+      "text" : " Me too.",
+      "words" : [
+        {
+          "end" : 83.88,
+          "start" : 83.34,
+          "word" : " Me"
+        },
+        {
+          "end" : 84.42,
+          "start" : 83.88,
+          "word" : " too."
+        }
+      ]
+    },
+    {
+      "end" : 87.72,
+      "start" : 84.54,
+      "text" : " Right, you get three dance modes, bingo.",
+      "words" : [
+        {
+          "end" : 85.02,
+          "start" : 84.54,
+          "word" : " Right,"
+        },
+        {
+          "end" : 85.32,
+          "start" : 85.02,
+          "word" : " you"
+        },
+        {
+          "end" : 85.5,
+          "start" : 85.32,
+          "word" : " get"
+        },
+        {
+          "end" : 85.86,
+          "start" : 85.5,
+          "word" : " three"
+        },
+        {
+          "end" : 86.46,
+          "start" : 85.86,
+          "word" : " dance"
+        },
+        {
+          "end" : 87.06,
+          "start" : 86.46,
+          "word" : " modes,"
+        },
+        {
+          "end" : 87.66,
+          "start" : 87.06,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 88.62,
+      "start" : 87.72,
+      "text" : " And then that's it.",
+      "words" : [
+        {
+          "end" : 87.96,
+          "start" : 87.72,
+          "word" : " And"
+        },
+        {
+          "end" : 88.02,
+          "start" : 87.96,
+          "word" : " then"
+        },
+        {
+          "end" : 88.44,
+          "start" : 88.02,
+          "word" : " that's"
+        },
+        {
+          "end" : 88.56,
+          "start" : 88.44,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 89.1,
+      "start" : 88.62,
+      "text" : " Okay.",
+      "words" : [
+        {
+          "end" : 88.98,
+          "start" : 88.62,
+          "word" : " Okay."
+        }
+      ]
+    },
+    {
+      "end" : 91.56,
+      "start" : 89.4,
+      "text" : " Green dog, come on.",
+      "words" : [
+        {
+          "end" : 90.66,
+          "start" : 89.4,
+          "word" : " Green"
+        },
+        {
+          "end" : 91.14,
+          "start" : 90.66,
+          "word" : " dog,"
+        },
+        {
+          "end" : 91.32,
+          "start" : 91.14,
+          "word" : " come"
+        },
+        {
+          "end" : 91.5,
+          "start" : 91.32,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 96.42,
+      "start" : 94.56,
+      "text" : " There you go, it!",
+      "words" : [
+        {
+          "end" : 95.46,
+          "start" : 94.56,
+          "word" : " There"
+        },
+        {
+          "end" : 95.58,
+          "start" : 95.46,
+          "word" : " you"
+        },
+        {
+          "end" : 95.82,
+          "start" : 95.58,
+          "word" : " go,"
+        },
+        {
+          "end" : 96.36,
+          "start" : 95.82,
+          "word" : " it!"
+        }
+      ]
+    },
+    {
+      "end" : 98.82,
+      "start" : 96.42,
+      "text" : " Shall we put Mama's dance bar?",
+      "words" : [
+        {
+          "end" : 97.26,
+          "start" : 96.42,
+          "word" : " Shall"
+        },
+        {
+          "end" : 97.38,
+          "start" : 97.26,
+          "word" : " we"
+        },
+        {
+          "end" : 97.5,
+          "start" : 97.38,
+          "word" : " put"
+        },
+        {
+          "end" : 98.04,
+          "start" : 97.5,
+          "word" : " Mama's"
+        },
+        {
+          "end" : 98.1,
+          "start" : 98.04,
+          "word" : " dance"
+        },
+        {
+          "end" : 98.7,
+          "start" : 98.1,
+          "word" : " bar?"
+        }
+      ]
+    },
+    {
+      "end" : 100.8,
+      "start" : 98.82,
+      "text" : " Um, yes, OK.",
+      "words" : [
+        {
+          "end" : 99.9,
+          "start" : 98.82,
+          "word" : " Um,"
+        },
+        {
+          "end" : 100.26,
+          "start" : 99.9,
+          "word" : " yes,"
+        },
+        {
+          "end" : 100.74,
+          "start" : 100.26,
+          "word" : " OK."
+        }
+      ]
+    },
+    {
+      "end" : 101.58,
+      "start" : 100.8,
+      "text" : " I'll go it.",
+      "words" : [
+        {
+          "end" : 101.1,
+          "start" : 100.8,
+          "word" : " I'll"
+        },
+        {
+          "end" : 101.22,
+          "start" : 101.1,
+          "word" : " go"
+        },
+        {
+          "end" : 101.52,
+          "start" : 101.22,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 119.52,
+      "start" : 119.1,
+      "text" : " funny.",
+      "words" : [
+        {
+          "end" : 119.4,
+          "start" : 119.1,
+          "word" : " funny."
+        }
+      ]
+    },
+    {
+      "end" : 121.02,
+      "start" : 119.52,
+      "text" : " Still got it, babe.",
+      "words" : [
+        {
+          "end" : 120.3,
+          "start" : 119.52,
+          "word" : " Still"
+        },
+        {
+          "end" : 120.48,
+          "start" : 120.3,
+          "word" : " got"
+        },
+        {
+          "end" : 120.72,
+          "start" : 120.48,
+          "word" : " it,"
+        },
+        {
+          "end" : 120.9,
+          "start" : 120.72,
+          "word" : " babe."
+        }
+      ]
+    },
+    {
+      "end" : 122.34,
+      "start" : 121.02,
+      "text" : " You get yours.",
+      "words" : [
+        {
+          "end" : 121.68,
+          "start" : 121.02,
+          "word" : " You"
+        },
+        {
+          "end" : 121.98,
+          "start" : 121.68,
+          "word" : " get"
+        },
+        {
+          "end" : 122.22,
+          "start" : 121.98,
+          "word" : " yours."
+        }
+      ]
+    },
+    {
+      "end" : 127.44,
+      "start" : 122.34,
+      "text" : " Louie, the next dance murder's going to be mine to choose one, okay?",
+      "words" : [
+        {
+          "end" : 123.84,
+          "start" : 122.34,
+          "word" : " Louie,"
+        },
+        {
+          "end" : 124.2,
+          "start" : 123.84,
+          "word" : " the"
+        },
+        {
+          "end" : 124.44,
+          "start" : 124.2,
+          "word" : " next"
+        },
+        {
+          "end" : 124.74,
+          "start" : 124.44,
+          "word" : " dance"
+        },
+        {
+          "end" : 125.58,
+          "start" : 124.74,
+          "word" : " murder's"
+        },
+        {
+          "end" : 125.64,
+          "start" : 125.58,
+          "word" : " going"
+        },
+        {
+          "end" : 125.82,
+          "start" : 125.64,
+          "word" : " to"
+        },
+        {
+          "end" : 125.88,
+          "start" : 125.82,
+          "word" : " be"
+        },
+        {
+          "end" : 126.12,
+          "start" : 125.88,
+          "word" : " mine"
+        },
+        {
+          "end" : 126.48,
+          "start" : 126.12,
+          "word" : " to"
+        },
+        {
+          "end" : 126.84,
+          "start" : 126.48,
+          "word" : " choose"
+        },
+        {
+          "end" : 127.08,
+          "start" : 126.84,
+          "word" : " one,"
+        },
+        {
+          "end" : 127.38,
+          "start" : 127.08,
+          "word" : " okay?"
+        }
+      ]
+    },
+    {
+      "end" : 128.1,
+      "start" : 127.44,
+      "text" : " Not you.",
+      "words" : [
+        {
+          "end" : 127.8,
+          "start" : 127.44,
+          "word" : " Not"
+        },
+        {
+          "end" : 128.04,
+          "start" : 127.8,
+          "word" : " you."
+        }
+      ]
+    },
+    {
+      "end" : 128.94,
+      "start" : 128.1,
+      "text" : " Okay.",
+      "words" : [
+        {
+          "end" : 128.88,
+          "start" : 128.1,
+          "word" : " Okay."
+        }
+      ]
+    },
+    {
+      "end" : 135.06,
+      "start" : 131.94,
+      "text" : " Are you gonna use your dance riding here, bingo?",
+      "words" : [
+        {
+          "end" : 132.78,
+          "start" : 131.94,
+          "word" : " Are"
+        },
+        {
+          "end" : 132.96,
+          "start" : 132.78,
+          "word" : " you"
+        },
+        {
+          "end" : 133.14,
+          "start" : 132.96,
+          "word" : " gonna"
+        },
+        {
+          "end" : 133.38,
+          "start" : 133.14,
+          "word" : " use"
+        },
+        {
+          "end" : 133.56,
+          "start" : 133.38,
+          "word" : " your"
+        },
+        {
+          "end" : 133.74,
+          "start" : 133.56,
+          "word" : " dance"
+        },
+        {
+          "end" : 134.34,
+          "start" : 133.74,
+          "word" : " riding"
+        },
+        {
+          "end" : 134.64,
+          "start" : 134.34,
+          "word" : " here,"
+        },
+        {
+          "end" : 135,
+          "start" : 134.64,
+          "word" : " bingo?"
+        }
+      ]
+    },
+    {
+      "end" : 137.76,
+      "start" : 135.06,
+      "text" : " No, I want to save it for somewhere special.",
+      "words" : [
+        {
+          "end" : 135.78,
+          "start" : 135.06,
+          "word" : " No,"
+        },
+        {
+          "end" : 136.02,
+          "start" : 135.78,
+          "word" : " I"
+        },
+        {
+          "end" : 136.2,
+          "start" : 136.02,
+          "word" : " want"
+        },
+        {
+          "end" : 136.32,
+          "start" : 136.2,
+          "word" : " to"
+        },
+        {
+          "end" : 136.5,
+          "start" : 136.32,
+          "word" : " save"
+        },
+        {
+          "end" : 136.74,
+          "start" : 136.5,
+          "word" : " it"
+        },
+        {
+          "end" : 136.98,
+          "start" : 136.74,
+          "word" : " for"
+        },
+        {
+          "end" : 137.16,
+          "start" : 136.98,
+          "word" : " somewhere"
+        },
+        {
+          "end" : 137.7,
+          "start" : 137.16,
+          "word" : " special."
+        }
+      ]
+    },
+    {
+      "end" : 139.86,
+      "start" : 137.76,
+      "text" : " Plus, there's no music here.",
+      "words" : [
+        {
+          "end" : 138.96,
+          "start" : 137.76,
+          "word" : " Plus,"
+        },
+        {
+          "end" : 139.26,
+          "start" : 138.96,
+          "word" : " there's"
+        },
+        {
+          "end" : 139.38,
+          "start" : 139.26,
+          "word" : " no"
+        },
+        {
+          "end" : 139.56,
+          "start" : 139.38,
+          "word" : " music"
+        },
+        {
+          "end" : 139.8,
+          "start" : 139.56,
+          "word" : " here."
+        }
+      ]
+    },
+    {
+      "end" : 141.3,
+      "start" : 139.86,
+      "text" : " Oh, yeah.",
+      "words" : [
+        {
+          "end" : 141,
+          "start" : 139.86,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 141.18,
+          "start" : 141,
+          "word" : " yeah."
+        }
+      ]
+    },
+    {
+      "end" : 142.86,
+      "start" : 141.3,
+      "text" : " Ah, what a shame.",
+      "words" : [
+        {
+          "end" : 142.32,
+          "start" : 141.3,
+          "word" : " Ah,"
+        },
+        {
+          "end" : 142.44,
+          "start" : 142.32,
+          "word" : " what"
+        },
+        {
+          "end" : 142.56,
+          "start" : 142.44,
+          "word" : " a"
+        },
+        {
+          "end" : 142.8,
+          "start" : 142.56,
+          "word" : " shame."
+        }
+      ]
+    },
+    {
+      "end" : 144.06,
+      "start" : 142.86,
+      "text" : " Next, please.",
+      "words" : [
+        {
+          "end" : 143.82,
+          "start" : 142.86,
+          "word" : " Next,"
+        },
+        {
+          "end" : 144,
+          "start" : 143.82,
+          "word" : " please."
+        }
+      ]
+    },
+    {
+      "end" : 146.1,
+      "start" : 144.06,
+      "text" : " How can I help?",
+      "words" : [
+        {
+          "end" : 145.32,
+          "start" : 144.06,
+          "word" : " How"
+        },
+        {
+          "end" : 145.5,
+          "start" : 145.32,
+          "word" : " can"
+        },
+        {
+          "end" : 145.62,
+          "start" : 145.5,
+          "word" : " I"
+        },
+        {
+          "end" : 146.04,
+          "start" : 145.62,
+          "word" : " help?"
+        }
+      ]
+    },
+    {
+      "end" : 147.96,
+      "start" : 146.1,
+      "text" : " I just need to change the address on this?",
+      "words" : [
+        {
+          "end" : 146.64,
+          "start" : 146.1,
+          "word" : " I"
+        },
+        {
+          "end" : 146.76,
+          "start" : 146.64,
+          "word" : " just"
+        },
+        {
+          "end" : 146.88,
+          "start" : 146.76,
+          "word" : " need"
+        },
+        {
+          "end" : 147,
+          "start" : 146.88,
+          "word" : " to"
+        },
+        {
+          "end" : 147.12,
+          "start" : 147,
+          "word" : " change"
+        },
+        {
+          "end" : 147.36,
+          "start" : 147.12,
+          "word" : " the"
+        },
+        {
+          "end" : 147.54,
+          "start" : 147.36,
+          "word" : " address"
+        },
+        {
+          "end" : 147.72,
+          "start" : 147.54,
+          "word" : " on"
+        },
+        {
+          "end" : 147.9,
+          "start" : 147.72,
+          "word" : " this?"
+        }
+      ]
+    },
+    {
+      "end" : 150.9,
+      "start" : 147.96,
+      "text" : " Okay, I'll need to see two forms of ID, please.",
+      "words" : [
+        {
+          "end" : 148.68,
+          "start" : 147.96,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 149.22,
+          "start" : 148.68,
+          "word" : " I'll"
+        },
+        {
+          "end" : 149.28,
+          "start" : 149.22,
+          "word" : " need"
+        },
+        {
+          "end" : 149.4,
+          "start" : 149.28,
+          "word" : " to"
+        },
+        {
+          "end" : 149.52,
+          "start" : 149.4,
+          "word" : " see"
+        },
+        {
+          "end" : 149.88,
+          "start" : 149.52,
+          "word" : " two"
+        },
+        {
+          "end" : 150.12,
+          "start" : 149.88,
+          "word" : " forms"
+        },
+        {
+          "end" : 150.24,
+          "start" : 150.12,
+          "word" : " of"
+        },
+        {
+          "end" : 150.66,
+          "start" : 150.24,
+          "word" : " ID,"
+        },
+        {
+          "end" : 150.84,
+          "start" : 150.66,
+          "word" : " please."
+        }
+      ]
+    },
+    {
+      "end" : 152.34,
+      "start" : 150.9,
+      "text" : " Two...",
+      "words" : [
+        {
+          "end" : 152.22,
+          "start" : 150.9,
+          "word" : " Two..."
+        }
+      ]
+    },
+    {
+      "end" : 153.12,
+      "start" : 152.34,
+      "text" : " Oh, hang on.",
+      "words" : [
+        {
+          "end" : 152.58,
+          "start" : 152.34,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 152.82,
+          "start" : 152.58,
+          "word" : " hang"
+        },
+        {
+          "end" : 153.06,
+          "start" : 152.82,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 153.84,
+      "start" : 153.12,
+      "text" : " Let me have a look.",
+      "words" : [
+        {
+          "end" : 153.3,
+          "start" : 153.12,
+          "word" : " Let"
+        },
+        {
+          "end" : 153.42,
+          "start" : 153.3,
+          "word" : " me"
+        },
+        {
+          "end" : 153.54,
+          "start" : 153.42,
+          "word" : " have"
+        },
+        {
+          "end" : 153.66,
+          "start" : 153.54,
+          "word" : " a"
+        },
+        {
+          "end" : 153.78,
+          "start" : 153.66,
+          "word" : " look."
+        }
+      ]
+    },
+    {
+      "end" : 157.14,
+      "start" : 155.1,
+      "text" : " Ooh, music.",
+      "words" : [
+        {
+          "end" : 156.6,
+          "start" : 155.1,
+          "word" : " Ooh,"
+        },
+        {
+          "end" : 157.02,
+          "start" : 156.6,
+          "word" : " music."
+        }
+      ]
+    },
+    {
+      "end" : 160.38,
+      "start" : 157.14,
+      "text" : " Bingo, can I please use dance mode on your dad?",
+      "words" : [
+        {
+          "end" : 158.28,
+          "start" : 157.14,
+          "word" : " Bingo,"
+        },
+        {
+          "end" : 158.52,
+          "start" : 158.28,
+          "word" : " can"
+        },
+        {
+          "end" : 158.7,
+          "start" : 158.52,
+          "word" : " I"
+        },
+        {
+          "end" : 158.82,
+          "start" : 158.7,
+          "word" : " please"
+        },
+        {
+          "end" : 159.12,
+          "start" : 158.82,
+          "word" : " use"
+        },
+        {
+          "end" : 159.48,
+          "start" : 159.12,
+          "word" : " dance"
+        },
+        {
+          "end" : 159.72,
+          "start" : 159.48,
+          "word" : " mode"
+        },
+        {
+          "end" : 159.96,
+          "start" : 159.72,
+          "word" : " on"
+        },
+        {
+          "end" : 160.08,
+          "start" : 159.96,
+          "word" : " your"
+        },
+        {
+          "end" : 160.26,
+          "start" : 160.08,
+          "word" : " dad?"
+        }
+      ]
+    },
+    {
+      "end" : 164.1,
+      "start" : 160.38,
+      "text" : " Uh, well, it's just, please.",
+      "words" : [
+        {
+          "end" : 162.06,
+          "start" : 160.38,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 162.42,
+          "start" : 162.06,
+          "word" : " well,"
+        },
+        {
+          "end" : 162.78,
+          "start" : 162.42,
+          "word" : " it's"
+        },
+        {
+          "end" : 163.8,
+          "start" : 162.78,
+          "word" : " just,"
+        },
+        {
+          "end" : 163.98,
+          "start" : 163.8,
+          "word" : " please."
+        }
+      ]
+    },
+    {
+      "end" : 167.16,
+      "start" : 164.16,
+      "text" : " Okay, yes.",
+      "words" : [
+        {
+          "end" : 166.56,
+          "start" : 165.06,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 167.1,
+          "start" : 166.56,
+          "word" : " yes."
+        }
+      ]
+    },
+    {
+      "end" : 169.08,
+      "start" : 167.16,
+      "text" : " Thank you, thank you, thank you.",
+      "words" : [
+        {
+          "end" : 168.18,
+          "start" : 167.16,
+          "word" : " Thank"
+        },
+        {
+          "end" : 168.36,
+          "start" : 168.18,
+          "word" : " you,"
+        },
+        {
+          "end" : 168.48,
+          "start" : 168.36,
+          "word" : " thank"
+        },
+        {
+          "end" : 168.66,
+          "start" : 168.48,
+          "word" : " you,"
+        },
+        {
+          "end" : 168.78,
+          "start" : 168.66,
+          "word" : " thank"
+        },
+        {
+          "end" : 169.02,
+          "start" : 168.78,
+          "word" : " you."
+        }
+      ]
+    },
+    {
+      "end" : 170.52,
+      "start" : 169.08,
+      "text" : " Well, I've got my gym card.",
+      "words" : [
+        {
+          "end" : 169.56,
+          "start" : 169.08,
+          "word" : " Well,"
+        },
+        {
+          "end" : 169.74,
+          "start" : 169.56,
+          "word" : " I've"
+        },
+        {
+          "end" : 169.8,
+          "start" : 169.74,
+          "word" : " got"
+        },
+        {
+          "end" : 169.92,
+          "start" : 169.8,
+          "word" : " my"
+        },
+        {
+          "end" : 170.04,
+          "start" : 169.92,
+          "word" : " gym"
+        },
+        {
+          "end" : 170.46,
+          "start" : 170.04,
+          "word" : " card."
+        }
+      ]
+    },
+    {
+      "end" : 172.08,
+      "start" : 170.52,
+      "text" : " I sort of got my picture on it.",
+      "words" : [
+        {
+          "end" : 170.7,
+          "start" : 170.52,
+          "word" : " I"
+        },
+        {
+          "end" : 171.06,
+          "start" : 170.7,
+          "word" : " sort"
+        },
+        {
+          "end" : 171.3,
+          "start" : 171.06,
+          "word" : " of"
+        },
+        {
+          "end" : 171.42,
+          "start" : 171.3,
+          "word" : " got"
+        },
+        {
+          "end" : 171.54,
+          "start" : 171.42,
+          "word" : " my"
+        },
+        {
+          "end" : 171.66,
+          "start" : 171.54,
+          "word" : " picture"
+        },
+        {
+          "end" : 171.84,
+          "start" : 171.66,
+          "word" : " on"
+        },
+        {
+          "end" : 172.02,
+          "start" : 171.84,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 174.6,
+      "start" : 172.08,
+      "text" : " Uh, no, I can't use a gym card, mate.",
+      "words" : [
+        {
+          "end" : 172.86,
+          "start" : 172.08,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 173.16,
+          "start" : 172.86,
+          "word" : " no,"
+        },
+        {
+          "end" : 173.28,
+          "start" : 173.16,
+          "word" : " I"
+        },
+        {
+          "end" : 173.52,
+          "start" : 173.28,
+          "word" : " can't"
+        },
+        {
+          "end" : 173.64,
+          "start" : 173.52,
+          "word" : " use"
+        },
+        {
+          "end" : 173.82,
+          "start" : 173.64,
+          "word" : " a"
+        },
+        {
+          "end" : 174,
+          "start" : 173.82,
+          "word" : " gym"
+        },
+        {
+          "end" : 174.36,
+          "start" : 174,
+          "word" : " card,"
+        },
+        {
+          "end" : 174.54,
+          "start" : 174.36,
+          "word" : " mate."
+        }
+      ]
+    },
+    {
+      "end" : 176.1,
+      "start" : 174.6,
+      "text" : " Oh, no.",
+      "words" : [
+        {
+          "end" : 175.74,
+          "start" : 174.6,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 176.04,
+          "start" : 175.74,
+          "word" : " no."
+        }
+      ]
+    },
+    {
+      "end" : 177.66,
+      "start" : 176.1,
+      "text" : " Dance mode.",
+      "words" : [
+        {
+          "end" : 177.12,
+          "start" : 176.1,
+          "word" : " Dance"
+        },
+        {
+          "end" : 177.6,
+          "start" : 177.12,
+          "word" : " mode."
+        }
+      ]
+    },
+    {
+      "end" : 182.22,
+      "start" : 180.66,
+      "text" : " Uh, are you OK?",
+      "words" : [
+        {
+          "end" : 181.2,
+          "start" : 180.66,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 181.62,
+          "start" : 181.2,
+          "word" : " are"
+        },
+        {
+          "end" : 181.74,
+          "start" : 181.62,
+          "word" : " you"
+        },
+        {
+          "end" : 182.16,
+          "start" : 181.74,
+          "word" : " OK?"
+        }
+      ]
+    },
+    {
+      "end" : 183.18,
+      "start" : 182.22,
+      "text" : " I'm fine.",
+      "words" : [
+        {
+          "end" : 182.88,
+          "start" : 182.22,
+          "word" : " I'm"
+        },
+        {
+          "end" : 183.06,
+          "start" : 182.88,
+          "word" : " fine."
+        }
+      ]
+    },
+    {
+      "end" : 184.02,
+      "start" : 183.18,
+      "text" : " Just ignore this.",
+      "words" : [
+        {
+          "end" : 183.3,
+          "start" : 183.18,
+          "word" : " Just"
+        },
+        {
+          "end" : 183.72,
+          "start" : 183.3,
+          "word" : " ignore"
+        },
+        {
+          "end" : 183.96,
+          "start" : 183.72,
+          "word" : " this."
+        }
+      ]
+    },
+    {
+      "end" : 185.94,
+      "start" : 184.02,
+      "text" : " Now, about my.",
+      "words" : [
+        {
+          "end" : 184.5,
+          "start" : 184.02,
+          "word" : " Now,"
+        },
+        {
+          "end" : 185.04,
+          "start" : 184.5,
+          "word" : " about"
+        },
+        {
+          "end" : 185.88,
+          "start" : 185.04,
+          "word" : " my."
+        }
+      ]
+    },
+    {
+      "end" : 188.46,
+      "start" : 185.94,
+      "text" : " Oh I'm sorry, we can only accept.",
+      "words" : [
+        {
+          "end" : 186.18,
+          "start" : 185.94,
+          "word" : " Oh"
+        },
+        {
+          "end" : 186.84,
+          "start" : 186.18,
+          "word" : " I'm"
+        },
+        {
+          "end" : 187.08,
+          "start" : 186.84,
+          "word" : " sorry,"
+        },
+        {
+          "end" : 187.32,
+          "start" : 187.08,
+          "word" : " we"
+        },
+        {
+          "end" : 187.62,
+          "start" : 187.32,
+          "word" : " can"
+        },
+        {
+          "end" : 187.74,
+          "start" : 187.62,
+          "word" : " only"
+        },
+        {
+          "end" : 188.4,
+          "start" : 187.74,
+          "word" : " accept."
+        }
+      ]
+    },
+    {
+      "end" : 191.28,
+      "start" : 188.46,
+      "text" : " Look, if you could just stop dancing for a moment.",
+      "words" : [
+        {
+          "end" : 189.18,
+          "start" : 188.46,
+          "word" : " Look,"
+        },
+        {
+          "end" : 189.42,
+          "start" : 189.18,
+          "word" : " if"
+        },
+        {
+          "end" : 189.6,
+          "start" : 189.42,
+          "word" : " you"
+        },
+        {
+          "end" : 189.72,
+          "start" : 189.6,
+          "word" : " could"
+        },
+        {
+          "end" : 189.9,
+          "start" : 189.72,
+          "word" : " just"
+        },
+        {
+          "end" : 190.14,
+          "start" : 189.9,
+          "word" : " stop"
+        },
+        {
+          "end" : 190.44,
+          "start" : 190.14,
+          "word" : " dancing"
+        },
+        {
+          "end" : 190.74,
+          "start" : 190.44,
+          "word" : " for"
+        },
+        {
+          "end" : 190.86,
+          "start" : 190.74,
+          "word" : " a"
+        },
+        {
+          "end" : 191.22,
+          "start" : 190.86,
+          "word" : " moment."
+        }
+      ]
+    },
+    {
+      "end" : 192.96,
+      "start" : 191.28,
+      "text" : " Good, mate.",
+      "words" : [
+        {
+          "end" : 192.6,
+          "start" : 191.28,
+          "word" : " Good,"
+        },
+        {
+          "end" : 192.84,
+          "start" : 192.6,
+          "word" : " mate."
+        }
+      ]
+    },
+    {
+      "end" : 199.14,
+      "start" : 195.96,
+      "text" : " That was gloria.",
+      "words" : [
+        {
+          "end" : 197.7,
+          "start" : 196.44,
+          "word" : " That"
+        },
+        {
+          "end" : 198,
+          "start" : 197.7,
+          "word" : " was"
+        },
+        {
+          "end" : 199.08,
+          "start" : 198,
+          "word" : " gloria."
+        }
+      ]
+    },
+    {
+      "end" : 200.34,
+      "start" : 199.14,
+      "text" : " Yeah, yeah.",
+      "words" : [
+        {
+          "end" : 199.86,
+          "start" : 199.14,
+          "word" : " Yeah,"
+        },
+        {
+          "end" : 200.28,
+          "start" : 199.86,
+          "word" : " yeah."
+        }
+      ]
+    },
+    {
+      "end" : 203.46,
+      "start" : 200.34,
+      "text" : " When are you gonna use your last dance, my video?",
+      "words" : [
+        {
+          "end" : 201.06,
+          "start" : 200.34,
+          "word" : " When"
+        },
+        {
+          "end" : 201.24,
+          "start" : 201.06,
+          "word" : " are"
+        },
+        {
+          "end" : 201.3,
+          "start" : 201.24,
+          "word" : " you"
+        },
+        {
+          "end" : 201.48,
+          "start" : 201.3,
+          "word" : " gonna"
+        },
+        {
+          "end" : 201.72,
+          "start" : 201.48,
+          "word" : " use"
+        },
+        {
+          "end" : 201.9,
+          "start" : 201.72,
+          "word" : " your"
+        },
+        {
+          "end" : 202.14,
+          "start" : 201.9,
+          "word" : " last"
+        },
+        {
+          "end" : 202.68,
+          "start" : 202.14,
+          "word" : " dance,"
+        },
+        {
+          "end" : 202.8,
+          "start" : 202.68,
+          "word" : " my"
+        },
+        {
+          "end" : 203.34,
+          "start" : 202.8,
+          "word" : " video?"
+        }
+      ]
+    },
+    {
+      "end" : 204.6,
+      "start" : 203.46,
+      "text" : " Last one.",
+      "words" : [
+        {
+          "end" : 204.12,
+          "start" : 203.46,
+          "word" : " Last"
+        },
+        {
+          "end" : 204.48,
+          "start" : 204.12,
+          "word" : " one."
+        }
+      ]
+    },
+    {
+      "end" : 207.84,
+      "start" : 204.6,
+      "text" : " But I haven't even used my first one yet.",
+      "words" : [
+        {
+          "end" : 205.5,
+          "start" : 204.6,
+          "word" : " But"
+        },
+        {
+          "end" : 205.68,
+          "start" : 205.5,
+          "word" : " I"
+        },
+        {
+          "end" : 206.1,
+          "start" : 205.68,
+          "word" : " haven't"
+        },
+        {
+          "end" : 206.22,
+          "start" : 206.1,
+          "word" : " even"
+        },
+        {
+          "end" : 206.52,
+          "start" : 206.22,
+          "word" : " used"
+        },
+        {
+          "end" : 206.82,
+          "start" : 206.52,
+          "word" : " my"
+        },
+        {
+          "end" : 207.42,
+          "start" : 206.82,
+          "word" : " first"
+        },
+        {
+          "end" : 207.54,
+          "start" : 207.42,
+          "word" : " one"
+        },
+        {
+          "end" : 207.72,
+          "start" : 207.54,
+          "word" : " yet."
+        }
+      ]
+    },
+    {
+      "end" : 211.44,
+      "start" : 209.4,
+      "text" : " What's that noise?",
+      "words" : [
+        {
+          "end" : 210.84,
+          "start" : 209.4,
+          "word" : " What's"
+        },
+        {
+          "end" : 210.9,
+          "start" : 210.84,
+          "word" : " that"
+        },
+        {
+          "end" : 211.38,
+          "start" : 210.9,
+          "word" : " noise?"
+        }
+      ]
+    },
+    {
+      "end" : 214.08,
+      "start" : 211.44,
+      "text" : " Uh, let's go this way, it's good.",
+      "words" : [
+        {
+          "end" : 212.22,
+          "start" : 211.44,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 212.58,
+          "start" : 212.22,
+          "word" : " let's"
+        },
+        {
+          "end" : 213.12,
+          "start" : 212.58,
+          "word" : " go"
+        },
+        {
+          "end" : 213.42,
+          "start" : 213.12,
+          "word" : " this"
+        },
+        {
+          "end" : 213.6,
+          "start" : 213.42,
+          "word" : " way,"
+        },
+        {
+          "end" : 213.84,
+          "start" : 213.6,
+          "word" : " it's"
+        },
+        {
+          "end" : 214.02,
+          "start" : 213.84,
+          "word" : " good."
+        }
+      ]
+    },
+    {
+      "end" : 215.46,
+      "start" : 214.08,
+      "text" : " Come on, come on, come on.",
+      "words" : [
+        {
+          "end" : 214.32,
+          "start" : 214.08,
+          "word" : " Come"
+        },
+        {
+          "end" : 214.56,
+          "start" : 214.32,
+          "word" : " on,"
+        },
+        {
+          "end" : 214.74,
+          "start" : 214.56,
+          "word" : " come"
+        },
+        {
+          "end" : 214.92,
+          "start" : 214.74,
+          "word" : " on,"
+        },
+        {
+          "end" : 215.22,
+          "start" : 214.92,
+          "word" : " come"
+        },
+        {
+          "end" : 215.4,
+          "start" : 215.22,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 216.36,
+      "start" : 215.46,
+      "text" : " Up in the sea up there.",
+      "words" : [
+        {
+          "end" : 215.58,
+          "start" : 215.46,
+          "word" : " Up"
+        },
+        {
+          "end" : 215.76,
+          "start" : 215.58,
+          "word" : " in"
+        },
+        {
+          "end" : 215.88,
+          "start" : 215.76,
+          "word" : " the"
+        },
+        {
+          "end" : 215.94,
+          "start" : 215.88,
+          "word" : " sea"
+        },
+        {
+          "end" : 216.12,
+          "start" : 215.94,
+          "word" : " up"
+        },
+        {
+          "end" : 216.3,
+          "start" : 216.12,
+          "word" : " there."
+        }
+      ]
+    },
+    {
+      "end" : 217.32,
+      "start" : 216.36,
+      "text" : " Oh, look.",
+      "words" : [
+        {
+          "end" : 216.9,
+          "start" : 216.36,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 217.26,
+          "start" : 216.9,
+          "word" : " look."
+        }
+      ]
+    },
+    {
+      "end" : 219.72,
+      "start" : 217.8,
+      "text" : " Shake it.",
+      "words" : [
+        {
+          "end" : 219.24,
+          "start" : 217.8,
+          "word" : " Shake"
+        },
+        {
+          "end" : 219.6,
+          "start" : 219.24,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 222.66,
+      "start" : 220.56,
+      "text" : " Shake your tail!",
+      "words" : [
+        {
+          "end" : 221.94,
+          "start" : 220.56,
+          "word" : " Shake"
+        },
+        {
+          "end" : 222.12,
+          "start" : 221.94,
+          "word" : " your"
+        },
+        {
+          "end" : 222.6,
+          "start" : 222.12,
+          "word" : " tail!"
+        }
+      ]
+    },
+    {
+      "end" : 225.78,
+      "start" : 222.78,
+      "text" : " He's playing music with songs.",
+      "words" : [
+        {
+          "end" : 224.22,
+          "start" : 222.78,
+          "word" : " He's"
+        },
+        {
+          "end" : 224.4,
+          "start" : 224.22,
+          "word" : " playing"
+        },
+        {
+          "end" : 224.76,
+          "start" : 224.4,
+          "word" : " music"
+        },
+        {
+          "end" : 225.12,
+          "start" : 224.76,
+          "word" : " with"
+        },
+        {
+          "end" : 225.72,
+          "start" : 225.12,
+          "word" : " songs."
+        }
+      ]
+    },
+    {
+      "end" : 226.98,
+      "start" : 225.78,
+      "text" : " Wow.",
+      "words" : [
+        {
+          "end" : 226.92,
+          "start" : 225.78,
+          "word" : " Wow."
+        }
+      ]
+    },
+    {
+      "end" : 229.44,
+      "start" : 226.98,
+      "text" : " Jessica Pce for your dance mark?",
+      "words" : [
+        {
+          "end" : 227.76,
+          "start" : 226.98,
+          "word" : " Jessica"
+        },
+        {
+          "end" : 228.3,
+          "start" : 227.76,
+          "word" : " Pce"
+        },
+        {
+          "end" : 228.48,
+          "start" : 228.3,
+          "word" : " for"
+        },
+        {
+          "end" : 228.66,
+          "start" : 228.48,
+          "word" : " your"
+        },
+        {
+          "end" : 228.84,
+          "start" : 228.66,
+          "word" : " dance"
+        },
+        {
+          "end" : 229.32,
+          "start" : 228.84,
+          "word" : " mark?"
+        }
+      ]
+    },
+    {
+      "end" : 230.58,
+      "start" : 229.44,
+      "text" : " Oh, yeah.",
+      "words" : [
+        {
+          "end" : 229.98,
+          "start" : 229.44,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 230.52,
+          "start" : 229.98,
+          "word" : " yeah."
+        }
+      ]
+    },
+    {
+      "end" : 232.38,
+      "start" : 230.58,
+      "text" : " Do it, bingo.",
+      "words" : [
+        {
+          "end" : 231.24,
+          "start" : 230.58,
+          "word" : " Do"
+        },
+        {
+          "end" : 231.54,
+          "start" : 231.24,
+          "word" : " it,"
+        },
+        {
+          "end" : 232.26,
+          "start" : 231.54,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 233.88,
+      "start" : 232.38,
+      "text" : " Dad.",
+      "words" : [
+        {
+          "end" : 233.22,
+          "start" : 232.38,
+          "word" : " Dad."
+        }
+      ]
+    },
+    {
+      "end" : 234.6,
+      "start" : 233.88,
+      "text" : " Oh, hang on.",
+      "words" : [
+        {
+          "end" : 234.18,
+          "start" : 233.88,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 234.3,
+          "start" : 234.18,
+          "word" : " hang"
+        },
+        {
+          "end" : 234.54,
+          "start" : 234.3,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 235.38,
+      "start" : 234.6,
+      "text" : " hang on.",
+      "words" : [
+        {
+          "end" : 235.08,
+          "start" : 234.6,
+          "word" : " hang"
+        },
+        {
+          "end" : 235.32,
+          "start" : 235.08,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 236.16,
+      "start" : 235.38,
+      "text" : " Hey.",
+      "words" : [
+        {
+          "end" : 236.04,
+          "start" : 235.38,
+          "word" : " Hey."
+        }
+      ]
+    },
+    {
+      "end" : 239.34,
+      "start" : 236.16,
+      "text" : " Look, uh, you seem like you cheered up, Bingo.",
+      "words" : [
+        {
+          "end" : 236.88,
+          "start" : 236.16,
+          "word" : " Look,"
+        },
+        {
+          "end" : 237.42,
+          "start" : 236.88,
+          "word" : " uh,"
+        },
+        {
+          "end" : 237.66,
+          "start" : 237.42,
+          "word" : " you"
+        },
+        {
+          "end" : 238.14,
+          "start" : 237.66,
+          "word" : " seem"
+        },
+        {
+          "end" : 238.26,
+          "start" : 238.14,
+          "word" : " like"
+        },
+        {
+          "end" : 238.32,
+          "start" : 238.26,
+          "word" : " you"
+        },
+        {
+          "end" : 238.62,
+          "start" : 238.32,
+          "word" : " cheered"
+        },
+        {
+          "end" : 238.86,
+          "start" : 238.62,
+          "word" : " up,"
+        },
+        {
+          "end" : 239.28,
+          "start" : 238.86,
+          "word" : " Bingo."
+        }
+      ]
+    },
+    {
+      "end" : 241.74,
+      "start" : 239.34,
+      "text" : " Maybe we can forget about that last dance, man.",
+      "words" : [
+        {
+          "end" : 239.76,
+          "start" : 239.34,
+          "word" : " Maybe"
+        },
+        {
+          "end" : 239.94,
+          "start" : 239.76,
+          "word" : " we"
+        },
+        {
+          "end" : 240.06,
+          "start" : 239.94,
+          "word" : " can"
+        },
+        {
+          "end" : 240.24,
+          "start" : 240.06,
+          "word" : " forget"
+        },
+        {
+          "end" : 240.6,
+          "start" : 240.24,
+          "word" : " about"
+        },
+        {
+          "end" : 240.72,
+          "start" : 240.6,
+          "word" : " that"
+        },
+        {
+          "end" : 240.9,
+          "start" : 240.72,
+          "word" : " last"
+        },
+        {
+          "end" : 241.38,
+          "start" : 240.9,
+          "word" : " dance,"
+        },
+        {
+          "end" : 241.68,
+          "start" : 241.38,
+          "word" : " man."
+        }
+      ]
+    },
+    {
+      "end" : 243.06,
+      "start" : 241.74,
+      "text" : " Aw, what?",
+      "words" : [
+        {
+          "end" : 242.52,
+          "start" : 241.74,
+          "word" : " Aw,"
+        },
+        {
+          "end" : 242.94,
+          "start" : 242.52,
+          "word" : " what?"
+        }
+      ]
+    },
+    {
+      "end" : 243.96,
+      "start" : 243.06,
+      "text" : " No fair.",
+      "words" : [
+        {
+          "end" : 243.36,
+          "start" : 243.06,
+          "word" : " No"
+        },
+        {
+          "end" : 243.84,
+          "start" : 243.36,
+          "word" : " fair."
+        }
+      ]
+    },
+    {
+      "end" : 249.6,
+      "start" : 243.96,
+      "text" : " Okay, look, I'm gonna buy your last dance mode off for, uh, ten...",
+      "words" : [
+        {
+          "end" : 244.86,
+          "start" : 243.96,
+          "word" : " Okay,"
+        },
+        {
+          "end" : 245.34,
+          "start" : 244.86,
+          "word" : " look,"
+        },
+        {
+          "end" : 245.94,
+          "start" : 245.34,
+          "word" : " I'm"
+        },
+        {
+          "end" : 246,
+          "start" : 245.94,
+          "word" : " gonna"
+        },
+        {
+          "end" : 246.3,
+          "start" : 246,
+          "word" : " buy"
+        },
+        {
+          "end" : 246.6,
+          "start" : 246.3,
+          "word" : " your"
+        },
+        {
+          "end" : 246.78,
+          "start" : 246.6,
+          "word" : " last"
+        },
+        {
+          "end" : 246.96,
+          "start" : 246.78,
+          "word" : " dance"
+        },
+        {
+          "end" : 247.26,
+          "start" : 246.96,
+          "word" : " mode"
+        },
+        {
+          "end" : 247.56,
+          "start" : 247.26,
+          "word" : " off"
+        },
+        {
+          "end" : 248.4,
+          "start" : 247.56,
+          "word" : " for,"
+        },
+        {
+          "end" : 248.76,
+          "start" : 248.4,
+          "word" : " uh,"
+        },
+        {
+          "end" : 249.54,
+          "start" : 248.76,
+          "word" : " ten..."
+        }
+      ]
+    },
+    {
+      "end" : 250.08,
+      "start" : 249.6,
+      "text" : " No no, no.",
+      "words" : [
+        {
+          "end" : 249.66,
+          "start" : 249.6,
+          "word" : " No"
+        },
+        {
+          "end" : 249.84,
+          "start" : 249.66,
+          "word" : " no,"
+        },
+        {
+          "end" : 249.96,
+          "start" : 249.84,
+          "word" : " no."
+        }
+      ]
+    },
+    {
+      "end" : 250.5,
+      "start" : 250.08,
+      "text" : " 20 bucks.",
+      "words" : [
+        {
+          "end" : 250.14,
+          "start" : 250.08,
+          "word" : " 20"
+        },
+        {
+          "end" : 250.44,
+          "start" : 250.14,
+          "word" : " bucks."
+        }
+      ]
+    },
+    {
+      "end" : 251.82,
+      "start" : 250.5,
+      "text" : " 10, no.",
+      "words" : [
+        {
+          "end" : 251.46,
+          "start" : 250.5,
+          "word" : " 10,"
+        },
+        {
+          "end" : 251.76,
+          "start" : 251.46,
+          "word" : " no."
+        }
+      ]
+    },
+    {
+      "end" : 254.28,
+      "start" : 251.82,
+      "text" : " Whoa, $20 bucks.",
+      "words" : [
+        {
+          "end" : 252.84,
+          "start" : 251.82,
+          "word" : " Whoa,"
+        },
+        {
+          "end" : 253.56,
+          "start" : 252.84,
+          "word" : " $20"
+        },
+        {
+          "end" : 254.22,
+          "start" : 253.56,
+          "word" : " bucks."
+        }
+      ]
+    },
+    {
+      "end" : 256.5,
+      "start" : 254.28,
+      "text" : " You could buy a snow button.",
+      "words" : [
+        {
+          "end" : 254.88,
+          "start" : 254.28,
+          "word" : " You"
+        },
+        {
+          "end" : 255.06,
+          "start" : 254.88,
+          "word" : " could"
+        },
+        {
+          "end" : 255.24,
+          "start" : 255.06,
+          "word" : " buy"
+        },
+        {
+          "end" : 255.54,
+          "start" : 255.24,
+          "word" : " a"
+        },
+        {
+          "end" : 255.84,
+          "start" : 255.54,
+          "word" : " snow"
+        },
+        {
+          "end" : 256.44,
+          "start" : 255.84,
+          "word" : " button."
+        }
+      ]
+    },
+    {
+      "end" : 258.36,
+      "start" : 256.5,
+      "text" : " Yeah, yeah, yes, no, but.",
+      "words" : [
+        {
+          "end" : 257.04,
+          "start" : 256.5,
+          "word" : " Yeah,"
+        },
+        {
+          "end" : 257.34,
+          "start" : 257.04,
+          "word" : " yeah,"
+        },
+        {
+          "end" : 257.58,
+          "start" : 257.34,
+          "word" : " yes,"
+        },
+        {
+          "end" : 257.88,
+          "start" : 257.58,
+          "word" : " no,"
+        },
+        {
+          "end" : 258.24,
+          "start" : 257.88,
+          "word" : " but."
+        }
+      ]
+    },
+    {
+      "end" : 259.08,
+      "start" : 258.36,
+      "text" : " That thing sounds good.",
+      "words" : [
+        {
+          "end" : 258.42,
+          "start" : 258.36,
+          "word" : " That"
+        },
+        {
+          "end" : 258.6,
+          "start" : 258.42,
+          "word" : " thing"
+        },
+        {
+          "end" : 258.78,
+          "start" : 258.6,
+          "word" : " sounds"
+        },
+        {
+          "end" : 258.96,
+          "start" : 258.78,
+          "word" : " good."
+        }
+      ]
+    },
+    {
+      "end" : 260.94,
+      "start" : 259.08,
+      "text" : " Please, bingo.",
+      "words" : [
+        {
+          "end" : 260.22,
+          "start" : 259.08,
+          "word" : " Please,"
+        },
+        {
+          "end" : 260.88,
+          "start" : 260.22,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 262.62,
+      "start" : 260.94,
+      "text" : " Pretty, please.",
+      "words" : [
+        {
+          "end" : 262.26,
+          "start" : 260.94,
+          "word" : " Pretty,"
+        },
+        {
+          "end" : 262.5,
+          "start" : 262.26,
+          "word" : " please."
+        }
+      ]
+    },
+    {
+      "end" : 265.98,
+      "start" : 263.88,
+      "text" : " Um, OK.",
+      "words" : [
+        {
+          "end" : 265.5,
+          "start" : 263.88,
+          "word" : " Um,"
+        },
+        {
+          "end" : 265.92,
+          "start" : 265.5,
+          "word" : " OK."
+        }
+      ]
+    },
+    {
+      "end" : 268.32,
+      "start" : 265.98,
+      "text" : " Hey, let's go.",
+      "words" : [
+        {
+          "end" : 267.18,
+          "start" : 265.98,
+          "word" : " Hey,"
+        },
+        {
+          "end" : 267.6,
+          "start" : 267.18,
+          "word" : " let's"
+        },
+        {
+          "end" : 268.2,
+          "start" : 267.6,
+          "word" : " go."
+        }
+      ]
+    },
+    {
+      "end" : 270.48,
+      "start" : 268.62,
+      "text" : " Phew!",
+      "words" : [
+        {
+          "end" : 270.42,
+          "start" : 268.62,
+          "word" : " Phew!"
+        }
+      ]
+    },
+    {
+      "end" : 272.4,
+      "start" : 270.48,
+      "text" : " This is not good parenting.",
+      "words" : [
+        {
+          "end" : 271.02,
+          "start" : 270.48,
+          "word" : " This"
+        },
+        {
+          "end" : 271.2,
+          "start" : 271.02,
+          "word" : " is"
+        },
+        {
+          "end" : 271.44,
+          "start" : 271.2,
+          "word" : " not"
+        },
+        {
+          "end" : 271.74,
+          "start" : 271.44,
+          "word" : " good"
+        },
+        {
+          "end" : 272.34,
+          "start" : 271.74,
+          "word" : " parenting."
+        }
+      ]
+    },
+    {
+      "end" : 274.14,
+      "start" : 272.4,
+      "text" : " Oh, there it is.",
+      "words" : [
+        {
+          "end" : 273.54,
+          "start" : 272.4,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 273.66,
+          "start" : 273.54,
+          "word" : " there"
+        },
+        {
+          "end" : 273.84,
+          "start" : 273.66,
+          "word" : " it"
+        },
+        {
+          "end" : 274.08,
+          "start" : 273.84,
+          "word" : " is."
+        }
+      ]
+    },
+    {
+      "end" : 275.58,
+      "start" : 274.14,
+      "text" : " Look, Bingo.",
+      "words" : [
+        {
+          "end" : 274.92,
+          "start" : 274.14,
+          "word" : " Look,"
+        },
+        {
+          "end" : 275.52,
+          "start" : 274.92,
+          "word" : " Bingo."
+        }
+      ]
+    },
+    {
+      "end" : 276.9,
+      "start" : 275.58,
+      "text" : " You pushed this.",
+      "words" : [
+        {
+          "end" : 275.94,
+          "start" : 275.58,
+          "word" : " You"
+        },
+        {
+          "end" : 276.66,
+          "start" : 275.94,
+          "word" : " pushed"
+        },
+        {
+          "end" : 276.78,
+          "start" : 276.66,
+          "word" : " this."
+        }
+      ]
+    },
+    {
+      "end" : 277.86,
+      "start" : 276.9,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 277.74,
+          "start" : 276.9,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 280.86,
+      "start" : 278.22,
+      "text" : " And he pushed this one.",
+      "words" : [
+        {
+          "end" : 279.48,
+          "start" : 278.22,
+          "word" : " And"
+        },
+        {
+          "end" : 279.9,
+          "start" : 279.48,
+          "word" : " he"
+        },
+        {
+          "end" : 280.44,
+          "start" : 279.9,
+          "word" : " pushed"
+        },
+        {
+          "end" : 280.56,
+          "start" : 280.44,
+          "word" : " this"
+        },
+        {
+          "end" : 280.8,
+          "start" : 280.56,
+          "word" : " one."
+        }
+      ]
+    },
+    {
+      "end" : 282.3,
+      "start" : 280.86,
+      "text" : " No.",
+      "words" : [
+        {
+          "end" : 282.18,
+          "start" : 280.86,
+          "word" : " No."
+        }
+      ]
+    },
+    {
+      "end" : 283.8,
+      "start" : 282.3,
+      "text" : " What do you think?",
+      "words" : [
+        {
+          "end" : 283.26,
+          "start" : 282.3,
+          "word" : " What"
+        },
+        {
+          "end" : 283.44,
+          "start" : 283.26,
+          "word" : " do"
+        },
+        {
+          "end" : 283.56,
+          "start" : 283.44,
+          "word" : " you"
+        },
+        {
+          "end" : 283.74,
+          "start" : 283.56,
+          "word" : " think?"
+        }
+      ]
+    },
+    {
+      "end" : 284.88,
+      "start" : 283.8,
+      "text" : " Do you want it?",
+      "words" : [
+        {
+          "end" : 284.4,
+          "start" : 283.8,
+          "word" : " Do"
+        },
+        {
+          "end" : 284.46,
+          "start" : 284.4,
+          "word" : " you"
+        },
+        {
+          "end" : 284.58,
+          "start" : 284.46,
+          "word" : " want"
+        },
+        {
+          "end" : 284.82,
+          "start" : 284.58,
+          "word" : " it?"
+        }
+      ]
+    },
+    {
+      "end" : 285.24,
+      "start" : 284.88,
+      "text" : " Yeah.",
+      "words" : [
+        {
+          "end" : 285.18,
+          "start" : 284.88,
+          "word" : " Yeah."
+        }
+      ]
+    },
+    {
+      "end" : 285.84,
+      "start" : 285.24,
+      "text" : " Should we get it?",
+      "words" : [
+        {
+          "end" : 285.42,
+          "start" : 285.24,
+          "word" : " Should"
+        },
+        {
+          "end" : 285.54,
+          "start" : 285.42,
+          "word" : " we"
+        },
+        {
+          "end" : 285.6,
+          "start" : 285.54,
+          "word" : " get"
+        },
+        {
+          "end" : 285.78,
+          "start" : 285.6,
+          "word" : " it?"
+        }
+      ]
+    },
+    {
+      "end" : 287.7,
+      "start" : 285.84,
+      "text" : " Uh... Okay.",
+      "words" : [
+        {
+          "end" : 287.16,
+          "start" : 285.84,
+          "word" : " Uh..."
+        },
+        {
+          "end" : 287.64,
+          "start" : 287.16,
+          "word" : " Okay."
+        }
+      ]
+    },
+    {
+      "end" : 291.24,
+      "start" : 287.7,
+      "text" : " Yo, yo, yo, yo.",
+      "words" : [
+        {
+          "end" : 289.8,
+          "start" : 288.24,
+          "word" : " Yo,"
+        },
+        {
+          "end" : 290.28,
+          "start" : 289.8,
+          "word" : " yo,"
+        },
+        {
+          "end" : 290.7,
+          "start" : 290.28,
+          "word" : " yo,"
+        },
+        {
+          "end" : 291.18,
+          "start" : 290.7,
+          "word" : " yo."
+        }
+      ]
+    },
+    {
+      "end" : 293.04,
+      "start" : 291.24,
+      "text" : " Well, that'll work out, didn't it, kids?",
+      "words" : [
+        {
+          "end" : 291.48,
+          "start" : 291.24,
+          "word" : " Well,"
+        },
+        {
+          "end" : 291.96,
+          "start" : 291.48,
+          "word" : " that'll"
+        },
+        {
+          "end" : 292.08,
+          "start" : 291.96,
+          "word" : " work"
+        },
+        {
+          "end" : 292.32,
+          "start" : 292.08,
+          "word" : " out,"
+        },
+        {
+          "end" : 292.62,
+          "start" : 292.32,
+          "word" : " didn't"
+        },
+        {
+          "end" : 292.8,
+          "start" : 292.62,
+          "word" : " it,"
+        },
+        {
+          "end" : 292.98,
+          "start" : 292.8,
+          "word" : " kids?"
+        }
+      ]
+    },
+    {
+      "end" : 293.82,
+      "start" : 293.04,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 293.7,
+          "start" : 293.04,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 298.14,
+      "start" : 294.6,
+      "text" : " Yes. Yes, yes, yes.",
+      "words" : [
+        {
+          "end" : 296.22,
+          "start" : 294.6,
+          "word" : " Yes."
+        },
+        {
+          "end" : 297,
+          "start" : 296.22,
+          "word" : " Yes,"
+        },
+        {
+          "end" : 297.72,
+          "start" : 297,
+          "word" : " yes,"
+        },
+        {
+          "end" : 298.08,
+          "start" : 297.72,
+          "word" : " yes."
+        }
+      ]
+    },
+    {
+      "end" : 299.4,
+      "start" : 298.14,
+      "text" : " Oh, bingo.",
+      "words" : [
+        {
+          "end" : 298.8,
+          "start" : 298.14,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 299.34,
+          "start" : 298.8,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 299.88,
+      "start" : 299.4,
+      "text" : " What's up?",
+      "words" : [
+        {
+          "end" : 299.7,
+          "start" : 299.4,
+          "word" : " What's"
+        },
+        {
+          "end" : 299.82,
+          "start" : 299.7,
+          "word" : " up?"
+        }
+      ]
+    },
+    {
+      "end" : 302.04,
+      "start" : 299.88,
+      "text" : " You want to tell us what's the matter, honey?",
+      "words" : [
+        {
+          "end" : 300.48,
+          "start" : 299.88,
+          "word" : " You"
+        },
+        {
+          "end" : 300.6,
+          "start" : 300.48,
+          "word" : " want"
+        },
+        {
+          "end" : 300.72,
+          "start" : 300.6,
+          "word" : " to"
+        },
+        {
+          "end" : 300.84,
+          "start" : 300.72,
+          "word" : " tell"
+        },
+        {
+          "end" : 300.96,
+          "start" : 300.84,
+          "word" : " us"
+        },
+        {
+          "end" : 301.32,
+          "start" : 300.96,
+          "word" : " what's"
+        },
+        {
+          "end" : 301.44,
+          "start" : 301.32,
+          "word" : " the"
+        },
+        {
+          "end" : 301.74,
+          "start" : 301.44,
+          "word" : " matter,"
+        },
+        {
+          "end" : 301.98,
+          "start" : 301.74,
+          "word" : " honey?"
+        }
+      ]
+    },
+    {
+      "end" : 306.18,
+      "start" : 302.94,
+      "text" : " Do you not like your yes, no button?",
+      "words" : [
+        {
+          "end" : 304.2,
+          "start" : 302.94,
+          "word" : " Do"
+        },
+        {
+          "end" : 304.38,
+          "start" : 304.2,
+          "word" : " you"
+        },
+        {
+          "end" : 304.44,
+          "start" : 304.38,
+          "word" : " not"
+        },
+        {
+          "end" : 304.62,
+          "start" : 304.44,
+          "word" : " like"
+        },
+        {
+          "end" : 304.8,
+          "start" : 304.62,
+          "word" : " your"
+        },
+        {
+          "end" : 305.22,
+          "start" : 304.8,
+          "word" : " yes,"
+        },
+        {
+          "end" : 305.4,
+          "start" : 305.22,
+          "word" : " no"
+        },
+        {
+          "end" : 306.06,
+          "start" : 305.4,
+          "word" : " button?"
+        }
+      ]
+    },
+    {
+      "end" : 307.62,
+      "start" : 306.18,
+      "text" : " No.",
+      "words" : [
+        {
+          "end" : 307.5,
+          "start" : 306.18,
+          "word" : " No."
+        }
+      ]
+    },
+    {
+      "end" : 309.24,
+      "start" : 307.62,
+      "text" : " Bet you said you wanted it.",
+      "words" : [
+        {
+          "end" : 308.22,
+          "start" : 307.62,
+          "word" : " Bet"
+        },
+        {
+          "end" : 308.46,
+          "start" : 308.22,
+          "word" : " you"
+        },
+        {
+          "end" : 308.64,
+          "start" : 308.46,
+          "word" : " said"
+        },
+        {
+          "end" : 308.82,
+          "start" : 308.64,
+          "word" : " you"
+        },
+        {
+          "end" : 308.94,
+          "start" : 308.82,
+          "word" : " wanted"
+        },
+        {
+          "end" : 309.18,
+          "start" : 308.94,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 311.22,
+      "start" : 309.24,
+      "text" : " Hurry, inside voice.",
+      "words" : [
+        {
+          "end" : 310.2,
+          "start" : 309.24,
+          "word" : " Hurry,"
+        },
+        {
+          "end" : 310.56,
+          "start" : 310.2,
+          "word" : " inside"
+        },
+        {
+          "end" : 311.1,
+          "start" : 310.56,
+          "word" : " voice."
+        }
+      ]
+    },
+    {
+      "end" : 312.96,
+      "start" : 311.22,
+      "text" : " But she said she wanted it.",
+      "words" : [
+        {
+          "end" : 311.7,
+          "start" : 311.22,
+          "word" : " But"
+        },
+        {
+          "end" : 311.94,
+          "start" : 311.7,
+          "word" : " she"
+        },
+        {
+          "end" : 312.12,
+          "start" : 311.94,
+          "word" : " said"
+        },
+        {
+          "end" : 312.36,
+          "start" : 312.12,
+          "word" : " she"
+        },
+        {
+          "end" : 312.6,
+          "start" : 312.36,
+          "word" : " wanted"
+        },
+        {
+          "end" : 312.9,
+          "start" : 312.6,
+          "word" : " it."
+        }
+      ]
+    },
+    {
+      "end" : 315.06,
+      "start" : 312.96,
+      "text" : " So why is she upset?",
+      "words" : [
+        {
+          "end" : 313.74,
+          "start" : 312.96,
+          "word" : " So"
+        },
+        {
+          "end" : 314.04,
+          "start" : 313.74,
+          "word" : " why"
+        },
+        {
+          "end" : 314.22,
+          "start" : 314.04,
+          "word" : " is"
+        },
+        {
+          "end" : 314.34,
+          "start" : 314.22,
+          "word" : " she"
+        },
+        {
+          "end" : 315,
+          "start" : 314.34,
+          "word" : " upset?"
+        }
+      ]
+    },
+    {
+      "end" : 318.66,
+      "start" : 315.06,
+      "text" : " Is it because people keep taking things from you without asking?",
+      "words" : [
+        {
+          "end" : 315.6,
+          "start" : 315.06,
+          "word" : " Is"
+        },
+        {
+          "end" : 315.78,
+          "start" : 315.6,
+          "word" : " it"
+        },
+        {
+          "end" : 315.96,
+          "start" : 315.78,
+          "word" : " because"
+        },
+        {
+          "end" : 316.32,
+          "start" : 315.96,
+          "word" : " people"
+        },
+        {
+          "end" : 316.62,
+          "start" : 316.32,
+          "word" : " keep"
+        },
+        {
+          "end" : 316.98,
+          "start" : 316.62,
+          "word" : " taking"
+        },
+        {
+          "end" : 317.34,
+          "start" : 316.98,
+          "word" : " things"
+        },
+        {
+          "end" : 317.58,
+          "start" : 317.34,
+          "word" : " from"
+        },
+        {
+          "end" : 317.76,
+          "start" : 317.58,
+          "word" : " you"
+        },
+        {
+          "end" : 318.06,
+          "start" : 317.76,
+          "word" : " without"
+        },
+        {
+          "end" : 318.6,
+          "start" : 318.06,
+          "word" : " asking?"
+        }
+      ]
+    },
+    {
+      "end" : 319.8,
+      "start" : 318.66,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 319.74,
+          "start" : 318.66,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 321.3,
+      "start" : 319.8,
+      "text" : " I thought so.",
+      "words" : [
+        {
+          "end" : 320.82,
+          "start" : 319.8,
+          "word" : " I"
+        },
+        {
+          "end" : 320.94,
+          "start" : 320.82,
+          "word" : " thought"
+        },
+        {
+          "end" : 321.24,
+          "start" : 320.94,
+          "word" : " so."
+        }
+      ]
+    },
+    {
+      "end" : 323.4,
+      "start" : 321.3,
+      "text" : " Like when I took your last chip?",
+      "words" : [
+        {
+          "end" : 322.32,
+          "start" : 321.3,
+          "word" : " Like"
+        },
+        {
+          "end" : 322.68,
+          "start" : 322.32,
+          "word" : " when"
+        },
+        {
+          "end" : 322.74,
+          "start" : 322.68,
+          "word" : " I"
+        },
+        {
+          "end" : 322.86,
+          "start" : 322.74,
+          "word" : " took"
+        },
+        {
+          "end" : 322.92,
+          "start" : 322.86,
+          "word" : " your"
+        },
+        {
+          "end" : 323.04,
+          "start" : 322.92,
+          "word" : " last"
+        },
+        {
+          "end" : 323.34,
+          "start" : 323.04,
+          "word" : " chip?"
+        }
+      ]
+    },
+    {
+      "end" : 324,
+      "start" : 323.4,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 323.94,
+          "start" : 323.4,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 326.82,
+      "start" : 324,
+      "text" : " And I took one of your dance modes.",
+      "words" : [
+        {
+          "end" : 325.26,
+          "start" : 324,
+          "word" : " And"
+        },
+        {
+          "end" : 325.5,
+          "start" : 325.26,
+          "word" : " I"
+        },
+        {
+          "end" : 325.62,
+          "start" : 325.5,
+          "word" : " took"
+        },
+        {
+          "end" : 325.8,
+          "start" : 325.62,
+          "word" : " one"
+        },
+        {
+          "end" : 325.86,
+          "start" : 325.8,
+          "word" : " of"
+        },
+        {
+          "end" : 325.98,
+          "start" : 325.86,
+          "word" : " your"
+        },
+        {
+          "end" : 326.46,
+          "start" : 325.98,
+          "word" : " dance"
+        },
+        {
+          "end" : 326.76,
+          "start" : 326.46,
+          "word" : " modes."
+        }
+      ]
+    },
+    {
+      "end" : 327.6,
+      "start" : 326.82,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 327.54,
+          "start" : 326.82,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 330.72,
+      "start" : 327.6,
+      "text" : " Well, I took one, too, but I asked.",
+      "words" : [
+        {
+          "end" : 328.74,
+          "start" : 327.6,
+          "word" : " Well,"
+        },
+        {
+          "end" : 328.86,
+          "start" : 328.74,
+          "word" : " I"
+        },
+        {
+          "end" : 329.04,
+          "start" : 328.86,
+          "word" : " took"
+        },
+        {
+          "end" : 329.4,
+          "start" : 329.04,
+          "word" : " one,"
+        },
+        {
+          "end" : 329.7,
+          "start" : 329.4,
+          "word" : " too,"
+        },
+        {
+          "end" : 330,
+          "start" : 329.7,
+          "word" : " but"
+        },
+        {
+          "end" : 330.3,
+          "start" : 330,
+          "word" : " I"
+        },
+        {
+          "end" : 330.6,
+          "start" : 330.3,
+          "word" : " asked."
+        }
+      ]
+    },
+    {
+      "end" : 331.8,
+      "start" : 330.72,
+      "text" : " We all asked.",
+      "words" : [
+        {
+          "end" : 331.2,
+          "start" : 330.72,
+          "word" : " We"
+        },
+        {
+          "end" : 331.38,
+          "start" : 331.2,
+          "word" : " all"
+        },
+        {
+          "end" : 331.68,
+          "start" : 331.38,
+          "word" : " asked."
+        }
+      ]
+    },
+    {
+      "end" : 333.24,
+      "start" : 331.8,
+      "text" : " And she said yes.",
+      "words" : [
+        {
+          "end" : 332.4,
+          "start" : 331.8,
+          "word" : " And"
+        },
+        {
+          "end" : 332.58,
+          "start" : 332.4,
+          "word" : " she"
+        },
+        {
+          "end" : 332.7,
+          "start" : 332.58,
+          "word" : " said"
+        },
+        {
+          "end" : 333.18,
+          "start" : 332.7,
+          "word" : " yes."
+        }
+      ]
+    },
+    {
+      "end" : 334.74,
+      "start" : 333.24,
+      "text" : " Did he, you bingo?",
+      "words" : [
+        {
+          "end" : 333.84,
+          "start" : 333.24,
+          "word" : " Did"
+        },
+        {
+          "end" : 334.2,
+          "start" : 333.84,
+          "word" : " he,"
+        },
+        {
+          "end" : 334.26,
+          "start" : 334.2,
+          "word" : " you"
+        },
+        {
+          "end" : 334.68,
+          "start" : 334.26,
+          "word" : " bingo?"
+        }
+      ]
+    },
+    {
+      "end" : 336.96,
+      "start" : 335.46,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 336.84,
+          "start" : 335.46,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 338.4,
+      "start" : 336.96,
+      "text" : " See?",
+      "words" : [
+        {
+          "end" : 338.34,
+          "start" : 336.96,
+          "word" : " See?"
+        }
+      ]
+    },
+    {
+      "end" : 340.5,
+      "start" : 338.4,
+      "text" : " So what are we meant to do, then?",
+      "words" : [
+        {
+          "end" : 339.18,
+          "start" : 338.4,
+          "word" : " So"
+        },
+        {
+          "end" : 339.42,
+          "start" : 339.18,
+          "word" : " what"
+        },
+        {
+          "end" : 339.54,
+          "start" : 339.42,
+          "word" : " are"
+        },
+        {
+          "end" : 339.66,
+          "start" : 339.54,
+          "word" : " we"
+        },
+        {
+          "end" : 339.84,
+          "start" : 339.66,
+          "word" : " meant"
+        },
+        {
+          "end" : 339.96,
+          "start" : 339.84,
+          "word" : " to"
+        },
+        {
+          "end" : 340.2,
+          "start" : 339.96,
+          "word" : " do,"
+        },
+        {
+          "end" : 340.38,
+          "start" : 340.2,
+          "word" : " then?"
+        }
+      ]
+    },
+    {
+      "end" : 342,
+      "start" : 340.5,
+      "text" : " This is confusing.",
+      "words" : [
+        {
+          "end" : 341.28,
+          "start" : 340.5,
+          "word" : " This"
+        },
+        {
+          "end" : 341.34,
+          "start" : 341.28,
+          "word" : " is"
+        },
+        {
+          "end" : 341.94,
+          "start" : 341.34,
+          "word" : " confusing."
+        }
+      ]
+    },
+    {
+      "end" : 345.3,
+      "start" : 342,
+      "text" : " Bingo, sometimes does your outside voice say yes?",
+      "words" : [
+        {
+          "end" : 343.2,
+          "start" : 342,
+          "word" : " Bingo,"
+        },
+        {
+          "end" : 343.38,
+          "start" : 343.2,
+          "word" : " sometimes"
+        },
+        {
+          "end" : 343.68,
+          "start" : 343.38,
+          "word" : " does"
+        },
+        {
+          "end" : 343.86,
+          "start" : 343.68,
+          "word" : " your"
+        },
+        {
+          "end" : 344.22,
+          "start" : 343.86,
+          "word" : " outside"
+        },
+        {
+          "end" : 344.52,
+          "start" : 344.22,
+          "word" : " voice"
+        },
+        {
+          "end" : 344.88,
+          "start" : 344.52,
+          "word" : " say"
+        },
+        {
+          "end" : 345.18,
+          "start" : 344.88,
+          "word" : " yes?"
+        }
+      ]
+    },
+    {
+      "end" : 348.12,
+      "start" : 345.3,
+      "text" : " When your inside voice really means no?",
+      "words" : [
+        {
+          "end" : 345.84,
+          "start" : 345.3,
+          "word" : " When"
+        },
+        {
+          "end" : 346.02,
+          "start" : 345.84,
+          "word" : " your"
+        },
+        {
+          "end" : 346.38,
+          "start" : 346.02,
+          "word" : " inside"
+        },
+        {
+          "end" : 346.74,
+          "start" : 346.38,
+          "word" : " voice"
+        },
+        {
+          "end" : 347.22,
+          "start" : 346.74,
+          "word" : " really"
+        },
+        {
+          "end" : 347.46,
+          "start" : 347.22,
+          "word" : " means"
+        },
+        {
+          "end" : 348,
+          "start" : 347.46,
+          "word" : " no?"
+        }
+      ]
+    },
+    {
+      "end" : 350.16,
+      "start" : 348.24,
+      "text" : " Oh, yeah, like this.",
+      "words" : [
+        {
+          "end" : 349.56,
+          "start" : 348.24,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 349.74,
+          "start" : 349.56,
+          "word" : " yeah,"
+        },
+        {
+          "end" : 349.86,
+          "start" : 349.74,
+          "word" : " like"
+        },
+        {
+          "end" : 350.1,
+          "start" : 349.86,
+          "word" : " this."
+        }
+      ]
+    },
+    {
+      "end" : 351.9,
+      "start" : 350.16,
+      "text" : " Yes! yes!",
+      "words" : [
+        {
+          "end" : 351.36,
+          "start" : 350.16,
+          "word" : " Yes!"
+        },
+        {
+          "end" : 351.84,
+          "start" : 351.36,
+          "word" : " yes!"
+        }
+      ]
+    },
+    {
+      "end" : 354.36,
+      "start" : 352.2,
+      "text" : " I'm sorry, bingo.",
+      "words" : [
+        {
+          "end" : 353.58,
+          "start" : 352.2,
+          "word" : " I'm"
+        },
+        {
+          "end" : 353.76,
+          "start" : 353.58,
+          "word" : " sorry,"
+        },
+        {
+          "end" : 354.3,
+          "start" : 353.76,
+          "word" : " bingo."
+        }
+      ]
+    },
+    {
+      "end" : 355.2,
+      "start" : 354.36,
+      "text" : " Me, too.",
+      "words" : [
+        {
+          "end" : 355.02,
+          "start" : 354.36,
+          "word" : " Me,"
+        },
+        {
+          "end" : 355.14,
+          "start" : 355.02,
+          "word" : " too."
+        }
+      ]
+    },
+    {
+      "end" : 356.4,
+      "start" : 355.2,
+      "text" : " Yeah, me too.",
+      "words" : [
+        {
+          "end" : 355.92,
+          "start" : 355.2,
+          "word" : " Yeah,"
+        },
+        {
+          "end" : 356.04,
+          "start" : 355.92,
+          "word" : " me"
+        },
+        {
+          "end" : 356.34,
+          "start" : 356.04,
+          "word" : " too."
+        }
+      ]
+    },
+    {
+      "end" : 360.78,
+      "start" : 356.52,
+      "text" : " Can you think of one way that we can make it up to you?",
+      "words" : [
+        {
+          "end" : 357.78,
+          "start" : 356.52,
+          "word" : " Can"
+        },
+        {
+          "end" : 358.14,
+          "start" : 357.78,
+          "word" : " you"
+        },
+        {
+          "end" : 358.44,
+          "start" : 358.14,
+          "word" : " think"
+        },
+        {
+          "end" : 358.74,
+          "start" : 358.44,
+          "word" : " of"
+        },
+        {
+          "end" : 359.04,
+          "start" : 358.74,
+          "word" : " one"
+        },
+        {
+          "end" : 359.28,
+          "start" : 359.04,
+          "word" : " way"
+        },
+        {
+          "end" : 359.46,
+          "start" : 359.28,
+          "word" : " that"
+        },
+        {
+          "end" : 359.58,
+          "start" : 359.46,
+          "word" : " we"
+        },
+        {
+          "end" : 359.76,
+          "start" : 359.58,
+          "word" : " can"
+        },
+        {
+          "end" : 359.94,
+          "start" : 359.76,
+          "word" : " make"
+        },
+        {
+          "end" : 360.18,
+          "start" : 359.94,
+          "word" : " it"
+        },
+        {
+          "end" : 360.36,
+          "start" : 360.18,
+          "word" : " up"
+        },
+        {
+          "end" : 360.48,
+          "start" : 360.36,
+          "word" : " to"
+        },
+        {
+          "end" : 360.72,
+          "start" : 360.48,
+          "word" : " you?"
+        }
+      ]
+    },
+    {
+      "end" : 362.22,
+      "start" : 360.78,
+      "text" : " Whoa.",
+      "words" : [
+        {
+          "end" : 362.16,
+          "start" : 360.78,
+          "word" : " Whoa."
+        }
+      ]
+    },
+    {
+      "end" : 362.76,
+      "start" : 362.22,
+      "text" : " Hang on.",
+      "words" : [
+        {
+          "end" : 362.52,
+          "start" : 362.22,
+          "word" : " Hang"
+        },
+        {
+          "end" : 362.7,
+          "start" : 362.52,
+          "word" : " on."
+        }
+      ]
+    },
+    {
+      "end" : 365.7,
+      "start" : 362.76,
+      "text" : " Yes.",
+      "words" : [
+        {
+          "end" : 365.58,
+          "start" : 364.08,
+          "word" : " Yes."
+        }
+      ]
+    },
+    {
+      "end" : 370.32,
+      "start" : 365.76,
+      "text" : " Hey, hey. This is gonna be fun.",
+      "words" : [
+        {
+          "end" : 368.22,
+          "start" : 365.76,
+          "word" : " Hey,"
+        },
+        {
+          "end" : 368.64,
+          "start" : 368.22,
+          "word" : " hey."
+        },
+        {
+          "end" : 369.36,
+          "start" : 368.64,
+          "word" : " This"
+        },
+        {
+          "end" : 369.6,
+          "start" : 369.36,
+          "word" : " is"
+        },
+        {
+          "end" : 369.78,
+          "start" : 369.6,
+          "word" : " gonna"
+        },
+        {
+          "end" : 370.02,
+          "start" : 369.78,
+          "word" : " be"
+        },
+        {
+          "end" : 370.26,
+          "start" : 370.02,
+          "word" : " fun."
+        }
+      ]
+    },
+    {
+      "end" : 372.6,
+      "start" : 370.32,
+      "text" : " Uh, boy.",
+      "words" : [
+        {
+          "end" : 371.76,
+          "start" : 370.32,
+          "word" : " Uh,"
+        },
+        {
+          "end" : 372.54,
+          "start" : 371.76,
+          "word" : " boy."
+        }
+      ]
+    },
+    {
+      "end" : 374.52,
+      "start" : 372.6,
+      "text" : " Ready, big guy?",
+      "words" : [
+        {
+          "end" : 373.62,
+          "start" : 372.6,
+          "word" : " Ready,"
+        },
+        {
+          "end" : 373.8,
+          "start" : 373.62,
+          "word" : " big"
+        },
+        {
+          "end" : 374.46,
+          "start" : 373.8,
+          "word" : " guy?"
+        }
+      ]
+    },
+    {
+      "end" : 377.58,
+      "start" : 374.58,
+      "text" : " This seems to happen to us a lot.",
+      "words" : [
+        {
+          "end" : 376.14,
+          "start" : 374.88,
+          "word" : " This"
+        },
+        {
+          "end" : 376.44,
+          "start" : 376.14,
+          "word" : " seems"
+        },
+        {
+          "end" : 376.56,
+          "start" : 376.44,
+          "word" : " to"
+        },
+        {
+          "end" : 376.68,
+          "start" : 376.56,
+          "word" : " happen"
+        },
+        {
+          "end" : 376.86,
+          "start" : 376.68,
+          "word" : " to"
+        },
+        {
+          "end" : 376.98,
+          "start" : 376.86,
+          "word" : " us"
+        },
+        {
+          "end" : 377.28,
+          "start" : 376.98,
+          "word" : " a"
+        },
+        {
+          "end" : 377.52,
+          "start" : 377.28,
+          "word" : " lot."
+        }
+      ]
+    },
+    {
+      "end" : 380.28,
+      "start" : 377.58,
+      "text" : " Just dance like no one's watching.",
+      "words" : [
+        {
+          "end" : 378.36,
+          "start" : 377.58,
+          "word" : " Just"
+        },
+        {
+          "end" : 378.78,
+          "start" : 378.36,
+          "word" : " dance"
+        },
+        {
+          "end" : 379.14,
+          "start" : 378.78,
+          "word" : " like"
+        },
+        {
+          "end" : 379.38,
+          "start" : 379.14,
+          "word" : " no"
+        },
+        {
+          "end" : 379.68,
+          "start" : 379.38,
+          "word" : " one's"
+        },
+        {
+          "end" : 380.22,
+          "start" : 379.68,
+          "word" : " watching."
+        }
+      ]
+    },
+    {
+      "end" : 381.42,
+      "start" : 380.28,
+      "text" : " Ready?",
+      "words" : [
+        {
+          "end" : 381.3,
+          "start" : 380.28,
+          "word" : " Ready?"
+        }
+      ]
+    },
+    {
+      "end" : 385.14,
+      "start" : 381.42,
+      "text" : " Ladies and gentlemen, I'm doing this for my kids.",
+      "words" : [
+        {
+          "end" : 382.62,
+          "start" : 381.42,
+          "word" : " Ladies"
+        },
+        {
+          "end" : 382.74,
+          "start" : 382.62,
+          "word" : " and"
+        },
+        {
+          "end" : 383.34,
+          "start" : 382.74,
+          "word" : " gentlemen,"
+        },
+        {
+          "end" : 383.88,
+          "start" : 383.34,
+          "word" : " I'm"
+        },
+        {
+          "end" : 384.18,
+          "start" : 383.88,
+          "word" : " doing"
+        },
+        {
+          "end" : 384.3,
+          "start" : 384.18,
+          "word" : " this"
+        },
+        {
+          "end" : 384.66,
+          "start" : 384.3,
+          "word" : " for"
+        },
+        {
+          "end" : 384.84,
+          "start" : 384.66,
+          "word" : " my"
+        },
+        {
+          "end" : 385.08,
+          "start" : 384.84,
+          "word" : " kids."
+        }
+      ]
+    }
+  ],
+  "text" : "Dad! Bingo! Mummy! Excuse me? Yes, over here. Ooh, I eat crown. Oops. Oh, yes. Can we get the bill, please? Can we get that? Louie, inside voice. Ooh, can we get the beer? Is Bingo gonna eat that chip? Uh, no, I think she's finished. Scab. Yes. Hey, where's my chick? Daddy. What? Are you saving that to me? I know. I said I was sorry, kid. It's my fault. I thought you'd finished. Oh, you still very hungry. How can we make it up to you, bingo? Yeah, name your price. I know. serious. Dance mode. Oh, not dance mode. This appetite is very good. That's nice. You're so excited. Me too. Right, you get three dance modes, bingo. And then that's it. Okay. Green dog, come on. There you go, it! Shall we put Mama's dance bar? Um, yes, OK. I'll go it. funny. Still got it, babe. You get yours. Louie, the next dance murder's going to be mine to choose one, okay? Not you. Okay. Are you gonna use your dance riding here, bingo? No, I want to save it for somewhere special. Plus, there's no music here. Oh, yeah. Ah, what a shame. Next, please. How can I help? I just need to change the address on this? Okay, I'll need to see two forms of ID, please. Two... Oh, hang on. Let me have a look. Ooh, music. Bingo, can I please use dance mode on your dad? Uh, well, it's just, please. Okay, yes. Thank you, thank you, thank you. Well, I've got my gym card. I sort of got my picture on it. Uh, no, I can't use a gym card, mate. Oh, no. Dance mode. Uh, are you OK? I'm fine. Just ignore this. Now, about my. Oh I'm sorry, we can only accept. Look, if you could just stop dancing for a moment. Good, mate. That was gloria. Yeah, yeah. When are you gonna use your last dance, my video? Last one. But I haven't even used my first one yet. What's that noise? Uh, let's go this way, it's good. Come on, come on, come on. Up in the sea up there. Oh, look. Shake it. Shake your tail! He's playing music with songs. Wow. Jessica Pce for your dance mark? Oh, yeah. Do it, bingo. Dad. Oh, hang on. hang on. Hey. Look, uh, you seem like you cheered up, Bingo. Maybe we can forget about that last dance, man. Aw, what? No fair. Okay, look, I'm gonna buy your last dance mode off for, uh, ten... No no, no. 20 bucks. 10, no. Whoa, $20 bucks. You could buy a snow button. Yeah, yeah, yes, no, but. That thing sounds good. Please, bingo. Pretty, please. Um, OK. Hey, let's go. Phew! This is not good parenting. Oh, there it is. Look, Bingo. You pushed this. Yes. And he pushed this one. No. What do you think? Do you want it? Yeah. Should we get it? Uh... Okay. Yo, yo, yo, yo. Well, that'll work out, didn't it, kids? Yes. Yes. Yes, yes, yes. Oh, bingo. What's up? You want to tell us what's the matter, honey? Do you not like your yes, no button? No. Bet you said you wanted it. Hurry, inside voice. But she said she wanted it. So why is she upset? Is it because people keep taking things from you without asking? Yes. I thought so. Like when I took your last chip? Yes. And I took one of your dance modes. Yes. Well, I took one, too, but I asked. We all asked. And she said yes. Did he, you bingo? Yes. See? So what are we meant to do, then? This is confusing. Bingo, sometimes does your outside voice say yes? When your inside voice really means no? Oh, yeah, like this. Yes! yes! I'm sorry, bingo. Me, too. Yeah, me too. Can you think of one way that we can make it up to you? Whoa. Hang on. Yes. Hey, hey. This is gonna be fun. Uh, boy. Ready, big guy? This seems to happen to us a lot. Just dance like no one's watching. Ready? Ladies and gentlemen, I'm doing this for my kids."
+}
