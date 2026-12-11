@@ -258,6 +258,17 @@ S02 53.8%, S03 38.5%, synthetic 83.3% — in 0.6 s/clip. FluidAudio
 (ANE Parakeet + pyannote VBx + embedding export) and the Mac-mini
 WhisperKit/SpeechAnalyzer runs are the next stage. whisper.cpp CoreML
 is blocked on both CLT-only Macs (no `coremlc`).
+
+### Wave 13 — Mac mini ANE completion (M4, clips + synthetic-srv)
+
+FluidAudio built (same SwiftPM workaround) and run there: Ultra ASR
+matches Admin (S03 14.2%); offline diarization collapses on S02/S03
+(S01 62.5% with 2 speakers), streaming auto-counts 2–3 everywhere
+(synthetic 83.3%), forced-3 mirrors Admin scores. SpeechAnalyzer on
+Mac mini matches Admin (S03 12.1%, ~1–4 s/clip). With this, every
+queued tool×clip combination in the research matrix has at least one
+machine datapoint; remaining gaps are the gated pyannote online path
+(offline cache route works) and optional cross-machine duplicates.
 Full coverage audit: `docs/COVERAGE.md`. Every run’s wall time, CPU
 user/sys/total seconds, peak RSS, memory footprint, GPU utilization
 (where sampled) and accuracy scores, for both machines, are tabulated
@@ -272,7 +283,7 @@ children’s voices with singing.
 <!-- GENERATED:RESULTS:START (tools/report_readme.py from dataset/runs.json — do not hand-edit) -->
 ### Generated results tables (from `dataset/runs.json`)
 
-_226 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
+_245 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
 
 **Best ASR per hand-checked clip (dialogue words wrong):**
 
