@@ -1,0 +1,37 @@
+{
+  "reference_words": 75,
+  "hypothesis_words": 0,
+  "wer": null,
+  "cer": null,
+  "wer_cer_reason": "hypothesis carries no words (diarization-only run); word scores come from the ASR tool runs",
+  "wer_dialogue_only": null,
+  "cer_dialogue_only": null,
+  "dialogue_only_note": "no sung segments in reference; dialogue-only equals all-in",
+  "word_start_error": null,
+  "word_start_error_reason": "reference or hypothesis has no matched word times",
+  "segment_timing": {
+    "start_error": {
+      "n": 6,
+      "mean_seconds": 0.1209
+    },
+    "end_error": {
+      "n": 6,
+      "mean_seconds": 0.2232
+    },
+    "note": "matched by maximum overlap; null when no overlapping segments carry times"
+  },
+  "diarization": {
+    "speaker_label_accuracy": 0.8333,
+    "speaker_label_accuracy_reason": null,
+    "segments_compared": 6,
+    "best_speaker_mapping_hyp_to_ref": {
+      "1": "SPEAKER_B",
+      "2": "SPEAKER_A"
+    },
+    "ref_speaker_count": 2,
+    "hyp_speaker_count": 2,
+    "speaker_count_error": 0,
+    "frame_speaker_error_0.1s": 0.16,
+    "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
+  }
+}
