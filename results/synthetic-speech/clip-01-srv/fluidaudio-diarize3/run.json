@@ -1,0 +1,83 @@
+{
+  "tool": "fluidaudio-diarize3",
+  "episode": "synthetic-speech/clip-01-srv",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "4bb16127b13ffca019748913def143236999ba8012f016dcd10f398a0f7aa38e",
+  "status": "done",
+  "started_at": "2026-12-11T06:14:24.220178+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        3.79,
+        6.05,
+        7.04
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 48.8,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/server/Development/FluidAudio/.build/release/fluidaudiocli",
+    "process",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "--mode",
+    "offline",
+    "--output",
+    "/Users/server/Development/scope-transcription-bench/results/synthetic-speech/clip-01-srv/fluidaudio-diarize3/audio-16k.fluid-diarize.json",
+    "--compute-units",
+    "ane",
+    "--num-speakers",
+    "3"
+  ],
+  "finished_at": "2026-12-11T06:14:25.540321+00:00",
+  "elapsed_seconds": 1.28,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      4.22314453125,
+      6.0693359375,
+      7.03173828125
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 234209280,
+    "peak_rss_mb": 223.4,
+    "peak_memory_footprint_bytes": 181863120,
+    "peak_memory_footprint_mb": 173.4,
+    "elapsed_real_s": 1.25,
+    "time_l_real_seconds": 1.25,
+    "cpu_user_s": 1.08,
+    "cpu_sys_s": 0.21,
+    "cpu_total_s": 1.29,
+    "page_faults": 60,
+    "instructions_retired": 2881909098,
+    "cycles_elapsed": 1082085991
+  },
+  "gpu": {
+    "samples_n": 2,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/synthetic-speech/clip-01-srv/fluidaudio-diarize3/audio-16k.fluid-diarize.json",
+  "log": "results/synthetic-speech/clip-01-srv/fluidaudio-diarize3/run.log",
+  "normalized_output": "results/synthetic-speech/clip-01-srv/fluidaudio-diarize3/transcript.normalized.json",
+  "segments": 6
+}
