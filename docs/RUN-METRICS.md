@@ -28,6 +28,7 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whisperkit-diarize3 | done | 0.6 | 1.0 | 0.1 | 1.0 | 333.0 | 262.0 | 0.0 | 0 | — | — | — | 0.7083 |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whisperkit-turbo-ane | done | 29.7 | 6.1 | 2.9 | 9.0 | 214.0 | 190.0 | 1.7 | 50 | 0.4404 | 0.2805 | 0.5508 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whispermlx-large-v3-turbo | done | 33.4 | 10.5 | 6.4 | 16.8 | 1210.0 | 5468.0 | — | — | 0.4312 | 0.2439 | 0.4103 | — |
+| Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whispermlx-large-v3-turbo-diarized | done | 37.8 | 10.2 | 6.7 | 16.9 | 1680.0 | 7747.0 | 73.3 | 100 | 0.4312 | 0.3171 | 0.4409 | 0.6667 |
 | Admin M1/8GB | bluey/season-01/s01e01/clip-01-admin | whispermlx-medium-mlx-4bit | done | 15.7 | 7.2 | 2.5 | 9.8 | 1460.0 | 4587.0 | — | — | 0.4771 | 0.3049 | 0.4159 | — |
 | Admin M1/8GB | bluey/season-01/s01e01/full-admin | apple-speech-analyzer-en | done | 4.5 | 0.3 | 0.1 | 0.3 | 20.0 | 6.0 | 0.0 | 0 | 0.3213 | 0.2582 | — | — |
 | Admin M1/8GB | bluey/season-01/s01e01/full-admin | fluidaudio-diarize-offline | done | 2.7 | 4.1 | 0.3 | 4.5 | 512.0 | 463.0 | 0.0 | 0 | — | — | — | 0.6 |
@@ -61,6 +62,7 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whisperkit-turbo-ane | done | 13.8 | 2.6 | 0.7 | 3.2 | 212.0 | 189.0 | 4.8 | 67 | 0.2466 | 0.2466 | 0.1873 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whisperkit-turbo-cpuonly | done | 29.6 | 61.5 | 3.0 | 64.5 | 3376.0 | 447.0 | 1.7 | 48 | 0.2397 | 0.2397 | 0.1692 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whispermlx-large-v3-turbo | done | 15.8 | 6.1 | 3.6 | 9.7 | 1416.0 | 5316.0 | — | — | 0.3356 | 0.3356 | 0.3112 | — |
+| Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whispermlx-large-v3-turbo-diarized | done | 26.1 | 7.1 | 5.2 | 12.3 | 1620.0 | 7644.0 | 69.7 | 99 | 0.3356 | 0.3356 | 0.3112 | 0.4231 |
 | Admin M1/8GB | bluey/season-02/s02e01/clip-01-admin | whispermlx-medium-mlx-4bit | done | 18.1 | 8.0 | 3.4 | 11.3 | 1427.0 | 4795.0 | — | — | 0.3219 | 0.3219 | 0.3082 | — |
 | Admin M1/8GB | bluey/season-02/s02e01/full-admin | apple-speech-analyzer-en | done | 4.5 | 0.3 | 0.1 | 0.4 | 20.0 | 7.0 | 0.0 | 0 | 0.2655 | 0.2572 | — | — |
 | Admin M1/8GB | bluey/season-02/s02e01/full-admin | fluidaudio-diarize-offline | done | 2.6 | 4.0 | 0.3 | 4.3 | 510.0 | 461.0 | 0.0 | 0 | — | — | — | 0.1429 |
@@ -96,7 +98,7 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whisperkit-turbo-cpuonly | done | 34.1 | 65.1 | 4.2 | 69.3 | 3286.0 | 438.0 | 2.5 | 67 | 0.1489 | 0.1489 | 0.1069 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whisperkit-turbo-diarized | done | 46.1 | 5.7 | 1.1 | 6.8 | 519.0 | 443.0 | 1.5 | 67 | 0.1631 | 0.1631 | 0.1186 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispermlx-large-v3-turbo | done | 69.7 | 11.3 | 11.1 | 22.4 | 2073.0 | 5348.0 | — | — | 0.1064 | 0.1064 | 0.0805 | — |
-| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispermlx-large-v3-turbo-diarized | error | 20.0 | 6.2 | 4.9 | 11.0 | 852.0 | 5146.0 | — | — | — | — | — | — |
+| Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispermlx-large-v3-turbo-diarized | done | 30.8 | 7.2 | 6.2 | 13.5 | 1064.0 | 7676.0 | 60.1 | 99 | 0.1064 | 0.1064 | 0.0805 | 0.3846 |
 | Admin M1/8GB | bluey/season-03/s03e01/clip-01-admin | whispermlx-medium-mlx-4bit | done | 22.4 | 9.0 | 4.9 | 13.8 | 1081.0 | 4360.0 | — | — | 0.1135 | 0.1135 | 0.0849 | — |
 | Admin M1/8GB | bluey/season-03/s03e01/full-admin | apple-speech-analyzer-en | done | 4.8 | 0.3 | 0.1 | 0.4 | 20.0 | 7.0 | 0.0 | 0 | 0.1486 | 0.1486 | — | — |
 | Admin M1/8GB | bluey/season-03/s03e01/full-admin | fluidaudio-diarize-offline | done | 3.4 | 4.3 | 0.4 | 4.7 | 520.0 | 470.0 | 0.0 | 0 | — | — | — | — |
@@ -121,6 +123,7 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Admin M1/8GB | synthetic-speech/clip-01 | sherpa-diarize-t07 | done | 3.4 | 12.9 | 0.1 | 13.0 | 199.0 | 172.0 | 0.0 | 0 | — | — | — | 1.0 |
 | Admin M1/8GB | synthetic-speech/clip-01 | sherpa-diarize-t08 | done | 3.4 | 13.1 | 0.1 | 13.1 | 198.0 | 172.0 | 0.0 | 0 | — | — | — | 1.0 |
 | Admin M1/8GB | synthetic-speech/clip-01 | whisperkit-diarize3 | done | 0.5 | 0.4 | 0.0 | 0.4 | 142.0 | 98.0 | 0.0 | 0 | — | — | — | 0.8333 |
+| Admin M1/8GB | synthetic-speech/clip-01 | whispermlx-large-v3-turbo-diarized | done | 19.2 | 6.1 | 4.1 | 10.2 | 1781.0 | 6496.0 | 45.7 | 99 | 0.0267 | 0.0267 | 0.0159 | 1.0 |
 | Admin M1/8GB | synthetic-speech/clip-01 | whispermlx-medium-mlx-4bit | done | 12.9 | 6.3 | 2.8 | 9.1 | 1422.0 | 4438.0 | — | — | 0.0267 | — | 0.0159 | — |
 | Mac mini M4/16GB | bluey/season-01/s01e01/clip-01 | hex-cohere-transcribe | done | 10.6 | 0.1 | 0.1 | 0.1 | 30.0 | 1.0 | — | — | 0.5321 | — | 0.4284 | — |
 | Mac mini M4/16GB | bluey/season-01/s01e01/clip-01 | hex-fluid-speech-pro | done | 8.2 | 0.1 | 0.1 | 0.1 | 30.0 | 1.0 | — | — | 0.5321 | — | 0.42 | — |
@@ -228,6 +231,7 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | sherpa-diarize | done | 6.6 | 23.1 | 0.4 | 23.5 | 186.0 | 159.0 | — | — | — | — | — | 1.0 |
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | whispercpp-large-v3-turbo-q5_0-seg | done | 8.2 | 2.2 | 1.0 | 3.2 | 851.0 | 841.0 | — | — | 0.0267 | 0.0267 | 0.0159 | — |
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | whisperkit-diarize3 | done | 1.5 | 1.3 | 0.1 | 1.4 | 116.0 | 99.0 | 0.0 | 0 | — | — | — | 0.8333 |
+| Mac mini M4/16GB | synthetic-speech/clip-01-srv | whisperkit-turbo-ane | done | 95.6 | 8.4 | 1.5 | 9.9 | 313.0 | 138.0 | 0.1 | 2 | 0.0267 | 0.0267 | 0.0159 | — |
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | whispermlx-large-v3-turbo | done | 41.0 | 20.0 | 11.4 | 31.5 | 1267.0 | 5245.0 | — | — | 0.0267 | 0.0267 | 0.0159 | — |
 
-Total runs listed: 221.
+Total runs listed: 225.

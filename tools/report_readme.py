@@ -64,15 +64,15 @@ def section(dataset):
     # Diarization on hand-checked clips + synthetic
     lines.append("**Diarization accuracy (share of lines with correct speaker, best mapping):**")
     lines.append("")
-    lines.append("| Reference (hand-checked/synthetic) | Senko | sherpa-diarize |")
-    lines.append("|---|---|---|")
+    lines.append("| Reference (hand-checked/synthetic) | Senko | sherpa-diarize | pyannote (whispermlx) |")
+    lines.append("|---|---|---|---|")
     for key in sorted(k for k, r in refs.items() if (r["ear_checked"] or k.startswith("synthetic"))):
         row = []
-        for tool in ("senko-diarize", "sherpa-diarize"):
+        for tool in ("senko-diarize", "sherpa-diarize", "whispermlx-large-v3-turbo-diarized"):
             vals = [r["diarization_accuracy"] for r in runs
                     if r["reference_key"] == key and r["tool"] == tool and r.get("diarization_accuracy") is not None]
             row.append(pct(max(vals)) if vals else "—")
-        lines.append(f"| {key} | {row[0]} | {row[1]} |")
+        lines.append(f"| {key} | {row[0]} | {row[1]} | {row[2]} |")
     lines.append("")
     # Full episodes best dialogue/all
     lines.append("**Best full-episode ASR (subtitle draft references; dialogue WER where timed tools allow):**")

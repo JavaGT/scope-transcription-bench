@@ -136,3 +136,14 @@ second opinion — not a replacement — until it is tuned on labelled
 episodes. Forced-count modes (WhisperKit/FluidAudio `--num-speakers 3`)
 are benchmarks of segmentation quality only, never production settings
 for unknown casts.
+
+**Pyannote update (Admin, offline cache borrowed from Mac mini):**
+whispermlx `--diarize` (pyannote community-1, run with `HF_HUB_OFFLINE=1`
+from cache copied from the Mac mini — both accounts’ tokens return 401
+gated for online download) scores: S01 66.7% (2 speakers, frame 36.4%),
+S02 42.3% (3, 61.1%), S03 38.5% (1 — collapse, same failure as
+WhisperKit/FluidAudio on the quiet bedroom clip), synthetic 100%
+(frame 3.6%). Best-in-class on S01 accuracy, still under-counts
+everywhere. The S03 one-speaker collapse is now seen in *every*
+auto diarizer tested except Senko (which finds 2) — quiet child
+voices in that clip are simply very close in embedding space.
