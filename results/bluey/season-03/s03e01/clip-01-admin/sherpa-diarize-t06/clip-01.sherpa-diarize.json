@@ -1,0 +1,51 @@
+{
+  "segments": [
+    {
+      "start": 0.03096874989569187,
+      "end": 6.76409387588501,
+      "speaker": 0,
+      "confidence": -2.0,
+      "duration": 6.73312520980835
+    },
+    {
+      "start": 5.937219142913818,
+      "end": 6.5784687995910645,
+      "speaker": 1,
+      "confidence": -2.0,
+      "duration": 0.6412496566772461
+    },
+    {
+      "start": 9.767844200134277,
+      "end": 11.050344467163086,
+      "speaker": 1,
+      "confidence": -2.0,
+      "duration": 1.2825002670288086
+    },
+    {
+      "start": 11.590344429016113,
+      "end": 25.19159507751465,
+      "speaker": 1,
+      "confidence": -2.0,
+      "duration": 13.601250648498535
+    },
+    {
+      "start": 27.132219314575195,
+      "end": 28.16159439086914,
+      "speaker": 1,
+      "confidence": -2.0,
+      "duration": 1.0293750762939453
+    },
+    {
+      "start": 28.920969009399414,
+      "end": 54.97597122192383,
+      "speaker": 1,
+      "confidence": -2.0,
+      "duration": 26.055002212524414
+    }
+  ],
+  "num_speakers": 2,
+  "num_segments": 6,
+  "sample_rate": 16000,
+  "num_clusters": -1,
+  "threshold": 0.6
+}

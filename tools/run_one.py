@@ -120,11 +120,14 @@ def build_command(tool, audio, out_dir):
         if tool == "whisperkit-turbo-diarized":
             cmd += ["--diarization"]
         return cmd, os.path.join(out_dir, stem + ".json")
-    if tool in ("whisperkit-diarize", "whisperkit-diarize3"):
+    if tool.startswith("whisperkit-diarize"):
         out = os.path.join(out_dir, stem + ".rttm")
         cmd = ["whisperkit-cli", "diarize", "--audio-path", audio, "--rttm-path", out]
         if tool == "whisperkit-diarize3":
             cmd += ["--num-speakers", "3"]  # configured variant: forced speaker count
+        _wkthr = {"whisperkit-diarize-thr02": "0.2", "whisperkit-diarize-thr03": "0.3", "whisperkit-diarize-thr045": "0.45"}
+        if tool in _wkthr:
+            cmd += ["--cluster-distance-threshold", _wkthr[tool]]
         return cmd, out
     if tool == "apple-speech-analyzer-en":
         binary = os.environ.get("APPLE_SA_BIN",
@@ -147,7 +150,7 @@ def build_command(tool, audio, out_dir):
         cmd = [sherpa_py, script, "--kind", kind, "--model-dir", model_dir,
                "--audio", audio, "--out", out]
         return cmd, out
-    if tool == "sherpa-diarize":
+    if tool.startswith("sherpa-diarize"):
         sherpa_py = os.path.expanduser(os.environ.get(
             "SHERPA_PYTHON", "~/Development/bench-venv-sherpa/bin/python"))
         model_dir = os.path.join(REPO, "work", "models", "sherpa-diarize")
@@ -156,6 +159,9 @@ def build_command(tool, audio, out_dir):
                "--seg-model", os.path.join(model_dir, "model.int8.onnx"),
                "--emb-model", os.path.join(model_dir, "wespeaker_en_voxceleb_resnet34_LM.onnx"),
                "--audio", audio, "--out", out]
+        _thr = {"sherpa-diarize-t06": "0.6", "sherpa-diarize-t07": "0.7", "sherpa-diarize-t08": "0.8"}
+        if tool in _thr:
+            cmd += ["--threshold", _thr[tool]]
         return cmd, out
     if tool == "senko-diarize":
         py = os.path.expanduser(os.environ.get(

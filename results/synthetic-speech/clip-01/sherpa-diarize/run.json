@@ -1,0 +1,82 @@
+{
+  "tool": "sherpa-diarize",
+  "episode": "synthetic-speech/clip-01",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "74b467d5e6c50a6019bf0a424c5ebf675c8b761959dede544524c793370c85ba",
+  "status": "done",
+  "started_at": "2026-12-11T00:09:46.310098+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        2.47,
+        1.59,
+        1.64
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 84.8,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/admin/Development/bench-venv-sherpa/bin/python",
+    "/Users/admin/Development/scope-transcription-bench/tools/sherpa_diarize.py",
+    "--seg-model",
+    "/Users/admin/Development/scope-transcription-bench/work/models/sherpa-diarize/model.int8.onnx",
+    "--emb-model",
+    "/Users/admin/Development/scope-transcription-bench/work/models/sherpa-diarize/wespeaker_en_voxceleb_resnet34_LM.onnx",
+    "--audio",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "--out",
+    "/Users/admin/Development/scope-transcription-bench/results/synthetic-speech/clip-01/sherpa-diarize/audio-16k.sherpa-diarize.json"
+  ],
+  "finished_at": "2026-12-11T00:09:49.172123+00:00",
+  "elapsed_seconds": 2.85,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      2.4658203125,
+      1.5869140625,
+      1.6357421875
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 208338944,
+    "peak_rss_mb": 198.7,
+    "peak_memory_footprint_bytes": 180586368,
+    "peak_memory_footprint_mb": 172.2,
+    "elapsed_real_s": 2.79,
+    "time_l_real_seconds": 2.79,
+    "cpu_user_s": 10.79,
+    "cpu_sys_s": 0.04,
+    "cpu_total_s": 10.83,
+    "page_faults": 1,
+    "instructions_retired": 148060865456,
+    "cycles_elapsed": 32013390946
+  },
+  "gpu": {
+    "samples_n": 3,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/synthetic-speech/clip-01/sherpa-diarize/audio-16k.sherpa-diarize.json",
+  "log": "results/synthetic-speech/clip-01/sherpa-diarize/run.log",
+  "normalized_output": "results/synthetic-speech/clip-01/sherpa-diarize/transcript.normalized.json",
+  "segments": 6
+}

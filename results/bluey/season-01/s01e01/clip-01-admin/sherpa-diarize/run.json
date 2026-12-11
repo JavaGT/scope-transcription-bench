@@ -1,0 +1,82 @@
+{
+  "tool": "sherpa-diarize",
+  "episode": "bluey/season-01/s01e01/clip-01-admin",
+  "audio": "work/bluey/season-01/s01e01/clip-01.wav",
+  "audio_sha256": "185be7abe5d6398d127c728534c78960bd81272796856cefe07267aec14d1bfc",
+  "status": "done",
+  "started_at": "2026-12-11T00:09:33.605776+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        1.85,
+        1.43,
+        1.58
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 86.1,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/admin/Development/bench-venv-sherpa/bin/python",
+    "/Users/admin/Development/scope-transcription-bench/tools/sherpa_diarize.py",
+    "--seg-model",
+    "/Users/admin/Development/scope-transcription-bench/work/models/sherpa-diarize/model.int8.onnx",
+    "--emb-model",
+    "/Users/admin/Development/scope-transcription-bench/work/models/sherpa-diarize/wespeaker_en_voxceleb_resnet34_LM.onnx",
+    "--audio",
+    "work/bluey/season-01/s01e01/clip-01.wav",
+    "--out",
+    "/Users/admin/Development/scope-transcription-bench/results/bluey/season-01/s01e01/clip-01-admin/sherpa-diarize/clip-01.sherpa-diarize.json"
+  ],
+  "finished_at": "2026-12-11T00:09:40.255094+00:00",
+  "elapsed_seconds": 6.64,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      2.33251953125,
+      1.54638671875,
+      1.6220703125
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 229441536,
+    "peak_rss_mb": 218.8,
+    "peak_memory_footprint_bytes": 201639808,
+    "peak_memory_footprint_mb": 192.3,
+    "elapsed_real_s": 6.61,
+    "time_l_real_seconds": 6.61,
+    "cpu_user_s": 25.82,
+    "cpu_sys_s": 0.06,
+    "cpu_total_s": 25.88,
+    "page_faults": 1,
+    "instructions_retired": 345859822880,
+    "cycles_elapsed": 76048413538
+  },
+  "gpu": {
+    "samples_n": 7,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-01/s01e01/clip-01-admin/sherpa-diarize/clip-01.sherpa-diarize.json",
+  "log": "results/bluey/season-01/s01e01/clip-01-admin/sherpa-diarize/run.log",
+  "normalized_output": "results/bluey/season-01/s01e01/clip-01-admin/sherpa-diarize/transcript.normalized.json",
+  "segments": 22
+}
