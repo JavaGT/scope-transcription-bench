@@ -134,6 +134,22 @@ def build_command(tool, audio, out_dir):
                                 os.path.join(REPO, "work", "apple-speech-analyzer", "transcribe"))
         out = os.path.join(out_dir, stem + ".applesa.json")
         return [binary, audio, "--lang", "en-US", "--out", out], out
+    if tool in ("fluidaudio-parakeet-ultra", "fluidaudio-diarize-offline",
+                "fluidaudio-diarize-streaming", "fluidaudio-diarize3"):
+        binary = os.environ.get("FLUIDAUDIO_BIN",
+                                os.path.expanduser("~/Development/FluidAudio/.build/release/fluidaudiocli"))
+        if tool == "fluidaudio-parakeet-ultra":
+            out = os.path.join(out_dir, stem + ".fluid.json")
+            return [binary, "transcribe", audio, "--model-version", "ultra",
+                    "--word-timestamps", "--output-json", out], out
+        out = os.path.join(out_dir, stem + ".fluid-diarize.json")
+        if tool == "fluidaudio-diarize-streaming":
+            return [binary, "process", audio, "--output", out], out
+        cmd = [binary, "process", audio, "--mode", "offline", "--output", out,
+               "--compute-units", "ane"]
+        if tool == "fluidaudio-diarize3":
+            cmd += ["--num-speakers", "3"]  # configured variant: forced count
+        return cmd, out
     if tool == "insanely-fast-whisper-large-v3":
         out = os.path.join(out_dir, stem + ".insanely.json")
         cmd = ["insanely-fast-whisper", "--file-name", audio,

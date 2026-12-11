@@ -191,6 +191,35 @@ def from_rttm(data, tool, model):
             "speakers_detected": len({s['speaker'] for s in segments}), "segments": segments}
 
 
+def from_fluid_asr(data, tool, model):
+    # fluidaudiocli transcribe --output-json: {text, durationSeconds, wordTimings:[{word,startTime,endTime,confidence}]}
+    words = [{"word": str(w.get("word", "")).strip(),
+              "start": _f(w.get("startTime")), "end": _f(w.get("endTime")),
+              "speaker": None, "score": _f(w.get("confidence"))}
+             for w in (data.get("wordTimings") or [])]
+    words = [w for w in words if w["word"]]
+    dur = _f(data.get("durationSeconds"))
+    seg = {"start": words[0]["start"] if words else 0.0,
+           "end": words[-1]["end"] if words else dur,
+           "speaker": None, "text": str(data.get("text", "")).strip(), "words": words}
+    return {"tool": tool, "model": model, "kind": "asr", "segments": [seg] if (words or seg["text"]) else []}
+
+
+def from_fluid_diarize(data, tool, model):
+    # fluidaudiocli process --output: {speakerCount, segments:[{speakerId,startTimeSeconds,endTimeSeconds,embedding[256],qualityScore}]}
+    segments = []
+    for s in data.get("segments") or []:
+        seg = {"start": _f(s.get("startTimeSeconds")), "end": _f(s.get("endTimeSeconds")),
+               "speaker": str(s.get("speakerId", s.get("speaker"))), "text": "", "words": []}
+        if isinstance(s.get("embedding"), list):
+            seg["embedding"] = s["embedding"]  # preserved for embedding-similarity analysis
+        segments.append(seg)
+    segments.sort(key=lambda x: (x["start"] is None, x["start"] or 0))
+    return {"tool": tool, "model": model, "kind": "diarization",
+            "speakers_detected": data.get("speakerCount", len({s['speaker'] for s in segments})),
+            "segments": segments}
+
+
 def from_hex(data, tool, model):
     # hex transcribe --json: exact shape to be confirmed from first sample;
     # defensively handle {text}, {segments/transcript: [...]}, and plain text
@@ -293,6 +322,10 @@ NORMALIZERS = {
     "whisperkit-diarize-thr03": from_rttm,
     "whisperkit-diarize-thr045": from_rttm,
     "apple-speech-analyzer-en": from_whispermlx,
+    "fluidaudio-parakeet-ultra": from_fluid_asr,
+    "fluidaudio-diarize-offline": from_fluid_diarize,
+    "fluidaudio-diarize-streaming": from_fluid_diarize,
+    "fluidaudio-diarize3": from_fluid_diarize,
     "whispercpp-large-v3-turbo-q5_0": from_whispercpp,
     "whispercpp-large-v3-turbo-q5_0-seg": from_whispercpp,
     "hex-parakeet-unified-en": from_hex,
@@ -331,6 +364,10 @@ MODELS = {
     "whisperkit-diarize-thr03": "argmaxinc/speakerkit-coreml (cluster-distance-threshold 0.3, auto count)",
     "whisperkit-diarize-thr045": "argmaxinc/speakerkit-coreml (cluster-distance-threshold 0.45, auto count)",
     "apple-speech-analyzer-en": "Apple SpeechTranscriber en-US (SpeechAnalyzer, system asset)",
+    "fluidaudio-parakeet-ultra": "FluidInference/parakeet-ultra-coreml via fluidaudiocli (ANE)",
+    "fluidaudio-diarize-offline": "FluidAudio offline VBx diarization (pyannote seg + WeSpeaker, ANE)",
+    "fluidaudio-diarize-streaming": "FluidAudio streaming diarization (auto count, ANE)",
+    "fluidaudio-diarize3": "FluidAudio offline VBx forced --num-speakers 3 (configured variant)",
     "whispercpp-large-v3-turbo-q5_0": "ggml-large-v3-turbo-q5_0 (token mode -ml 1)",
     "whispercpp-large-v3-turbo-q5_0-seg": "ggml-large-v3-turbo-q5_0 (segment mode, no -ml)",
     "hex-parakeet-unified-en": "hex: parakeet-unified-en-0.6b (verify via hex model list)",

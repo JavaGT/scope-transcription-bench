@@ -182,6 +182,23 @@ def test_sherpa_diarize_normalizer():
     assert out["segments"][1]["start"] == 1.5 and out["segments"][1]["end"] == 3.0, out
 
 
+def test_fluid_normalizers():
+    asr = {"text": "Hello world", "durationSeconds": 2.0,
+           "wordTimings": [{"word": "Hello", "startTime": 0, "endTime": 0.5, "confidence": 0.9},
+                           {"word": "world", "startTime": 0.5, "endTime": 1.0, "confidence": 0.8}]}
+    out = normalize_mod.normalize("fluidaudio-parakeet-ultra", asr)
+    assert [w["word"] for w in out["segments"][0]["words"]] == ["Hello", "world"], out
+    assert out["segments"][0]["words"][1]["score"] == 0.8, out
+    diar = {"speakerCount": 2, "segments": [
+        {"speakerId": "S1", "startTimeSeconds": 0, "endTimeSeconds": 1, "embedding": [1.0, 0.0]},
+        {"speakerId": "S2", "startTimeSeconds": 1, "endTimeSeconds": 2, "embedding": [0.0, 1.0]}]}
+    out2 = normalize_mod.normalize("fluidaudio-diarize-offline", diar)
+    assert [s["speaker"] for s in out2["segments"]] == ["S1", "S2"], out2
+    assert out2["segments"][0]["embedding"] == [1.0, 0.0], out2
+    sim = emb.analyse(out2)
+    assert sim["centroid_cosine_between_speakers"]["S1 vs S2"] == 0.0, sim
+
+
 if __name__ == "__main__":
     test_perfect()
     test_one_wrong_word_and_swapped_speakers()
@@ -190,5 +207,6 @@ if __name__ == "__main__":
     test_whispercpp_and_hex_normalizers()
     test_sherpa_normalizers()
     test_sherpa_diarize_normalizer()
+    test_fluid_normalizers()
     test_embeddings()
     print("SMOKE OK")
