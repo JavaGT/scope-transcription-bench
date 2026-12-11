@@ -1,0 +1,50 @@
+# Senko loading times — cold per-file vs persistent process
+
+Measured 2026-12-11 on Admin MacBook Air (M1) with
+`tools/senko_loading_benchmark.py` (senko venv Python). Raw numbers:
+`results/senko-loading/timing.json`.
+
+## Breakdown (one fresh process)
+
+| Step | Seconds |
+| --- | --- |
+| `import senko` | 0.55 |
+| `Diarizer(...)` construction (model load) | 5.26 |
+| Diarize one 55 s clip (in-process) | 0.09–0.14 |
+| Diarize synthetic 24 s clip | 0.05 |
+
+**97% of a cold single-file run is loading.** The actual diarization
+inference is ~0.1 s per clip. Every `senko-diarize` receipt in this repo
+is a cold per-file run (the CLI harness creates one Diarizer per
+invocation), so its elapsed/CPU figures are dominated by this fixed
+~6 s load — they measure “CLI per file” honestly, but they *overstate*
+production batch cost by an order of magnitude.
+
+## Persistent-process amortization (measured components)
+
+| Batch size | Per-file time | vs cold |
+| --- | --- | --- |
+| 1 (cold) | 5.90 s | 1× |
+| 4 | 1.55 s | 3.8× faster |
+| 12 | 0.58 s | 10× |
+| 100 | 0.16 s | 37× |
+
+Formula: `(import + construct) / batch + mean(diarize)`. At Scope-like
+batch sizes (hundreds of files), Senko diarization is effectively
+free next to ASR — the loading cost the owner just eliminated by
+building it to run persistently. Full episodes cost more inference
+(server full runs: ~17–20 s of CPU in-process), but loading remains
+a one-off ~6 s.
+
+## Caveats
+
+- Senko’s own clustering still chooses speaker counts internally;
+  persistence does not change accuracy (same model, same code path) —
+  it only removes repeated loading. Speaker-count findings in
+  `docs/DIARIZATION-COUNT.md` are unaffected.
+- First-ever run on a machine may also pay CoreML model compile/cache
+  costs beyond the steady-state 5.3 s construction measured here
+  (warm caches on both bench Macs by now).
+- A persistent worker must be supervised (restart on crash, one job
+  at a time per machine) — the bench’s crash-safe rules still apply;
+  persistence changes *where* loading sits, not the safety model.

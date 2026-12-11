@@ -1,0 +1,35 @@
+{
+  "machine": "Admins-MacBook-Air-6.local",
+  "import_s": 0.55,
+  "construct_s": 5.26,
+  "runs_same_process": [
+    {
+      "file": "s03e01-clip",
+      "diarize_s": 0.144,
+      "speakers": 2
+    },
+    {
+      "file": "s01e01-clip",
+      "diarize_s": 0.104,
+      "speakers": 3
+    },
+    {
+      "file": "s02e01-clip",
+      "diarize_s": 0.09,
+      "speakers": 6
+    },
+    {
+      "file": "synthetic",
+      "diarize_s": 0.051,
+      "speakers": 2
+    }
+  ],
+  "total_s": 6.19,
+  "cold_per_file_s": 5.9,
+  "amortized": {
+    "batch_1": 5.9,
+    "batch_4": 1.55,
+    "batch_12": 0.58,
+    "batch_100": 0.16
+  }
+}
