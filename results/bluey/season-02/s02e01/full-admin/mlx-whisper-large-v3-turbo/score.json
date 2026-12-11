@@ -1,0 +1,39 @@
+{
+  "reference_words": 791,
+  "hypothesis_words": 0,
+  "wer": null,
+  "cer": null,
+  "wer_cer_reason": "hypothesis carries no words (diarization-only run); word scores come from the ASR tool runs",
+  "wer_dialogue_only": null,
+  "cer_dialogue_only": null,
+  "dialogue_only_counts": {
+    "reference_words": 766,
+    "hypothesis_words": 0,
+    "sung_reference_segments_excluded": 9
+  },
+  "dialogue_only_note": "hypothesis segments whose midpoint falls inside a sung reference segment are excluded",
+  "word_start_error": null,
+  "word_start_error_reason": "reference or hypothesis has no matched word times",
+  "segment_timing": {
+    "start_error": {
+      "n": 129,
+      "mean_seconds": 0.6662
+    },
+    "end_error": {
+      "n": 129,
+      "mean_seconds": 0.7205
+    },
+    "note": "matched by maximum overlap; null when no overlapping segments carry times"
+  },
+  "diarization": {
+    "speaker_label_accuracy": null,
+    "speaker_label_accuracy_reason": "hypothesis carries no speaker labels (ASR-only run); diarization is scored from the dedicated diarization tool run",
+    "segments_compared": 14,
+    "best_speaker_mapping_hyp_to_ref": {},
+    "ref_speaker_count": 7,
+    "hyp_speaker_count": 0,
+    "speaker_count_error": -7,
+    "frame_speaker_error_0.1s": null,
+    "frame_speaker_error_note": "simple transparent DER-style frame disagreement after best mapping; not the NIST DER"
+  }
+}
