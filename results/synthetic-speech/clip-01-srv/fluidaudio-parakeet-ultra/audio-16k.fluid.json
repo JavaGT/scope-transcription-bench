@@ -1,0 +1,456 @@
+{
+  "audioFile" : "work\/synthetic-speech\/clip-01\/audio-16k.wav",
+  "confidence" : 0.99292344,
+  "durationSeconds" : 24.491,
+  "mode" : "batch",
+  "modelVersion" : "ultra",
+  "processingTimeSeconds" : 0.8118809461593628,
+  "rtfx" : 30.165752,
+  "text" : "Hello, my name is Maker 1, and I am testing the transcription bench. Hello, my name is Maker 2, and I will check the words and the timing. The quick brown fox jumps over the lazy dog near the riverbank. Please put the blue notebook on the table beside the yellow pencil. Today the weather is sunny, so we can walk to the park after lunch. Thank you for listening, and goodbye for now.",
+  "wordTimings" : [
+    {
+      "confidence" : 0.9995117,
+      "endTime" : 0.56,
+      "startTime" : 0,
+      "word" : "Hello,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 0.7200000000000001,
+      "startTime" : 0.56,
+      "word" : "my"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 0.9600000000000001,
+      "startTime" : 0.72,
+      "word" : "name"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 1.2,
+      "startTime" : 0.96,
+      "word" : "is"
+    },
+    {
+      "confidence" : 0.9819336,
+      "endTime" : 1.68,
+      "startTime" : 1.2,
+      "word" : "Maker"
+    },
+    {
+      "confidence" : 0.8746745,
+      "endTime" : 2.08,
+      "startTime" : 1.68,
+      "word" : "1,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 2.24,
+      "startTime" : 2.08,
+      "word" : "and"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 2.4800000000000004,
+      "startTime" : 2.24,
+      "word" : "I"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 2.7199999999999998,
+      "startTime" : 2.48,
+      "word" : "am"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 3.04,
+      "startTime" : 2.72,
+      "word" : "testing"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 3.2,
+      "startTime" : 3.04,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 4,
+      "startTime" : 3.2,
+      "word" : "transcription"
+    },
+    {
+      "confidence" : 0.99527997,
+      "endTime" : 4.720000000000001,
+      "startTime" : 4,
+      "word" : "bench."
+    },
+    {
+      "confidence" : 0.9980469,
+      "endTime" : 5.44,
+      "startTime" : 4.72,
+      "word" : "Hello,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 5.6000000000000005,
+      "startTime" : 5.44,
+      "word" : "my"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 5.84,
+      "startTime" : 5.6000000000000005,
+      "word" : "name"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 6.08,
+      "startTime" : 5.84,
+      "word" : "is"
+    },
+    {
+      "confidence" : 0.97721356,
+      "endTime" : 6.5600000000000005,
+      "startTime" : 6.08,
+      "word" : "Maker"
+    },
+    {
+      "confidence" : 0.9785156,
+      "endTime" : 7.04,
+      "startTime" : 6.5600000000000005,
+      "word" : "2,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.2,
+      "startTime" : 7.04,
+      "word" : "and"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.36,
+      "startTime" : 7.2,
+      "word" : "I"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.5200000000000005,
+      "startTime" : 7.36,
+      "word" : "will"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.84,
+      "startTime" : 7.5200000000000005,
+      "word" : "check"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 8,
+      "startTime" : 7.84,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 8.32,
+      "startTime" : 8,
+      "word" : "words"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 8.48,
+      "startTime" : 8.32,
+      "word" : "and"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 8.64,
+      "startTime" : 8.48,
+      "word" : "the"
+    },
+    {
+      "confidence" : 0.9998372,
+      "endTime" : 9.280000000000001,
+      "startTime" : 8.64,
+      "word" : "timing."
+    },
+    {
+      "confidence" : 0.9995117,
+      "endTime" : 9.52,
+      "startTime" : 9.28,
+      "word" : "The"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 9.84,
+      "startTime" : 9.52,
+      "word" : "quick"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 10.24,
+      "startTime" : 9.84,
+      "word" : "brown"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 10.56,
+      "startTime" : 10.24,
+      "word" : "fox"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 10.88,
+      "startTime" : 10.56,
+      "word" : "jumps"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 11.040000000000001,
+      "startTime" : 10.88,
+      "word" : "over"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 11.200000000000001,
+      "startTime" : 11.040000000000001,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 11.68,
+      "startTime" : 11.200000000000001,
+      "word" : "lazy"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 11.92,
+      "startTime" : 11.68,
+      "word" : "dog"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 12.16,
+      "startTime" : 11.92,
+      "word" : "near"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 12.24,
+      "startTime" : 12.16,
+      "word" : "the"
+    },
+    {
+      "confidence" : 0.93486327,
+      "endTime" : 13.200000000000001,
+      "startTime" : 12.24,
+      "word" : "riverbank."
+    },
+    {
+      "confidence" : 0.9998372,
+      "endTime" : 13.68,
+      "startTime" : 13.200000000000001,
+      "word" : "Please"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.84,
+      "startTime" : 13.68,
+      "word" : "put"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.92,
+      "startTime" : 13.84,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 14.24,
+      "startTime" : 13.92,
+      "word" : "blue"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 14.8,
+      "startTime" : 14.24,
+      "word" : "notebook"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 14.96,
+      "startTime" : 14.8,
+      "word" : "on"
+    },
+    {
+      "confidence" : 0.96875,
+      "endTime" : 15.040000000000001,
+      "startTime" : 14.96,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 15.360000000000001,
+      "startTime" : 15.040000000000001,
+      "word" : "table"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 15.68,
+      "startTime" : 15.36,
+      "word" : "beside"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 15.84,
+      "startTime" : 15.68,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 16.4,
+      "startTime" : 15.84,
+      "word" : "yellow"
+    },
+    {
+      "confidence" : 0.9998372,
+      "endTime" : 17.119999999999997,
+      "startTime" : 16.4,
+      "word" : "pencil."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 17.52,
+      "startTime" : 17.12,
+      "word" : "Today"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 17.68,
+      "startTime" : 17.52,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 18,
+      "startTime" : 17.68,
+      "word" : "weather"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 18.16,
+      "startTime" : 18,
+      "word" : "is"
+    },
+    {
+      "confidence" : 0.9995117,
+      "endTime" : 18.8,
+      "startTime" : 18.16,
+      "word" : "sunny,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 18.96,
+      "startTime" : 18.8,
+      "word" : "so"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 19.12,
+      "startTime" : 18.96,
+      "word" : "we"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 19.28,
+      "startTime" : 19.12,
+      "word" : "can"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 19.599999999999998,
+      "startTime" : 19.28,
+      "word" : "walk"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 19.76,
+      "startTime" : 19.6,
+      "word" : "to"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 19.92,
+      "startTime" : 19.76,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 20.240000000000002,
+      "startTime" : 19.92,
+      "word" : "park"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 20.560000000000002,
+      "startTime" : 20.240000000000002,
+      "word" : "after"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 21.279999999999998,
+      "startTime" : 20.56,
+      "word" : "lunch."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 21.68,
+      "startTime" : 21.28,
+      "word" : "Thank"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 21.84,
+      "startTime" : 21.68,
+      "word" : "you"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 22.08,
+      "startTime" : 21.84,
+      "word" : "for"
+    },
+    {
+      "confidence" : 0.9888916,
+      "endTime" : 22.72,
+      "startTime" : 22.080000000000002,
+      "word" : "listening,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 22.88,
+      "startTime" : 22.72,
+      "word" : "and"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 23.52,
+      "startTime" : 22.88,
+      "word" : "goodbye"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 23.759999999999998,
+      "startTime" : 23.52,
+      "word" : "for"
+    },
+    {
+      "confidence" : 0.9992676,
+      "endTime" : 24,
+      "startTime" : 23.76,
+      "word" : "now."
+    }
+  ]
+}
