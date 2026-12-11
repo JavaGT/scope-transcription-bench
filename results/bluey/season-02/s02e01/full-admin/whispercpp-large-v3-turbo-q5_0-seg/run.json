@@ -1,0 +1,82 @@
+{
+  "tool": "whispercpp-large-v3-turbo-q5_0-seg",
+  "episode": "bluey/season-02/s02e01/full-admin",
+  "audio": "work/bluey-from-server/bluey-s02e01.wav",
+  "audio_sha256": "91e303f5d248d68ed2280718336c0b7a4f4c16ee029d49c6da3a1d7c50ad16e9",
+  "status": "done",
+  "started_at": "2026-12-11T03:51:13.996655+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        2.22,
+        2.23,
+        1.94
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 67.7,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 1500,
+  "nice": 10,
+  "command": [
+    "whisper-cli",
+    "-m",
+    "/Users/admin/Development/scope-transcription-bench/work/models/ggml-large-v3-turbo-q5_0.bin",
+    "-f",
+    "work/bluey-from-server/bluey-s02e01.wav",
+    "-l",
+    "en",
+    "-ojf",
+    "-of",
+    "/Users/admin/Development/scope-transcription-bench/results/bluey/season-02/s02e01/full-admin/whispercpp-large-v3-turbo-q5_0-seg/bluey-s02e01.whispercpp"
+  ],
+  "finished_at": "2026-12-11T03:52:32.386611+00:00",
+  "elapsed_seconds": 78.38,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      2.29345703125,
+      2.26611328125,
+      1.98193359375
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 1016414208,
+    "peak_rss_mb": 969.3,
+    "peak_memory_footprint_bytes": 962744640,
+    "peak_memory_footprint_mb": 918.1,
+    "elapsed_real_s": 78.35,
+    "time_l_real_seconds": 78.35,
+    "cpu_user_s": 22.93,
+    "cpu_sys_s": 1.32,
+    "cpu_total_s": 24.25,
+    "page_faults": 36,
+    "instructions_retired": 131029413144,
+    "cycles_elapsed": 36588151093
+  },
+  "gpu": {
+    "samples_n": 76,
+    "util_mean_pct": 85.5,
+    "util_max_pct": 100,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-02/s02e01/full-admin/whispercpp-large-v3-turbo-q5_0-seg/bluey-s02e01.whispercpp.json",
+  "log": "results/bluey/season-02/s02e01/full-admin/whispercpp-large-v3-turbo-q5_0-seg/run.log",
+  "normalized_output": "results/bluey/season-02/s02e01/full-admin/whispercpp-large-v3-turbo-q5_0-seg/transcript.normalized.json",
+  "segments": 244
+}
