@@ -49,6 +49,15 @@ no licence file, bench harness written independently in
 
 ## Cannot be benchmarked headlessly
 
+- **FluidAudio build rig note (Admin, 2026-12-11):** SwiftPM’s artifact
+  downloader hangs on this Mac (the 94 MB NemoTextProcessing xcframework;
+  curl fetches it in seconds, checksum `fdfebc5c…` matches upstream).
+  Workaround used: download the zip with curl, unzip to
+  `~/Development/FluidAudio/Vendor/`, point both manifests’
+  `binaryTarget` at the local path, build with default traits
+  (`--traits Diarizer` alone breaks an upstream TTS command). Build
+  succeeded in ~200 s incremental. Reapply if the clone is ever rebuilt.
+
 System Dictation (no API); legacy recognizer server path beyond 60 s
 clips; SpeechAnalyzer microphone mode (permission/live source — file
 mode is the headless equivalent); whisper.cpp CoreML encoder
