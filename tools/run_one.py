@@ -274,10 +274,11 @@ def main() -> int:
     exec_cmd = cmd
     if a.tool == "whispermlx-large-v3-turbo-diarized":
         token = os.environ.get("HF_TOKEN", "")
-        if not token:
+        offline = os.environ.get("HF_HUB_OFFLINE") == "1"
+        if not token and not offline:
             print("blocked: HF_TOKEN not in environment (needed for gated pyannote model); nothing run", file=sys.stderr)
             return 2
-        exec_cmd = cmd + ["--hf_token", token]  # receipt stores `cmd` without the token
+        exec_cmd = cmd + (["--hf_token", token] if token else [])  # receipt stores `cmd` without the token
     receipt = {
         "tool": a.tool, "episode": a.episode, "audio": a.audio,
         "audio_sha256": audio_sha256(a.audio),
