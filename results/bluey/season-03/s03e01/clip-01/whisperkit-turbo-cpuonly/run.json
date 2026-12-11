@@ -1,0 +1,88 @@
+{
+  "tool": "whisperkit-turbo-cpuonly",
+  "episode": "bluey/season-03/s03e01/clip-01",
+  "audio": "work/bluey/season-03/s03e01/clip-01.wav",
+  "audio_sha256": "1ed338402a0823f841892ac934c1830bc87fe1a5d19b08c20203d5d7ec9f8c84",
+  "status": "done",
+  "started_at": "2026-12-11T03:48:08.660908+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        47.2,
+        36.57,
+        20.0
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 30.3,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "whisperkit-cli",
+    "transcribe",
+    "--audio-path",
+    "work/bluey/season-03/s03e01/clip-01.wav",
+    "--model",
+    "large-v3-v20240930_626MB",
+    "--word-timestamps",
+    "--report",
+    "--report-path",
+    "/Users/server/Development/scope-transcription-bench/results/bluey/season-03/s03e01/clip-01/whisperkit-turbo-cpuonly",
+    "--language",
+    "en",
+    "--audio-encoder-compute-units",
+    "cpuOnly",
+    "--text-decoder-compute-units",
+    "cpuOnly"
+  ],
+  "finished_at": "2026-12-11T03:50:35.089822+00:00",
+  "elapsed_seconds": 146.34,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      77.98046875,
+      43.576171875,
+      24.83251953125
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 2945531904,
+    "peak_rss_mb": 2809.1,
+    "peak_memory_footprint_bytes": 515900616,
+    "peak_memory_footprint_mb": 492.0,
+    "elapsed_real_s": 146.27,
+    "time_l_real_seconds": 146.27,
+    "cpu_user_s": 147.79,
+    "cpu_sys_s": 19.69,
+    "cpu_total_s": 167.48,
+    "page_faults": 454159,
+    "instructions_retired": 387137331235,
+    "cycles_elapsed": 138293021784
+  },
+  "gpu": {
+    "samples_n": 134,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 1,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-03/s03e01/clip-01/whisperkit-turbo-cpuonly/clip-01.json",
+  "log": "results/bluey/season-03/s03e01/clip-01/whisperkit-turbo-cpuonly/run.log",
+  "normalized_output": "results/bluey/season-03/s03e01/clip-01/whisperkit-turbo-cpuonly/transcript.normalized.json",
+  "segments": 27
+}
