@@ -1,0 +1,624 @@
+{
+  "language" : "en-US",
+  "segments" : [
+    {
+      "end" : 2.04,
+      "start" : 0,
+      "text" : "Hey, Deanna!",
+      "words" : [
+        {
+          "end" : 1.2,
+          "start" : 0,
+          "word" : "Hey,"
+        },
+        {
+          "end" : 1.98,
+          "start" : 1.2,
+          "word" : " Deanna!"
+        }
+      ]
+    },
+    {
+      "end" : 5.7,
+      "start" : 2.04,
+      "text" : " Ladies and gentlemen, I'm terribly sorry.",
+      "words" : [
+        {
+          "end" : 3.54,
+          "start" : 2.04,
+          "word" : " Ladies"
+        },
+        {
+          "end" : 3.9,
+          "start" : 3.54,
+          "word" : " and"
+        },
+        {
+          "end" : 4.44,
+          "start" : 3.9,
+          "word" : " gentlemen,"
+        },
+        {
+          "end" : 4.8,
+          "start" : 4.44,
+          "word" : " I'm"
+        },
+        {
+          "end" : 5.16,
+          "start" : 4.8,
+          "word" : " terribly"
+        },
+        {
+          "end" : 5.58,
+          "start" : 5.16,
+          "word" : " sorry."
+        }
+      ]
+    },
+    {
+      "end" : 8.64,
+      "start" : 5.7,
+      "text" : " I seem to be having a little bit of trouble with my...",
+      "words" : [
+        {
+          "end" : 5.82,
+          "start" : 5.7,
+          "word" : " I"
+        },
+        {
+          "end" : 6.3,
+          "start" : 5.82,
+          "word" : " seem"
+        },
+        {
+          "end" : 6.42,
+          "start" : 6.3,
+          "word" : " to"
+        },
+        {
+          "end" : 6.54,
+          "start" : 6.42,
+          "word" : " be"
+        },
+        {
+          "end" : 6.66,
+          "start" : 6.54,
+          "word" : " having"
+        },
+        {
+          "end" : 6.84,
+          "start" : 6.66,
+          "word" : " a"
+        },
+        {
+          "end" : 6.96,
+          "start" : 6.84,
+          "word" : " little"
+        },
+        {
+          "end" : 7.14,
+          "start" : 6.96,
+          "word" : " bit"
+        },
+        {
+          "end" : 7.38,
+          "start" : 7.14,
+          "word" : " of"
+        },
+        {
+          "end" : 7.74,
+          "start" : 7.38,
+          "word" : " trouble"
+        },
+        {
+          "end" : 7.92,
+          "start" : 7.74,
+          "word" : " with"
+        },
+        {
+          "end" : 8.58,
+          "start" : 7.92,
+          "word" : " my..."
+        }
+      ]
+    },
+    {
+      "end" : 9.18,
+      "start" : 8.64,
+      "text" : ".",
+      "words" : [
+        {
+          "end" : 9.12,
+          "start" : 8.64,
+          "word" : "."
+        }
+      ]
+    },
+    {
+      "end" : 12.6,
+      "start" : 12.18,
+      "text" : ".",
+      "words" : [
+        {
+          "end" : 12.54,
+          "start" : 12.18,
+          "word" : "."
+        }
+      ]
+    },
+    {
+      "end" : 14.64,
+      "start" : 12.6,
+      "text" : " Dad, I want to be the piano.",
+      "words" : [
+        {
+          "end" : 13.02,
+          "start" : 12.6,
+          "word" : " Dad,"
+        },
+        {
+          "end" : 13.26,
+          "start" : 13.02,
+          "word" : " I"
+        },
+        {
+          "end" : 13.38,
+          "start" : 13.26,
+          "word" : " want"
+        },
+        {
+          "end" : 13.56,
+          "start" : 13.38,
+          "word" : " to"
+        },
+        {
+          "end" : 13.62,
+          "start" : 13.56,
+          "word" : " be"
+        },
+        {
+          "end" : 13.8,
+          "start" : 13.62,
+          "word" : " the"
+        },
+        {
+          "end" : 14.52,
+          "start" : 13.8,
+          "word" : " piano."
+        }
+      ]
+    },
+    {
+      "end" : 15.96,
+      "start" : 14.64,
+      "text" : " No, it's still my turn.",
+      "words" : [
+        {
+          "end" : 15.06,
+          "start" : 14.64,
+          "word" : " No,"
+        },
+        {
+          "end" : 15.54,
+          "start" : 15.06,
+          "word" : " it's"
+        },
+        {
+          "end" : 15.6,
+          "start" : 15.54,
+          "word" : " still"
+        },
+        {
+          "end" : 15.72,
+          "start" : 15.6,
+          "word" : " my"
+        },
+        {
+          "end" : 15.9,
+          "start" : 15.72,
+          "word" : " turn."
+        }
+      ]
+    },
+    {
+      "end" : 18.3,
+      "start" : 15.96,
+      "text" : " Taking turns can be difficult.",
+      "words" : [
+        {
+          "end" : 17.04,
+          "start" : 15.96,
+          "word" : " Taking"
+        },
+        {
+          "end" : 17.4,
+          "start" : 17.04,
+          "word" : " turns"
+        },
+        {
+          "end" : 17.7,
+          "start" : 17.4,
+          "word" : " can"
+        },
+        {
+          "end" : 17.88,
+          "start" : 17.7,
+          "word" : " be"
+        },
+        {
+          "end" : 18.24,
+          "start" : 17.88,
+          "word" : " difficult."
+        }
+      ]
+    },
+    {
+      "end" : 20.16,
+      "start" : 18.3,
+      "text" : " Dad...",
+      "words" : [
+        {
+          "end" : 20.04,
+          "start" : 18.3,
+          "word" : " Dad..."
+        }
+      ]
+    },
+    {
+      "end" : 21.66,
+      "start" : 20.16,
+      "text" : " She's had this many times.",
+      "words" : [
+        {
+          "end" : 20.46,
+          "start" : 20.16,
+          "word" : " She's"
+        },
+        {
+          "end" : 20.58,
+          "start" : 20.46,
+          "word" : " had"
+        },
+        {
+          "end" : 20.82,
+          "start" : 20.58,
+          "word" : " this"
+        },
+        {
+          "end" : 21.06,
+          "start" : 20.82,
+          "word" : " many"
+        },
+        {
+          "end" : 21.6,
+          "start" : 21.06,
+          "word" : " times."
+        }
+      ]
+    },
+    {
+      "end" : 23.88,
+      "start" : 21.66,
+      "text" : " You can be the bum bongos.",
+      "words" : [
+        {
+          "end" : 22.44,
+          "start" : 21.66,
+          "word" : " You"
+        },
+        {
+          "end" : 22.62,
+          "start" : 22.44,
+          "word" : " can"
+        },
+        {
+          "end" : 22.74,
+          "start" : 22.62,
+          "word" : " be"
+        },
+        {
+          "end" : 22.86,
+          "start" : 22.74,
+          "word" : " the"
+        },
+        {
+          "end" : 23.04,
+          "start" : 22.86,
+          "word" : " bum"
+        },
+        {
+          "end" : 23.76,
+          "start" : 23.04,
+          "word" : " bongos."
+        }
+      ]
+    },
+    {
+      "end" : 34.02,
+      "start" : 23.88,
+      "text" : " Bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum.",
+      "words" : [
+        {
+          "end" : 24.72,
+          "start" : 23.88,
+          "word" : " Bum,"
+        },
+        {
+          "end" : 25.02,
+          "start" : 24.72,
+          "word" : " bum,"
+        },
+        {
+          "end" : 25.32,
+          "start" : 25.02,
+          "word" : " bum,"
+        },
+        {
+          "end" : 25.56,
+          "start" : 25.32,
+          "word" : " bum,"
+        },
+        {
+          "end" : 26.1,
+          "start" : 25.56,
+          "word" : " bum,"
+        },
+        {
+          "end" : 26.58,
+          "start" : 26.1,
+          "word" : " bum,"
+        },
+        {
+          "end" : 26.94,
+          "start" : 26.58,
+          "word" : " bum,"
+        },
+        {
+          "end" : 27.3,
+          "start" : 26.94,
+          "word" : " bum,"
+        },
+        {
+          "end" : 27.48,
+          "start" : 27.3,
+          "word" : " bum,"
+        },
+        {
+          "end" : 27.96,
+          "start" : 27.48,
+          "word" : " bum,"
+        },
+        {
+          "end" : 28.68,
+          "start" : 27.96,
+          "word" : " bum,"
+        },
+        {
+          "end" : 29.04,
+          "start" : 28.68,
+          "word" : " bum,"
+        },
+        {
+          "end" : 29.28,
+          "start" : 29.04,
+          "word" : " bum,"
+        },
+        {
+          "end" : 29.82,
+          "start" : 29.28,
+          "word" : " bum,"
+        },
+        {
+          "end" : 30.48,
+          "start" : 29.82,
+          "word" : " bum,"
+        },
+        {
+          "end" : 30.9,
+          "start" : 30.48,
+          "word" : " bum,"
+        },
+        {
+          "end" : 31.62,
+          "start" : 30.9,
+          "word" : " bum,"
+        },
+        {
+          "end" : 33.9,
+          "start" : 31.62,
+          "word" : " bum."
+        }
+      ]
+    },
+    {
+      "end" : 35.22,
+      "start" : 34.02,
+      "text" : " Hi, little forever.",
+      "words" : [
+        {
+          "end" : 34.26,
+          "start" : 34.02,
+          "word" : " Hi,"
+        },
+        {
+          "end" : 34.38,
+          "start" : 34.26,
+          "word" : " little"
+        },
+        {
+          "end" : 35.1,
+          "start" : 34.38,
+          "word" : " forever."
+        }
+      ]
+    },
+    {
+      "end" : 38.04,
+      "start" : 35.22,
+      "text" : " Oh, no, no, no, no, no.",
+      "words" : [
+        {
+          "end" : 35.7,
+          "start" : 35.22,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 35.94,
+          "start" : 35.7,
+          "word" : " no,"
+        },
+        {
+          "end" : 36.42,
+          "start" : 35.94,
+          "word" : " no,"
+        },
+        {
+          "end" : 36.6,
+          "start" : 36.42,
+          "word" : " no,"
+        },
+        {
+          "end" : 36.9,
+          "start" : 36.6,
+          "word" : " no,"
+        },
+        {
+          "end" : 37.92,
+          "start" : 36.9,
+          "word" : " no."
+        }
+      ]
+    },
+    {
+      "end" : 41.64,
+      "start" : 38.04,
+      "text" : " This episode of Bluey is cool. The Magic Gylophone.",
+      "words" : [
+        {
+          "end" : 38.22,
+          "start" : 38.04,
+          "word" : " This"
+        },
+        {
+          "end" : 38.58,
+          "start" : 38.22,
+          "word" : " episode"
+        },
+        {
+          "end" : 38.88,
+          "start" : 38.58,
+          "word" : " of"
+        },
+        {
+          "end" : 39.06,
+          "start" : 38.88,
+          "word" : " Bluey"
+        },
+        {
+          "end" : 39.36,
+          "start" : 39.06,
+          "word" : " is"
+        },
+        {
+          "end" : 39.66,
+          "start" : 39.36,
+          "word" : " cool."
+        },
+        {
+          "end" : 40.26,
+          "start" : 39.66,
+          "word" : " The"
+        },
+        {
+          "end" : 40.5,
+          "start" : 40.26,
+          "word" : " Magic"
+        },
+        {
+          "end" : 41.52,
+          "start" : 40.5,
+          "word" : " Gylophone."
+        }
+      ]
+    },
+    {
+      "end" : 48,
+      "start" : 45.36,
+      "text" : " But are the real bungos?",
+      "words" : [
+        {
+          "end" : 46.62,
+          "start" : 45.36,
+          "word" : " But"
+        },
+        {
+          "end" : 46.86,
+          "start" : 46.62,
+          "word" : " are"
+        },
+        {
+          "end" : 47.04,
+          "start" : 46.86,
+          "word" : " the"
+        },
+        {
+          "end" : 47.22,
+          "start" : 47.04,
+          "word" : " real"
+        },
+        {
+          "end" : 47.94,
+          "start" : 47.22,
+          "word" : " bungos?"
+        }
+      ]
+    },
+    {
+      "end" : 52.38,
+      "start" : 51,
+      "text" : " Louis, look.",
+      "words" : [
+        {
+          "end" : 51.72,
+          "start" : 51,
+          "word" : " Louis,"
+        },
+        {
+          "end" : 52.26,
+          "start" : 51.72,
+          "word" : " look."
+        }
+      ]
+    },
+    {
+      "end" : 53.04,
+      "start" : 52.38,
+      "text" : " Huh?",
+      "words" : [
+        {
+          "end" : 52.92,
+          "start" : 52.38,
+          "word" : " Huh?"
+        }
+      ]
+    },
+    {
+      "end" : 54.36,
+      "start" : 53.04,
+      "text" : " Oh, no.",
+      "words" : [
+        {
+          "end" : 53.94,
+          "start" : 53.04,
+          "word" : " Oh,"
+        },
+        {
+          "end" : 54.24,
+          "start" : 53.94,
+          "word" : " no."
+        }
+      ]
+    }
+  ],
+  "text" : "Hey, Deanna! Ladies and gentlemen, I'm terribly sorry. I seem to be having a little bit of trouble with my..... Dad, I want to be the piano. No, it's still my turn. Taking turns can be difficult. Dad... She's had this many times. You can be the bum bongos. Bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum, bum. Hi, little forever. Oh, no, no, no, no, no. This episode of Bluey is cool. The Magic Gylophone. But are the real bungos? Louis, look. Huh? Oh, no."
+}

@@ -1,0 +1,78 @@
+{
+  "tool": "apple-speech-analyzer-en",
+  "episode": "bluey/season-01/s01e01/clip-01",
+  "audio": "work/bluey/season-01/s01e01/clip-01.wav",
+  "audio_sha256": "7271a615f1627f2603948e0bd2720d1207c64b9e68db5aedb920045572f2b025",
+  "status": "done",
+  "started_at": "2026-12-11T06:15:29.022189+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        5.02,
+        5.92,
+        6.91
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 82.6,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/server/Development/scope-transcription-bench/work/apple-speech-analyzer/transcribe",
+    "work/bluey/season-01/s01e01/clip-01.wav",
+    "--lang",
+    "en-US",
+    "--out",
+    "/Users/server/Development/scope-transcription-bench/results/bluey/season-01/s01e01/clip-01/apple-speech-analyzer-en/clip-01.applesa.json"
+  ],
+  "finished_at": "2026-12-11T06:15:32.063512+00:00",
+  "elapsed_seconds": 3.01,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      4.72265625,
+      5.822265625,
+      6.86376953125
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 20348928,
+    "peak_rss_mb": 19.4,
+    "peak_memory_footprint_bytes": 6718040,
+    "peak_memory_footprint_mb": 6.4,
+    "elapsed_real_s": 2.94,
+    "time_l_real_seconds": 2.94,
+    "cpu_user_s": 0.21,
+    "cpu_sys_s": 0.04,
+    "cpu_total_s": 0.25,
+    "page_faults": 15,
+    "instructions_retired": 908514739,
+    "cycles_elapsed": 213508956
+  },
+  "gpu": {
+    "samples_n": 3,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-01/s01e01/clip-01/apple-speech-analyzer-en/clip-01.applesa.json",
+  "log": "results/bluey/season-01/s01e01/clip-01/apple-speech-analyzer-en/run.log",
+  "normalized_output": "results/bluey/season-01/s01e01/clip-01/apple-speech-analyzer-en/transcript.normalized.json",
+  "segments": 19
+}
