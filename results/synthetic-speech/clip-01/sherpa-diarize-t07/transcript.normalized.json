@@ -1,0 +1,50 @@
+{
+  "tool": "sherpa-diarize-t07",
+  "model": "sherpa-onnx diarization FastClustering threshold=0.7 (auto count)",
+  "kind": "diarization",
+  "speakers_detected": 2,
+  "segments": [
+    {
+      "start": 0.03096874989569187,
+      "end": 4.570343971252441,
+      "speaker": "1",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 4.941594123840332,
+      "end": 9.22784423828125,
+      "speaker": "0",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 9.582219123840332,
+      "end": 13.07534408569336,
+      "speaker": "1",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 13.514094352722168,
+      "end": 16.939720153808594,
+      "speaker": "0",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 17.260343551635742,
+      "end": 21.023469924926758,
+      "speaker": "1",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 21.51284408569336,
+      "end": 24.09471893310547,
+      "speaker": "0",
+      "text": "",
+      "words": []
+    }
+  ]
+}
