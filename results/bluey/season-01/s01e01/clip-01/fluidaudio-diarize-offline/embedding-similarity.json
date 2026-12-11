@@ -1,0 +1,21 @@
+{
+  "source": "fluidaudio segment embeddings (256-d)",
+  "vector_dim": 256,
+  "centroid_cosine_between_speakers": {
+    "S1 vs S2": 0.3386
+  },
+  "turn_cosine_same_speaker": {
+    "n": 38,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+  },
+  "turn_cosine_different_speakers": {
+    "n": 40,
+    "mean": 0.3386,
+    "min": 0.3386,
+    "max": 0.3386
+  },
+  "speakers_detected": 2,
+  "turns_with_vectors": 13
+}
