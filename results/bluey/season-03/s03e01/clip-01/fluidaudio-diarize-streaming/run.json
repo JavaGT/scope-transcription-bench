@@ -1,0 +1,77 @@
+{
+  "tool": "fluidaudio-diarize-streaming",
+  "episode": "bluey/season-03/s03e01/clip-01",
+  "audio": "work/bluey/season-03/s03e01/clip-01.wav",
+  "audio_sha256": "1ed338402a0823f841892ac934c1830bc87fe1a5d19b08c20203d5d7ec9f8c84",
+  "status": "done",
+  "started_at": "2026-12-11T06:12:20.856767+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        5.66,
+        7.24,
+        7.55
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 67.3,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "/Users/server/Development/FluidAudio/.build/release/fluidaudiocli",
+    "process",
+    "work/bluey/season-03/s03e01/clip-01.wav",
+    "--output",
+    "/Users/server/Development/scope-transcription-bench/results/bluey/season-03/s03e01/clip-01/fluidaudio-diarize-streaming/clip-01.fluid-diarize.json"
+  ],
+  "finished_at": "2026-12-11T06:12:49.377160+00:00",
+  "elapsed_seconds": 28.49,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      5.0556640625,
+      6.93017578125,
+      7.4267578125
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 275988480,
+    "peak_rss_mb": 263.2,
+    "peak_memory_footprint_bytes": 197509888,
+    "peak_memory_footprint_mb": 188.4,
+    "elapsed_real_s": 28.47,
+    "time_l_real_seconds": 28.47,
+    "cpu_user_s": 5.13,
+    "cpu_sys_s": 0.81,
+    "cpu_total_s": 5.94,
+    "page_faults": 2019,
+    "instructions_retired": 18651900490,
+    "cycles_elapsed": 4806281854
+  },
+  "gpu": {
+    "samples_n": 27,
+    "util_mean_pct": 5.9,
+    "util_max_pct": 89,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-03/s03e01/clip-01/fluidaudio-diarize-streaming/clip-01.fluid-diarize.json",
+  "log": "results/bluey/season-03/s03e01/clip-01/fluidaudio-diarize-streaming/run.log",
+  "normalized_output": "results/bluey/season-03/s03e01/clip-01/fluidaudio-diarize-streaming/transcript.normalized.json",
+  "segments": 12
+}
