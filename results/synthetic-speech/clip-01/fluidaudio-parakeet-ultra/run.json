@@ -1,0 +1,80 @@
+{
+  "tool": "fluidaudio-parakeet-ultra",
+  "episode": "synthetic-speech/clip-01",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "74b467d5e6c50a6019bf0a424c5ebf675c8b761959dede544524c793370c85ba",
+  "status": "done",
+  "started_at": "2026-12-11T02:31:14.184010+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        2.1,
+        2.12,
+        1.78
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 85.8,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 900,
+  "nice": 10,
+  "command": [
+    "/Users/admin/Development/FluidAudio/.build/release/fluidaudiocli",
+    "transcribe",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "--model-version",
+    "ultra",
+    "--word-timestamps",
+    "--output-json",
+    "/Users/admin/Development/scope-transcription-bench/results/synthetic-speech/clip-01/fluidaudio-parakeet-ultra/audio-16k.fluid.json"
+  ],
+  "finished_at": "2026-12-11T02:31:14.701544+00:00",
+  "elapsed_seconds": 0.51,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      2.10400390625,
+      2.12109375,
+      1.783203125
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 108560384,
+    "peak_rss_mb": 103.5,
+    "peak_memory_footprint_bytes": 55887616,
+    "peak_memory_footprint_mb": 53.3,
+    "elapsed_real_s": 0.46,
+    "time_l_real_seconds": 0.46,
+    "cpu_user_s": 1.05,
+    "cpu_sys_s": 0.13,
+    "cpu_total_s": 1.18,
+    "page_faults": 28,
+    "instructions_retired": 3935447209,
+    "cycles_elapsed": 3036181423
+  },
+  "gpu": {
+    "samples_n": 1,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/synthetic-speech/clip-01/fluidaudio-parakeet-ultra/audio-16k.fluid.json",
+  "log": "results/synthetic-speech/clip-01/fluidaudio-parakeet-ultra/run.log",
+  "normalized_output": "results/synthetic-speech/clip-01/fluidaudio-parakeet-ultra/transcript.normalized.json",
+  "segments": 1
+}

@@ -1,0 +1,932 @@
+{
+  "tool": "fluidaudio-parakeet-ultra",
+  "model": "FluidInference/parakeet-ultra-coreml via fluidaudiocli (ANE)",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 54.64,
+      "speaker": null,
+      "text": "No? No, I want to save it for somewhere special. Plus, there's no music here. Oh yeah. Ah, what a shame. Next please. How can I help? I just need to change the address on this. Okay. I'll need to see two forms of ID, please. Two? Oh, hang on, let me have a look. Ooh, music! Bingo, can I please use dance mode on your dad? Uh-uh, well, it's just please. Okay, yes. Thank you, thank you, thank you. Well, I've got my gym card. It's sorta got my picture on it. Uh no, I can't use a gym card, mate. Oh no. Dance mode! Are you okay? I'm fine, just ignore this. now where about my life again? Oh, I'm sorry, we can only accept if I can just",
+      "words": [
+        {
+          "word": "No?",
+          "start": 0.0,
+          "end": 0.4,
+          "speaker": null,
+          "score": 0.4996338
+        },
+        {
+          "word": "No,",
+          "start": 0.4,
+          "end": 0.72,
+          "speaker": null,
+          "score": 0.79296875
+        },
+        {
+          "word": "I",
+          "start": 0.8,
+          "end": 1.04,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "want",
+          "start": 1.04,
+          "end": 1.2,
+          "speaker": null,
+          "score": 0.7114258
+        },
+        {
+          "word": "to",
+          "start": 1.2,
+          "end": 1.3599999999999999,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "save",
+          "start": 1.36,
+          "end": 1.6,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "it",
+          "start": 1.6,
+          "end": 1.76,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "for",
+          "start": 1.76,
+          "end": 2.0,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "somewhere",
+          "start": 2.0,
+          "end": 2.6399999999999997,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "special.",
+          "start": 2.64,
+          "end": 3.4400000000000004,
+          "speaker": null,
+          "score": 0.99397784
+        },
+        {
+          "word": "Plus,",
+          "start": 3.44,
+          "end": 4.0,
+          "speaker": null,
+          "score": 0.9222005
+        },
+        {
+          "word": "there's",
+          "start": 4.0,
+          "end": 4.4,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "no",
+          "start": 4.32,
+          "end": 4.5600000000000005,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "music",
+          "start": 4.5600000000000005,
+          "end": 5.12,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "here.",
+          "start": 5.12,
+          "end": 5.840000000000001,
+          "speaker": null,
+          "score": 0.98535156
+        },
+        {
+          "word": "Oh",
+          "start": 5.84,
+          "end": 6.0,
+          "speaker": null,
+          "score": 0.9995117
+        },
+        {
+          "word": "yeah.",
+          "start": 6.24,
+          "end": 6.880000000000001,
+          "speaker": null,
+          "score": 0.9951172
+        },
+        {
+          "word": "Ah,",
+          "start": 6.88,
+          "end": 7.28,
+          "speaker": null,
+          "score": 0.8952637
+        },
+        {
+          "word": "what",
+          "start": 7.28,
+          "end": 7.6000000000000005,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "a",
+          "start": 7.6000000000000005,
+          "end": 7.760000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "shame.",
+          "start": 7.76,
+          "end": 8.4,
+          "speaker": null,
+          "score": 0.9972331
+        },
+        {
+          "word": "Next",
+          "start": 8.4,
+          "end": 8.88,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "please.",
+          "start": 9.120000000000001,
+          "end": 10.08,
+          "speaker": null,
+          "score": 0.97249347
+        },
+        {
+          "word": "How",
+          "start": 10.08,
+          "end": 10.48,
+          "speaker": null,
+          "score": 0.9995117
+        },
+        {
+          "word": "can",
+          "start": 10.48,
+          "end": 10.64,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "I",
+          "start": 10.64,
+          "end": 10.88,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "help?",
+          "start": 10.88,
+          "end": 11.360000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "I",
+          "start": 11.36,
+          "end": 11.6,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "just",
+          "start": 11.6,
+          "end": 11.76,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "need",
+          "start": 11.76,
+          "end": 11.92,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "to",
+          "start": 11.92,
+          "end": 12.08,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "change",
+          "start": 12.08,
+          "end": 12.32,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "the",
+          "start": 12.32,
+          "end": 12.48,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "address",
+          "start": 12.48,
+          "end": 12.8,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "on",
+          "start": 12.8,
+          "end": 13.040000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "this.",
+          "start": 13.040000000000001,
+          "end": 13.440000000000001,
+          "speaker": null,
+          "score": 0.97998047
+        },
+        {
+          "word": "Okay.",
+          "start": 13.44,
+          "end": 13.84,
+          "speaker": null,
+          "score": 0.6813965
+        },
+        {
+          "word": "I'll",
+          "start": 13.92,
+          "end": 14.24,
+          "speaker": null,
+          "score": 0.9860026
+        },
+        {
+          "word": "need",
+          "start": 14.24,
+          "end": 14.4,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "to",
+          "start": 14.4,
+          "end": 14.48,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "see",
+          "start": 14.48,
+          "end": 14.72,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "two",
+          "start": 14.72,
+          "end": 14.88,
+          "speaker": null,
+          "score": 0.99902344
+        },
+        {
+          "word": "forms",
+          "start": 14.88,
+          "end": 15.120000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "of",
+          "start": 15.120000000000001,
+          "end": 15.360000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "ID,",
+          "start": 15.36,
+          "end": 15.84,
+          "speaker": null,
+          "score": 0.9498698
+        },
+        {
+          "word": "please.",
+          "start": 15.84,
+          "end": 16.48,
+          "speaker": null,
+          "score": 0.9983724
+        },
+        {
+          "word": "Two?",
+          "start": 16.48,
+          "end": 17.12,
+          "speaker": null,
+          "score": 0.8725586
+        },
+        {
+          "word": "Oh,",
+          "start": 17.12,
+          "end": 17.6,
+          "speaker": null,
+          "score": 0.84814453
+        },
+        {
+          "word": "hang",
+          "start": 17.6,
+          "end": 17.76,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "on,",
+          "start": 17.92,
+          "end": 18.16,
+          "speaker": null,
+          "score": 0.939209
+        },
+        {
+          "word": "let",
+          "start": 18.16,
+          "end": 18.32,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "me",
+          "start": 18.32,
+          "end": 18.48,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "have",
+          "start": 18.48,
+          "end": 18.72,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "a",
+          "start": 18.72,
+          "end": 19.04,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "look.",
+          "start": 19.04,
+          "end": 21.12,
+          "speaker": null,
+          "score": 0.98413086
+        },
+        {
+          "word": "Ooh,",
+          "start": 21.12,
+          "end": 21.76,
+          "speaker": null,
+          "score": 0.76953125
+        },
+        {
+          "word": "music!",
+          "start": 21.76,
+          "end": 22.4,
+          "speaker": null,
+          "score": 0.9842122
+        },
+        {
+          "word": "Bingo,",
+          "start": 22.64,
+          "end": 23.36,
+          "speaker": null,
+          "score": 0.9840088
+        },
+        {
+          "word": "can",
+          "start": 23.36,
+          "end": 23.52,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "I",
+          "start": 23.52,
+          "end": 23.68,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "please",
+          "start": 23.68,
+          "end": 24.08,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "use",
+          "start": 24.080000000000002,
+          "end": 24.32,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "dance",
+          "start": 24.32,
+          "end": 24.72,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "mode",
+          "start": 24.72,
+          "end": 25.04,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "on",
+          "start": 25.04,
+          "end": 25.2,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "your",
+          "start": 25.2,
+          "end": 25.439999999999998,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "dad?",
+          "start": 25.44,
+          "end": 26.32,
+          "speaker": null,
+          "score": 0.99886066
+        },
+        {
+          "word": "Uh-uh,",
+          "start": 26.32,
+          "end": 26.88,
+          "speaker": null,
+          "score": 0.87125653
+        },
+        {
+          "word": "well,",
+          "start": 26.88,
+          "end": 27.36,
+          "speaker": null,
+          "score": 0.94628906
+        },
+        {
+          "word": "it's",
+          "start": 27.36,
+          "end": 27.84,
+          "speaker": null,
+          "score": 0.9941406
+        },
+        {
+          "word": "just",
+          "start": 27.84,
+          "end": 28.08,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "please.",
+          "start": 28.88,
+          "end": 30.240000000000002,
+          "speaker": null,
+          "score": 0.87402344
+        },
+        {
+          "word": "Okay,",
+          "start": 31.04,
+          "end": 32.0,
+          "speaker": null,
+          "score": 0.9416504
+        },
+        {
+          "word": "yes.",
+          "start": 32.0,
+          "end": 32.64,
+          "speaker": null,
+          "score": 0.991862
+        },
+        {
+          "word": "Thank",
+          "start": 32.96,
+          "end": 33.12,
+          "speaker": null,
+          "score": 0.9987793
+        },
+        {
+          "word": "you,",
+          "start": 33.12,
+          "end": 33.28,
+          "speaker": null,
+          "score": 0.9873047
+        },
+        {
+          "word": "thank",
+          "start": 33.28,
+          "end": 33.44,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "you,",
+          "start": 33.44,
+          "end": 33.68,
+          "speaker": null,
+          "score": 0.99731445
+        },
+        {
+          "word": "thank",
+          "start": 33.68,
+          "end": 33.839999999999996,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "you.",
+          "start": 33.84,
+          "end": 34.16,
+          "speaker": null,
+          "score": 0.873291
+        },
+        {
+          "word": "Well,",
+          "start": 34.160000000000004,
+          "end": 34.4,
+          "speaker": null,
+          "score": 0.8619792
+        },
+        {
+          "word": "I've",
+          "start": 34.4,
+          "end": 34.64,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "got",
+          "start": 34.56,
+          "end": 34.64,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "my",
+          "start": 34.64,
+          "end": 34.88,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "gym",
+          "start": 34.88,
+          "end": 35.199999999999996,
+          "speaker": null,
+          "score": 0.97875977
+        },
+        {
+          "word": "card.",
+          "start": 35.2,
+          "end": 35.519999999999996,
+          "speaker": null,
+          "score": 0.8588867
+        },
+        {
+          "word": "It's",
+          "start": 35.52,
+          "end": 35.76,
+          "speaker": null,
+          "score": 0.96451825
+        },
+        {
+          "word": "sorta",
+          "start": 35.76,
+          "end": 36.08,
+          "speaker": null,
+          "score": 0.9169922
+        },
+        {
+          "word": "got",
+          "start": 36.24,
+          "end": 36.4,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "my",
+          "start": 36.4,
+          "end": 36.559999999999995,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "picture",
+          "start": 36.56,
+          "end": 36.879999999999995,
+          "speaker": null,
+          "score": 0.99975586
+        },
+        {
+          "word": "on",
+          "start": 36.88,
+          "end": 36.96,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "it.",
+          "start": 36.96,
+          "end": 37.199999999999996,
+          "speaker": null,
+          "score": 0.98779297
+        },
+        {
+          "word": "Uh",
+          "start": 37.28,
+          "end": 37.76,
+          "speaker": null,
+          "score": 0.98706055
+        },
+        {
+          "word": "no,",
+          "start": 37.76,
+          "end": 38.08,
+          "speaker": null,
+          "score": 0.9814453
+        },
+        {
+          "word": "I",
+          "start": 38.08,
+          "end": 38.239999999999995,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "can't",
+          "start": 38.24,
+          "end": 38.559999999999995,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "use",
+          "start": 38.56,
+          "end": 38.72,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "a",
+          "start": 38.72,
+          "end": 38.879999999999995,
+          "speaker": null,
+          "score": 0.99560547
+        },
+        {
+          "word": "gym",
+          "start": 38.88,
+          "end": 39.12,
+          "speaker": null,
+          "score": 0.99316406
+        },
+        {
+          "word": "card,",
+          "start": 39.28,
+          "end": 39.519999999999996,
+          "speaker": null,
+          "score": 0.8955078
+        },
+        {
+          "word": "mate.",
+          "start": 39.6,
+          "end": 40.480000000000004,
+          "speaker": null,
+          "score": 0.99853516
+        },
+        {
+          "word": "Oh",
+          "start": 40.480000000000004,
+          "end": 40.800000000000004,
+          "speaker": null,
+          "score": 0.95751953
+        },
+        {
+          "word": "no.",
+          "start": 41.04,
+          "end": 41.76,
+          "speaker": null,
+          "score": 0.826416
+        },
+        {
+          "word": "Dance",
+          "start": 41.76,
+          "end": 42.160000000000004,
+          "speaker": null,
+          "score": 0.7171631
+        },
+        {
+          "word": "mode!",
+          "start": 42.32,
+          "end": 42.879999999999995,
+          "speaker": null,
+          "score": 0.87906903
+        },
+        {
+          "word": "Are",
+          "start": 46.32,
+          "end": 46.56,
+          "speaker": null,
+          "score": 0.98828125
+        },
+        {
+          "word": "you",
+          "start": 46.56,
+          "end": 46.88,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "okay?",
+          "start": 46.88,
+          "end": 47.519999999999996,
+          "speaker": null,
+          "score": 0.99690753
+        },
+        {
+          "word": "I'm",
+          "start": 47.52,
+          "end": 47.839999999999996,
+          "speaker": null,
+          "score": 0.99934894
+        },
+        {
+          "word": "fine,",
+          "start": 47.84,
+          "end": 48.16,
+          "speaker": null,
+          "score": 0.9472656
+        },
+        {
+          "word": "just",
+          "start": 48.160000000000004,
+          "end": 48.32,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "ignore",
+          "start": 48.32,
+          "end": 48.72,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "this.",
+          "start": 48.72,
+          "end": 48.96,
+          "speaker": null,
+          "score": 0.98950195
+        },
+        {
+          "word": "now",
+          "start": 49.2,
+          "end": 49.28,
+          "speaker": null,
+          "score": 0.8457031
+        },
+        {
+          "word": "where",
+          "start": 49.44,
+          "end": 49.599999999999994,
+          "speaker": null,
+          "score": 0.49975586
+        },
+        {
+          "word": "about",
+          "start": 49.68,
+          "end": 49.76,
+          "speaker": null,
+          "score": 0.984375
+        },
+        {
+          "word": "my",
+          "start": 49.92,
+          "end": 50.0,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "life",
+          "start": 50.08,
+          "end": 50.4,
+          "speaker": null,
+          "score": 0.94873047
+        },
+        {
+          "word": "again?",
+          "start": 50.4,
+          "end": 50.8,
+          "speaker": null,
+          "score": 0.8383789
+        },
+        {
+          "word": "Oh,",
+          "start": 50.96,
+          "end": 51.36,
+          "speaker": null,
+          "score": 0.9729004
+        },
+        {
+          "word": "I'm",
+          "start": 51.36,
+          "end": 51.68,
+          "speaker": null,
+          "score": 0.97998047
+        },
+        {
+          "word": "sorry,",
+          "start": 51.68,
+          "end": 52.08,
+          "speaker": null,
+          "score": 0.9523112
+        },
+        {
+          "word": "we",
+          "start": 52.08,
+          "end": 52.239999999999995,
+          "speaker": null,
+          "score": 0.5
+        },
+        {
+          "word": "can",
+          "start": 52.4,
+          "end": 52.559999999999995,
+          "speaker": null,
+          "score": 0.9995117
+        },
+        {
+          "word": "only",
+          "start": 52.56,
+          "end": 52.72,
+          "speaker": null,
+          "score": 0.99853516
+        },
+        {
+          "word": "accept",
+          "start": 52.800000000000004,
+          "end": 54.0,
+          "speaker": null,
+          "score": 0.99690753
+        },
+        {
+          "word": "if",
+          "start": 54.0,
+          "end": 54.16,
+          "speaker": null,
+          "score": 0.5136719
+        },
+        {
+          "word": "I",
+          "start": 54.24,
+          "end": 54.32,
+          "speaker": null,
+          "score": 0.41064453
+        },
+        {
+          "word": "can",
+          "start": 54.32,
+          "end": 54.4,
+          "speaker": null,
+          "score": 0.50390625
+        },
+        {
+          "word": "just",
+          "start": 54.480000000000004,
+          "end": 54.64,
+          "speaker": null,
+          "score": 0.9819336
+        }
+      ]
+    }
+  ]
+}
