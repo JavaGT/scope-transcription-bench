@@ -1,0 +1,798 @@
+{
+  "audioFile" : "work\/bluey\/season-03\/s03e01\/clip-01.wav",
+  "confidence" : 0.9531774,
+  "durationSeconds" : 55,
+  "mode" : "batch",
+  "modelVersion" : "ultra",
+  "processingTimeSeconds" : 0.8138949871063232,
+  "rtfx" : 67.57629,
+  "text" : "Okay, bed's in. Thanks, big fella. Don't call me big fella. Hey, big fella, can you move my bed? Oh man. Phew, Dan. Thanks, Dan. Hey, bingo, you move your bed to where mine was. Yeah, is that okay? Sure, that's fine. I did it so he still watched Malcolm. Oh yeah, good one. What's he doing? Not much. Come on Malcolm, do something. Oh, he heard us. Okay, these teddies are all mine. And these are all mine. Yes, now what about Gloria? Yes, what about Gloria? She was a Christmas present to me from Grandad. But you didn't get a Christmas present from Grandad. Because he forgot I was born. Yes, he forgot you were born. So you said, it's okay, Bingo. She can be both of us. Yes.",
+  "wordTimings" : [
+    {
+      "confidence" : 0.96069336,
+      "endTime" : 0.32,
+      "startTime" : 0,
+      "word" : "Okay,"
+    },
+    {
+      "confidence" : 0.9617513,
+      "endTime" : 0.7999999999999999,
+      "startTime" : 0.32,
+      "word" : "bed's"
+    },
+    {
+      "confidence" : 0.9968262,
+      "endTime" : 1.2,
+      "startTime" : 0.8,
+      "word" : "in."
+    },
+    {
+      "confidence" : 0.9658203,
+      "endTime" : 1.52,
+      "startTime" : 1.2,
+      "word" : "Thanks,"
+    },
+    {
+      "confidence" : 0.85546875,
+      "endTime" : 1.76,
+      "startTime" : 1.52,
+      "word" : "big"
+    },
+    {
+      "confidence" : 0.99625653,
+      "endTime" : 2.24,
+      "startTime" : 1.76,
+      "word" : "fella."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 2.48,
+      "startTime" : 2.24,
+      "word" : "Don't"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 2.56,
+      "startTime" : 2.4,
+      "word" : "call"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 2.72,
+      "startTime" : 2.56,
+      "word" : "me"
+    },
+    {
+      "confidence" : 0.7873535,
+      "endTime" : 2.9600000000000004,
+      "startTime" : 2.72,
+      "word" : "big"
+    },
+    {
+      "confidence" : 0.99625653,
+      "endTime" : 3.3600000000000003,
+      "startTime" : 2.96,
+      "word" : "fella."
+    },
+    {
+      "confidence" : 0.8382161,
+      "endTime" : 3.6,
+      "startTime" : 3.36,
+      "word" : "Hey,"
+    },
+    {
+      "confidence" : 0.7973633,
+      "endTime" : 3.92,
+      "startTime" : 3.6,
+      "word" : "big"
+    },
+    {
+      "confidence" : 0.96516925,
+      "endTime" : 4.48,
+      "startTime" : 3.92,
+      "word" : "fella,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 4.720000000000001,
+      "startTime" : 4.48,
+      "word" : "can"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 4.88,
+      "startTime" : 4.72,
+      "word" : "you"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 5.28,
+      "startTime" : 4.88,
+      "word" : "move"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 5.6000000000000005,
+      "startTime" : 5.28,
+      "word" : "my"
+    },
+    {
+      "confidence" : 0.99902344,
+      "endTime" : 6.16,
+      "startTime" : 5.6000000000000005,
+      "word" : "bed?"
+    },
+    {
+      "confidence" : 0.9057617,
+      "endTime" : 6.48,
+      "startTime" : 6.16,
+      "word" : "Oh"
+    },
+    {
+      "confidence" : 0.96362305,
+      "endTime" : 7.44,
+      "startTime" : 6.72,
+      "word" : "man."
+    },
+    {
+      "confidence" : 0.8619995,
+      "endTime" : 9.6,
+      "startTime" : 8.72,
+      "word" : "Phew,"
+    },
+    {
+      "confidence" : 0.8198242,
+      "endTime" : 10.32,
+      "startTime" : 9.6,
+      "word" : "Dan."
+    },
+    {
+      "confidence" : 0.96032715,
+      "endTime" : 10.8,
+      "startTime" : 10.32,
+      "word" : "Thanks,"
+    },
+    {
+      "confidence" : 0.9050293,
+      "endTime" : 11.360000000000001,
+      "startTime" : 10.8,
+      "word" : "Dan."
+    },
+    {
+      "confidence" : 0.8777669,
+      "endTime" : 11.76,
+      "startTime" : 11.36,
+      "word" : "Hey,"
+    },
+    {
+      "confidence" : 0.963501,
+      "endTime" : 12.48,
+      "startTime" : 11.76,
+      "word" : "bingo,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 12.64,
+      "startTime" : 12.48,
+      "word" : "you"
+    },
+    {
+      "confidence" : 0.9914551,
+      "endTime" : 12.88,
+      "startTime" : 12.64,
+      "word" : "move"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 12.96,
+      "startTime" : 12.88,
+      "word" : "your"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.200000000000001,
+      "startTime" : 12.96,
+      "word" : "bed"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.360000000000001,
+      "startTime" : 13.200000000000001,
+      "word" : "to"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.6,
+      "startTime" : 13.36,
+      "word" : "where"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.92,
+      "startTime" : 13.6,
+      "word" : "mine"
+    },
+    {
+      "confidence" : 0.9851074,
+      "endTime" : 14.24,
+      "startTime" : 13.92,
+      "word" : "was."
+    },
+    {
+      "confidence" : 0.8515625,
+      "endTime" : 14.8,
+      "startTime" : 14.24,
+      "word" : "Yeah,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 15.040000000000001,
+      "startTime" : 14.8,
+      "word" : "is"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 15.280000000000001,
+      "startTime" : 15.040000000000001,
+      "word" : "that"
+    },
+    {
+      "confidence" : 0.9946289,
+      "endTime" : 15.92,
+      "startTime" : 15.280000000000001,
+      "word" : "okay?"
+    },
+    {
+      "confidence" : 0.77286786,
+      "endTime" : 16.32,
+      "startTime" : 15.92,
+      "word" : "Sure,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 16.56,
+      "startTime" : 16.32,
+      "word" : "that's"
+    },
+    {
+      "confidence" : 0.9977214,
+      "endTime" : 16.96,
+      "startTime" : 16.56,
+      "word" : "fine."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 17.2,
+      "startTime" : 16.96,
+      "word" : "I"
+    },
+    {
+      "confidence" : 0.99072266,
+      "endTime" : 17.36,
+      "startTime" : 17.2,
+      "word" : "did"
+    },
+    {
+      "confidence" : 0.99902344,
+      "endTime" : 17.599999999999998,
+      "startTime" : 17.36,
+      "word" : "it"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 17.84,
+      "startTime" : 17.6,
+      "word" : "so"
+    },
+    {
+      "confidence" : 0.99902344,
+      "endTime" : 18,
+      "startTime" : 17.84,
+      "word" : "he"
+    },
+    {
+      "confidence" : 0.9995117,
+      "endTime" : 18.16,
+      "startTime" : 18,
+      "word" : "still"
+    },
+    {
+      "confidence" : 0.98063153,
+      "endTime" : 18.64,
+      "startTime" : 18.32,
+      "word" : "watched"
+    },
+    {
+      "confidence" : 0.99194336,
+      "endTime" : 19.36,
+      "startTime" : 18.64,
+      "word" : "Malcolm."
+    },
+    {
+      "confidence" : 0.9995117,
+      "endTime" : 19.52,
+      "startTime" : 19.36,
+      "word" : "Oh"
+    },
+    {
+      "confidence" : 0.9536133,
+      "endTime" : 20.080000000000002,
+      "startTime" : 19.68,
+      "word" : "yeah,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 20.400000000000002,
+      "startTime" : 20.080000000000002,
+      "word" : "good"
+    },
+    {
+      "confidence" : 0.99243164,
+      "endTime" : 20.88,
+      "startTime" : 20.400000000000002,
+      "word" : "one."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 21.36,
+      "startTime" : 20.88,
+      "word" : "What's"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 21.599999999999998,
+      "startTime" : 21.36,
+      "word" : "he"
+    },
+    {
+      "confidence" : 0.9998372,
+      "endTime" : 22.32,
+      "startTime" : 21.6,
+      "word" : "doing?"
+    },
+    {
+      "confidence" : 0.99975586,
+      "endTime" : 22.72,
+      "startTime" : 22.32,
+      "word" : "Not"
+    },
+    {
+      "confidence" : 0.99487305,
+      "endTime" : 23.2,
+      "startTime" : 22.72,
+      "word" : "much."
+    },
+    {
+      "confidence" : 0.99975586,
+      "endTime" : 23.52,
+      "startTime" : 23.2,
+      "word" : "Come"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 23.68,
+      "startTime" : 23.52,
+      "word" : "on"
+    },
+    {
+      "confidence" : 0.9324951,
+      "endTime" : 24.4,
+      "startTime" : 23.76,
+      "word" : "Malcolm,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 24.720000000000002,
+      "startTime" : 24.400000000000002,
+      "word" : "do"
+    },
+    {
+      "confidence" : 0.92594403,
+      "endTime" : 26.72,
+      "startTime" : 24.72,
+      "word" : "something."
+    },
+    {
+      "confidence" : 0.71484375,
+      "endTime" : 27.439999999999998,
+      "startTime" : 26.8,
+      "word" : "Oh,"
+    },
+    {
+      "confidence" : 0.9838867,
+      "endTime" : 27.68,
+      "startTime" : 27.44,
+      "word" : "he"
+    },
+    {
+      "confidence" : 0.87597656,
+      "endTime" : 28.16,
+      "startTime" : 27.68,
+      "word" : "heard"
+    },
+    {
+      "confidence" : 0.83691406,
+      "endTime" : 28.72,
+      "startTime" : 28.16,
+      "word" : "us."
+    },
+    {
+      "confidence" : 0.84936523,
+      "endTime" : 29.439999999999998,
+      "startTime" : 28.72,
+      "word" : "Okay,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 29.6,
+      "startTime" : 29.44,
+      "word" : "these"
+    },
+    {
+      "confidence" : 0.9968262,
+      "endTime" : 30.4,
+      "startTime" : 29.84,
+      "word" : "teddies"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 30.560000000000002,
+      "startTime" : 30.400000000000002,
+      "word" : "are"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 30.880000000000003,
+      "startTime" : 30.560000000000002,
+      "word" : "all"
+    },
+    {
+      "confidence" : 0.7746582,
+      "endTime" : 31.36,
+      "startTime" : 30.88,
+      "word" : "mine."
+    },
+    {
+      "confidence" : 0.99902344,
+      "endTime" : 31.68,
+      "startTime" : 31.36,
+      "word" : "And"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 32,
+      "startTime" : 31.68,
+      "word" : "these"
+    },
+    {
+      "confidence" : 0.99560547,
+      "endTime" : 32.24,
+      "startTime" : 32,
+      "word" : "are"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 32.56,
+      "startTime" : 32.24,
+      "word" : "all"
+    },
+    {
+      "confidence" : 0.9946289,
+      "endTime" : 33.36,
+      "startTime" : 32.56,
+      "word" : "mine."
+    },
+    {
+      "confidence" : 0.9358724,
+      "endTime" : 34.160000000000004,
+      "startTime" : 33.36,
+      "word" : "Yes,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 34.480000000000004,
+      "startTime" : 34.160000000000004,
+      "word" : "now"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 35.120000000000005,
+      "startTime" : 34.800000000000004,
+      "word" : "what"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 35.68,
+      "startTime" : 35.36,
+      "word" : "about"
+    },
+    {
+      "confidence" : 0.9996338,
+      "endTime" : 36.720000000000006,
+      "startTime" : 35.68,
+      "word" : "Gloria?"
+    },
+    {
+      "confidence" : 0.9684245,
+      "endTime" : 37.440000000000005,
+      "startTime" : 36.72,
+      "word" : "Yes,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 37.76,
+      "startTime" : 37.44,
+      "word" : "what"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 38.08,
+      "startTime" : 37.76,
+      "word" : "about"
+    },
+    {
+      "confidence" : 0.9998779,
+      "endTime" : 39.36,
+      "startTime" : 38.24,
+      "word" : "Gloria?"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 39.84,
+      "startTime" : 39.44,
+      "word" : "She"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 40,
+      "startTime" : 39.84,
+      "word" : "was"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 40.16,
+      "startTime" : 40,
+      "word" : "a"
+    },
+    {
+      "confidence" : 0.9996745,
+      "endTime" : 40.720000000000006,
+      "startTime" : 40.160000000000004,
+      "word" : "Christmas"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 41.2,
+      "startTime" : 40.72,
+      "word" : "present"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 41.440000000000005,
+      "startTime" : 41.2,
+      "word" : "to"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 41.68,
+      "startTime" : 41.44,
+      "word" : "me"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 41.92,
+      "startTime" : 41.68,
+      "word" : "from"
+    },
+    {
+      "confidence" : 0.7956543,
+      "endTime" : 43.120000000000005,
+      "startTime" : 41.92,
+      "word" : "Grandad."
+    },
+    {
+      "confidence" : 0.9995117,
+      "endTime" : 43.44,
+      "startTime" : 43.12,
+      "word" : "But"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 43.92,
+      "startTime" : 43.68,
+      "word" : "you"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 44.4,
+      "startTime" : 43.92,
+      "word" : "didn't"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 44.48,
+      "startTime" : 44.32,
+      "word" : "get"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 44.64,
+      "startTime" : 44.480000000000004,
+      "word" : "a"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 45.120000000000005,
+      "startTime" : 44.64,
+      "word" : "Christmas"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 45.36,
+      "startTime" : 45.12,
+      "word" : "present"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 45.519999999999996,
+      "startTime" : 45.36,
+      "word" : "from"
+    },
+    {
+      "confidence" : 0.9489746,
+      "endTime" : 46.239999999999995,
+      "startTime" : 45.52,
+      "word" : "Grandad."
+    },
+    {
+      "confidence" : 0.9133301,
+      "endTime" : 46.559999999999995,
+      "startTime" : 46.24,
+      "word" : "Because"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 46.72,
+      "startTime" : 46.56,
+      "word" : "he"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 47.12,
+      "startTime" : 46.72,
+      "word" : "forgot"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 47.279999999999994,
+      "startTime" : 47.12,
+      "word" : "I"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 47.44,
+      "startTime" : 47.28,
+      "word" : "was"
+    },
+    {
+      "confidence" : 0.9996745,
+      "endTime" : 48,
+      "startTime" : 47.44,
+      "word" : "born."
+    },
+    {
+      "confidence" : 0.9938151,
+      "endTime" : 48.4,
+      "startTime" : 48,
+      "word" : "Yes,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 48.559999999999995,
+      "startTime" : 48.4,
+      "word" : "he"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 48.96,
+      "startTime" : 48.56,
+      "word" : "forgot"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 49.12,
+      "startTime" : 48.96,
+      "word" : "you"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 49.28,
+      "startTime" : 49.120000000000005,
+      "word" : "were"
+    },
+    {
+      "confidence" : 0.99886066,
+      "endTime" : 50,
+      "startTime" : 49.28,
+      "word" : "born."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 50.32,
+      "startTime" : 50,
+      "word" : "So"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 50.64,
+      "startTime" : 50.32,
+      "word" : "you"
+    },
+    {
+      "confidence" : 0.75512695,
+      "endTime" : 51.52,
+      "startTime" : 50.96,
+      "word" : "said,"
+    },
+    {
+      "confidence" : 0.9119466,
+      "endTime" : 51.839999999999996,
+      "startTime" : 51.52,
+      "word" : "it's"
+    },
+    {
+      "confidence" : 0.8730469,
+      "endTime" : 52.239999999999995,
+      "startTime" : 51.84,
+      "word" : "okay,"
+    },
+    {
+      "confidence" : 0.7877197,
+      "endTime" : 53.12,
+      "startTime" : 52.32,
+      "word" : "Bingo."
+    },
+    {
+      "confidence" : 0.9992676,
+      "endTime" : 53.440000000000005,
+      "startTime" : 53.120000000000005,
+      "word" : "She"
+    },
+    {
+      "confidence" : 0.9946289,
+      "endTime" : 53.599999999999994,
+      "startTime" : 53.44,
+      "word" : "can"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 53.76,
+      "startTime" : 53.6,
+      "word" : "be"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 54,
+      "startTime" : 53.76,
+      "word" : "both"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 54.16,
+      "startTime" : 54,
+      "word" : "of"
+    },
+    {
+      "confidence" : 0.75439453,
+      "endTime" : 54.4,
+      "startTime" : 54.160000000000004,
+      "word" : "us."
+    },
+    {
+      "confidence" : 0.8932292,
+      "endTime" : 54.8,
+      "startTime" : 54.56,
+      "word" : "Yes."
+    }
+  ]
+}
