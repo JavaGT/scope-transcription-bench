@@ -36,10 +36,10 @@ Admin runs are labelled too. “Clips” = 3 hand-checked Bluey clip-01s
 | Handy app itself | absent | installed 0.10.3, **no file CLI exists** (models benched via equivalents) |
 | Senko diarization+embeddings | clips + full + synthetic ✔ | synthetic ✔ (100%), **Bluey clips ✔ all 3 (62.5/57.7/65.4% — identical to Mac mini)** |
 | sherpa-diarize | clips + full + synthetic ✔ | not run (26 MB models in venv already present — trivial add if wanted) |
-| WhisperKit turbo (ANE + cpuOnly A/B) | queued Stage E2 (preinstalled) | **clips ✔** (ANE: 16.3/24.7/28.1% dialogue; cpuOnly A/B done; RSS 197 MB ANE vs 3.3 GB CPU) |
-| WhisperKit diarize (standalone) | queued Stage E2 | **clips ✔** default=1 cluster (42.3% S03); forced-3: 70.8/53.8/38.5%, synthetic 83.3%; thresholds 0.2–0.45 swept (S03 collapses at all) |
-| Apple SpeechAnalyzer | queued Stage E2 (asset already present) | **clips + synthetic + full ✔** (~1 s clip / ~4.5 s full episode; WER 12.8–26.8% clips, full dialogue 25.8/25.7/14.9% — best full S01/S02 dialogue yet) |
-| FluidAudio (ANE Parakeet + diarization) | queued Stage E2 (SwiftPM build paused by load) | **built + clips ✔** (Ultra ASR ~1 s/clip; offline diarization collapses S02/S03, streaming auto 2–3, forced-3 variant; embeddings measured) |
+| WhisperKit turbo (ANE + cpuOnly A/B) | **clips + synthetic-srv ✔** (ANE WERs match Admin: S03 16.3/S02 24.7/S01 dialogue 25.6%; cpuOnly S03 A/B done) | **clips ✔** (ANE: 16.3/24.7/28.1% dialogue; cpuOnly A/B done; RSS 197 MB ANE vs 3.3 GB CPU) |
+| WhisperKit diarize (standalone) | **diarize3 clips+synthetic-srv ✔** (acc 70.8/53.8/38.5/83.3%, identical to Admin); transcribe-diarized S03 done (no speaker fields, as on Admin) | **clips ✔** default=1 cluster (42.3% S03); forced-3: 70.8/53.8/38.5%, synthetic 83.3%; thresholds 0.2–0.45 swept (S03 collapses at all) |
+| Apple SpeechAnalyzer | queued (Stage E2 paused on load 2026-12-11, `PAUSED.md` on server; asset present) | **clips + synthetic + full ✔** (~1 s clip / ~4.5 s full episode; WER 12.8–26.8% clips, full dialogue 25.8/25.7/14.9% — best full S01/S02 dialogue yet) |
+| FluidAudio (ANE Parakeet + diarization) | **built ✔** (same SwiftPM artifact workaround, 1188 s build); Ultra S03 ✔ (14.2%, matches Admin); rest paused on load (PAUSED.md) | **built + clips ✔** (Ultra ASR ~1 s/clip; offline diarization collapses S02/S03, streaming auto 2–3, forced-3 variant; embeddings measured) |
 | sherpa-diarize thresholds | default only | **swept 0.5–0.8 clips+synthetic+full(t07/t08)**: 0.6–0.7 best clip counts, full still 11–29 speakers |
 | whisper.cpp CoreML encoder | blocked: no `coremlc` (Xcode) either Mac | blocked: same |
 | pyannote diarization | blocked (gated/token) | probe queued (below) |

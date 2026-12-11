@@ -183,6 +183,7 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Mac mini M4/16GB | bluey/season-02/s02e01/full | sherpa-diarize | done | 90.3 | 349.5 | 1.6 | 351.1 | 616.0 | 589.0 | — | — | — | — | — | 0.5 |
 | Mac mini M4/16GB | bluey/season-02/s02e01/full | whispercpp-large-v3-turbo-q5_0-seg | done | 133.8 | 32.5 | 2.9 | 35.4 | 941.0 | 933.0 | — | — | 0.2996 | 0.2977 | — | — |
 | Mac mini M4/16GB | bluey/season-02/s02e01/full | whispermlx-large-v3-turbo | done | 97.0 | 25.2 | 10.9 | 36.1 | 2177.0 | 6791.0 | — | — | 0.3413 | 0.3316 | — | — |
+| Mac mini M4/16GB | bluey/season-03/s03e01/clip-01 | fluidaudio-parakeet-ultra | done | 149.0 | 15.1 | 8.3 | 23.4 | 627.0 | 75.0 | 0.0 | 1 | 0.1418 | 0.1418 | 0.0922 | — |
 | Mac mini M4/16GB | bluey/season-03/s03e01/clip-01 | hex-cohere-transcribe | done | 128.3 | 0.1 | 0.0 | 0.1 | 30.0 | 1.0 | — | — | 0.1206 | 0.1206 | 0.0908 | — |
 | Mac mini M4/16GB | bluey/season-03/s03e01/clip-01 | hex-fluid-speech-pro | done | 23.4 | 0.1 | 0.0 | 0.1 | 34.0 | 1.0 | — | — | 0.1418 | 0.1418 | 0.0952 | — |
 | Mac mini M4/16GB | bluey/season-03/s03e01/clip-01 | hex-granite-speech-5.0 | done | 18.0 | 0.1 | 0.0 | 0.1 | 30.0 | 1.0 | — | — | 0.1418 | 0.1418 | 0.0893 | — |
@@ -234,4 +235,4 @@ GPU columns are populated only for runs made with the 2026-12-11+ sampler.
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | whisperkit-turbo-ane | done | 95.6 | 8.4 | 1.5 | 9.9 | 313.0 | 138.0 | 0.1 | 2 | 0.0267 | 0.0267 | 0.0159 | — |
 | Mac mini M4/16GB | synthetic-speech/clip-01-srv | whispermlx-large-v3-turbo | done | 41.0 | 20.0 | 11.4 | 31.5 | 1267.0 | 5245.0 | — | — | 0.0267 | 0.0267 | 0.0159 | — |
 
-Total runs listed: 225.
+Total runs listed: 226.

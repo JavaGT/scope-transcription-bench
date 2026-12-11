@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "generated_on": "2026-12-11",
- "generated_from_head": "48a48cba73ed41695ea9ac81ca59a5632bf8da27",
+ "generated_from_head": "8e265bdb5939ad0e9e70986626a9010227732686",
  "note": "Derived aggregate. Atomic truth = per-run run.json/score.json + references + manifests. Regenerate: python3 tools/build_dataset.py && python3 tools/report_readme.py. Do not hand-edit generated files.",
  "runs": [
   {
@@ -4203,6 +4203,34 @@
    "ref_speaker_count": 4,
    "run_path": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-medium-mlx-4bit/run.json",
    "score_path": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-medium-mlx-4bit/score.json"
+  },
+  {
+   "episode": "bluey/season-03/s03e01/clip-01",
+   "reference_key": "bluey/season-03/s03e01/clip-01",
+   "tool": "fluidaudio-parakeet-ultra",
+   "machine": "servers-Mac-mini.local",
+   "status": "done",
+   "elapsed_s": 148.97,
+   "cpu_user_s": 15.05,
+   "cpu_sys_s": 8.33,
+   "cpu_total_s": 23.38,
+   "peak_rss_mb": 627.2,
+   "peak_footprint_mb": 74.9,
+   "instructions_retired": 51270947184,
+   "gpu_util_mean_pct": 0.0,
+   "gpu_util_max_pct": 1,
+   "wer": 0.1418,
+   "wer_dialogue_only": 0.1418,
+   "cer": 0.0922,
+   "cer_dialogue_only": 0.0922,
+   "segment_start_error_mean_s": 22.6569,
+   "segment_end_error_mean_s": 30.0348,
+   "diarization_accuracy": null,
+   "diarization_frame_error": null,
+   "hyp_speaker_count": 0,
+   "ref_speaker_count": 4,
+   "run_path": "results/bluey/season-03/s03e01/clip-01/fluidaudio-parakeet-ultra/run.json",
+   "score_path": "results/bluey/season-03/s03e01/clip-01/fluidaudio-parakeet-ultra/score.json"
   },
   {
    "episode": "bluey/season-03/s03e01/clip-01",

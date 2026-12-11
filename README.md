@@ -272,7 +272,7 @@ children’s voices with singing.
 <!-- GENERATED:RESULTS:START (tools/report_readme.py from dataset/runs.json — do not hand-edit) -->
 ### Generated results tables (from `dataset/runs.json`)
 
-_225 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
+_226 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
 
 **Best ASR per hand-checked clip (dialogue words wrong):**
 
