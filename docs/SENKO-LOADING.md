@@ -48,3 +48,24 @@ a one-off ~6 s.
 - A persistent worker must be supervised (restart on crash, one job
   at a time per machine) — the bench’s crash-safe rules still apply;
   persistence changes *where* loading sits, not the safety model.
+
+## Mac mini check (2026-12-11, read-only sub-agent)
+
+No custom Senko build exists there: one stock install (git `1bcb090`,
+installed 2026-12-11 during bench Stage C2a), no local patches, no
+Senko use in Scope at all (Scope diarizes via Cohere with resident
+workers for whisper/cohere). Its observed speedup 143 s (first run)
+→ ~23 s is warm caches + idle variance, not a rebuild. A timed probe
+under heavy machine load measured construct at 28.3 s (vs 5.3 s on
+idle Admin) and diarize at 0.31–1.05 s/clip — loading still dominates
+(96%). If a faster Senko build exists, it is not on the Mac mini
+checkout that was inspected.
+
+## Resident worker (added 2026-12-11)
+
+`tools/senko_resident.py`: loads the Diarizer once, then diarizes each
+stdin-listed WAV in ~0.05–0.15 s (Admin measurement: 5.56 s load once,
+then S03 0.151 s / S01 0.102 s / synthetic 0.053 s). Same payload
+builder as the per-file CLI (per-turn vectors preserved). This is the
+pattern Scope already uses for its whisper/cohere residents
+(`whisper-resident.py`, `cohere-resident.py`).
