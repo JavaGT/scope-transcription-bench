@@ -1,0 +1,26 @@
+{
+  "vector_dim": 192,
+  "centroid_cosine_between_speakers": {
+    "SPEAKER_01 vs SPEAKER_02": 0.7489,
+    "SPEAKER_01 vs SPEAKER_03": 0.7849,
+    "SPEAKER_01 vs SPEAKER_04": 0.6137,
+    "SPEAKER_02 vs SPEAKER_03": 0.6533,
+    "SPEAKER_02 vs SPEAKER_04": 0.5464,
+    "SPEAKER_03 vs SPEAKER_04": 0.6054
+  },
+  "turn_cosine_same_speaker": {
+    "n": 808,
+    "mean": 0.6423,
+    "min": 0.3426,
+    "max": 0.8917
+  },
+  "turn_cosine_different_speakers": {
+    "n": 1748,
+    "mean": 0.4783,
+    "min": 0.2178,
+    "max": 0.7379
+  },
+  "note": "null/empty means the payload carried no vectors for that group; nothing was invented",
+  "speakers_detected": 4,
+  "turns_with_vectors": 72
+}

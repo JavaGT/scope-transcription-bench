@@ -1,0 +1,575 @@
+{
+  "tool": "senko-diarize",
+  "model": "senko (CAM++, per-turn embeddings)",
+  "kind": "diarization",
+  "speakers_detected": 4,
+  "segments": [
+    {
+      "start": 11.23375,
+      "end": 12.73375,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 17.055625,
+      "end": 18.413125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 18.413125,
+      "end": 23.3075,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 26.969375,
+      "end": 28.019375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 28.019375,
+      "end": 29.054375,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 29.054375,
+      "end": 29.939375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 35.1975,
+      "end": 36.8475,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 36.8475,
+      "end": 39.635625000000005,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 39.75375,
+      "end": 41.771875,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 42.008125,
+      "end": 46.028125,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 46.028125,
+      "end": 47.25625,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 47.678125,
+      "end": 49.92812500000001,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 49.92812500000001,
+      "end": 51.6875,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 51.906875,
+      "end": 54.033125,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 54.336875,
+      "end": 56.21,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 56.85125,
+      "end": 58.589375000000004,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 60.37125,
+      "end": 63.020625,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 63.36,
+      "end": 64.86,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 66.37875,
+      "end": 69.82874999999997,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 69.82874999999997,
+      "end": 71.62874999999995,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 71.62874999999995,
+      "end": 73.3075,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 73.560625,
+      "end": 75.81062499999999,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 75.81062499999999,
+      "end": 83.425625,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 83.88125,
+      "end": 87.61531249999999,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 87.61531249999999,
+      "end": 88.656875,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 88.926875,
+      "end": 91.77687499999998,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 92.37687499999997,
+      "end": 113.3,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 113.3,
+      "end": 114.48875,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 114.575,
+      "end": 115.86500000000001,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 115.86500000000001,
+      "end": 116.928125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 116.928125,
+      "end": 118.20125,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 118.31937500000001,
+      "end": 121.148125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 121.148125,
+      "end": 122.911875,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 122.911875,
+      "end": 123.958125,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 123.958125,
+      "end": 126.260625,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 126.429375,
+      "end": 204.936875,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 204.936875,
+      "end": 205.855625,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 213.931875,
+      "end": 219.045,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 219.21375,
+      "end": 231.49749999999995,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 231.49749999999995,
+      "end": 232.683125,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 234.775625,
+      "end": 238.859375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 240.0,
+      "end": 243.721875,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 243.721875,
+      "end": 245.4684375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 245.4684375,
+      "end": 247.678125,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 247.965,
+      "end": 252.26125,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 252.581875,
+      "end": 256.496875,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 256.615,
+      "end": 263.58687499999996,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 263.58687499999996,
+      "end": 264.843125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 269.01125,
+      "end": 273.74625000000003,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 273.74625000000003,
+      "end": 274.7925,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 275.265,
+      "end": 276.315,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 276.315,
+      "end": 278.11500000000007,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 278.11500000000007,
+      "end": 279.91500000000013,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 279.91500000000013,
+      "end": 283.51500000000027,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 283.51500000000027,
+      "end": 285.383125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 285.6025,
+      "end": 287.4596875,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 287.4596875,
+      "end": 288.893125,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 289.635625,
+      "end": 295.2359375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 295.2359375,
+      "end": 296.260625,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 296.9525,
+      "end": 303.4500000000001,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 304.0500000000001,
+      "end": 309.939375,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 310.069375,
+      "end": 311.569375,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 317.275,
+      "end": 318.775,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 322.398125,
+      "end": 323.898125,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 328.926875,
+      "end": 330.826875,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 341.24875,
+      "end": 343.088125,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 346.631875,
+      "end": 349.5175,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 350.37125,
+      "end": 352.548125,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 355.6025,
+      "end": 358.4525000000001,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 358.4525000000001,
+      "end": 362.65250000000026,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 362.65250000000026,
+      "end": 363.729375,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 364.809375,
+      "end": 366.459375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 366.459375,
+      "end": 369.939375,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 370.37125,
+      "end": 376.699375,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 381.755,
+      "end": 383.830625,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 384.89375,
+      "end": 392.19375,
+      "speaker": "SPEAKER_01",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 392.398125,
+      "end": 393.898125,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 394.21875,
+      "end": 397.7625,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 397.948125,
+      "end": 400.19812500000006,
+      "speaker": "SPEAKER_03",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 400.19812500000006,
+      "end": 404.05,
+      "speaker": "SPEAKER_02",
+      "text": "",
+      "words": []
+    },
+    {
+      "start": 409.394375,
+      "end": 412.66625,
+      "speaker": "SPEAKER_04",
+      "text": "",
+      "words": []
+    }
+  ]
+}
