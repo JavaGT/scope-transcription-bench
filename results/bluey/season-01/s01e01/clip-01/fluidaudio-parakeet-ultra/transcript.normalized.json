@@ -1,0 +1,687 @@
+{
+  "tool": "fluidaudio-parakeet-ultra",
+  "model": "FluidInference/parakeet-ultra-coreml via fluidaudiocli (ANE)",
+  "kind": "asr",
+  "segments": [
+    {
+      "start": 0.64,
+      "end": 54.56,
+      "speaker": null,
+      "text": "Hey, piano! Ladies and gentlemen, I'm terribly sorry. I seem to be having a little bit of trouble with my piano. I want to be the piano. No, it's still my turn. Taking turns can be difficult. Dad, he's had this many turns. You can be the bum bongoes. Bomb dumbbedum bum donbongos. Bomb don-bum dumbbedoum bum bongos. Bomba dumbbedum bambung goes. Bomba dumbbedum bambung goes. Bomba dumbbedum bum bungos. I wouldn't remember. Bomb dumbbedombum This episode of Bluey is called the Magic Gallophone. Yeah, yeah. But are the real bungos? Lloyd, look! Huh? Oh no!",
+      "words": [
+        {
+          "word": "Hey,",
+          "start": 0.64,
+          "end": 1.28,
+          "speaker": null,
+          "score": 0.9436849
+        },
+        {
+          "word": "piano!",
+          "start": 1.28,
+          "end": 2.16,
+          "speaker": null,
+          "score": 0.97721356
+        },
+        {
+          "word": "Ladies",
+          "start": 2.88,
+          "end": 3.5200000000000005,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "and",
+          "start": 3.52,
+          "end": 3.68,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "gentlemen,",
+          "start": 3.68,
+          "end": 4.32,
+          "speaker": null,
+          "score": 0.9986328
+        },
+        {
+          "word": "I'm",
+          "start": 4.32,
+          "end": 4.640000000000001,
+          "speaker": null,
+          "score": 0.99886066
+        },
+        {
+          "word": "terribly",
+          "start": 4.64,
+          "end": 5.2,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "sorry.",
+          "start": 5.2,
+          "end": 5.6000000000000005,
+          "speaker": null,
+          "score": 0.9007161
+        },
+        {
+          "word": "I",
+          "start": 5.6000000000000005,
+          "end": 5.920000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "seem",
+          "start": 5.92,
+          "end": 6.16,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "to",
+          "start": 6.16,
+          "end": 6.24,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "be",
+          "start": 6.24,
+          "end": 6.4,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "having",
+          "start": 6.4,
+          "end": 6.640000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "a",
+          "start": 6.640000000000001,
+          "end": 6.880000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "little",
+          "start": 6.88,
+          "end": 7.04,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "bit",
+          "start": 7.04,
+          "end": 7.2,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "of",
+          "start": 7.2,
+          "end": 7.44,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "trouble",
+          "start": 7.44,
+          "end": 7.840000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "with",
+          "start": 7.84,
+          "end": 8.08,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "my",
+          "start": 8.08,
+          "end": 8.32,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "piano.",
+          "start": 8.32,
+          "end": 9.040000000000001,
+          "speaker": null,
+          "score": 0.8860677
+        },
+        {
+          "word": "I",
+          "start": 13.040000000000001,
+          "end": 13.200000000000001,
+          "speaker": null,
+          "score": 0.99853516
+        },
+        {
+          "word": "want",
+          "start": 13.200000000000001,
+          "end": 13.360000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "to",
+          "start": 13.36,
+          "end": 13.52,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "be",
+          "start": 13.52,
+          "end": 13.68,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "the",
+          "start": 13.68,
+          "end": 13.92,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "piano.",
+          "start": 13.92,
+          "end": 14.72,
+          "speaker": null,
+          "score": 0.98844403
+        },
+        {
+          "word": "No,",
+          "start": 14.72,
+          "end": 15.040000000000001,
+          "speaker": null,
+          "score": 0.8979492
+        },
+        {
+          "word": "it's",
+          "start": 15.040000000000001,
+          "end": 15.360000000000001,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "still",
+          "start": 15.36,
+          "end": 15.68,
+          "speaker": null,
+          "score": 0.99780273
+        },
+        {
+          "word": "my",
+          "start": 15.68,
+          "end": 16.0,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "turn.",
+          "start": 16.0,
+          "end": 16.64,
+          "speaker": null,
+          "score": 0.99088544
+        },
+        {
+          "word": "Taking",
+          "start": 16.64,
+          "end": 17.2,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "turns",
+          "start": 17.2,
+          "end": 17.68,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "can",
+          "start": 17.68,
+          "end": 17.919999999999998,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "be",
+          "start": 17.92,
+          "end": 18.240000000000002,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "difficult.",
+          "start": 18.240000000000002,
+          "end": 19.12,
+          "speaker": null,
+          "score": 0.9978841
+        },
+        {
+          "word": "Dad,",
+          "start": 19.12,
+          "end": 19.599999999999998,
+          "speaker": null,
+          "score": 0.6614583
+        },
+        {
+          "word": "he's",
+          "start": 19.84,
+          "end": 20.240000000000002,
+          "speaker": null,
+          "score": 0.9848633
+        },
+        {
+          "word": "had",
+          "start": 20.240000000000002,
+          "end": 20.560000000000002,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "this",
+          "start": 20.56,
+          "end": 20.88,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "many",
+          "start": 20.88,
+          "end": 21.44,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "turns.",
+          "start": 21.44,
+          "end": 22.16,
+          "speaker": null,
+          "score": 0.9864909
+        },
+        {
+          "word": "You",
+          "start": 22.16,
+          "end": 22.4,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "can",
+          "start": 22.400000000000002,
+          "end": 22.560000000000002,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "be",
+          "start": 22.56,
+          "end": 22.72,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "the",
+          "start": 22.72,
+          "end": 22.88,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "bum",
+          "start": 22.88,
+          "end": 23.2,
+          "speaker": null,
+          "score": 0.6838379
+        },
+        {
+          "word": "bongoes.",
+          "start": 23.28,
+          "end": 24.16,
+          "speaker": null,
+          "score": 0.55792236
+        },
+        {
+          "word": "Bomb",
+          "start": 24.16,
+          "end": 24.4,
+          "speaker": null,
+          "score": 0.68326825
+        },
+        {
+          "word": "dumbbedum",
+          "start": 24.560000000000002,
+          "end": 25.119999999999997,
+          "speaker": null,
+          "score": 0.6328125
+        },
+        {
+          "word": "bum",
+          "start": 25.2,
+          "end": 25.44,
+          "speaker": null,
+          "score": 0.7126465
+        },
+        {
+          "word": "donbongos.",
+          "start": 25.36,
+          "end": 26.08,
+          "speaker": null,
+          "score": 0.5993164
+        },
+        {
+          "word": "Bomb",
+          "start": 26.080000000000002,
+          "end": 26.32,
+          "speaker": null,
+          "score": 0.61539716
+        },
+        {
+          "word": "don-bum",
+          "start": 26.400000000000002,
+          "end": 26.48,
+          "speaker": null,
+          "score": 0.6323242
+        },
+        {
+          "word": "dumbbedoum",
+          "start": 26.400000000000002,
+          "end": 26.959999999999997,
+          "speaker": null,
+          "score": 0.5488078
+        },
+        {
+          "word": "bum",
+          "start": 27.04,
+          "end": 27.28,
+          "speaker": null,
+          "score": 0.7932129
+        },
+        {
+          "word": "bongos.",
+          "start": 27.28,
+          "end": 27.84,
+          "speaker": null,
+          "score": 0.67285156
+        },
+        {
+          "word": "Bomba",
+          "start": 27.84,
+          "end": 28.08,
+          "speaker": null,
+          "score": 0.6697591
+        },
+        {
+          "word": "dumbbedum",
+          "start": 28.240000000000002,
+          "end": 28.72,
+          "speaker": null,
+          "score": 0.6045898
+        },
+        {
+          "word": "bambung",
+          "start": 28.88,
+          "end": 29.279999999999998,
+          "speaker": null,
+          "score": 0.6409912
+        },
+        {
+          "word": "goes.",
+          "start": 29.36,
+          "end": 29.68,
+          "speaker": null,
+          "score": 0.71500653
+        },
+        {
+          "word": "Bomba",
+          "start": 29.68,
+          "end": 29.919999999999998,
+          "speaker": null,
+          "score": 0.73323566
+        },
+        {
+          "word": "dumbbedum",
+          "start": 30.080000000000002,
+          "end": 30.56,
+          "speaker": null,
+          "score": 0.657666
+        },
+        {
+          "word": "bambung",
+          "start": 30.72,
+          "end": 31.2,
+          "speaker": null,
+          "score": 0.65356445
+        },
+        {
+          "word": "goes.",
+          "start": 31.2,
+          "end": 31.52,
+          "speaker": null,
+          "score": 0.5284017
+        },
+        {
+          "word": "Bomba",
+          "start": 31.52,
+          "end": 31.759999999999998,
+          "speaker": null,
+          "score": 0.7444661
+        },
+        {
+          "word": "dumbbedum",
+          "start": 31.92,
+          "end": 32.4,
+          "speaker": null,
+          "score": 0.6308594
+        },
+        {
+          "word": "bum",
+          "start": 32.56,
+          "end": 32.72,
+          "speaker": null,
+          "score": 0.51049805
+        },
+        {
+          "word": "bungos.",
+          "start": 32.72,
+          "end": 33.44,
+          "speaker": null,
+          "score": 0.6291504
+        },
+        {
+          "word": "I",
+          "start": 33.76,
+          "end": 33.919999999999995,
+          "speaker": null,
+          "score": 0.74853516
+        },
+        {
+          "word": "wouldn't",
+          "start": 34.08,
+          "end": 34.48,
+          "speaker": null,
+          "score": 0.8885498
+        },
+        {
+          "word": "remember.",
+          "start": 34.480000000000004,
+          "end": 35.12,
+          "speaker": null,
+          "score": 0.64298505
+        },
+        {
+          "word": "Bomb",
+          "start": 35.12,
+          "end": 35.44,
+          "speaker": null,
+          "score": 0.5109863
+        },
+        {
+          "word": "dumbbedombum",
+          "start": 35.52,
+          "end": 36.48,
+          "speaker": null,
+          "score": 0.52479774
+        },
+        {
+          "word": "This",
+          "start": 37.92,
+          "end": 38.160000000000004,
+          "speaker": null,
+          "score": 0.9868164
+        },
+        {
+          "word": "episode",
+          "start": 38.160000000000004,
+          "end": 38.559999999999995,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "of",
+          "start": 38.56,
+          "end": 38.72,
+          "speaker": null,
+          "score": 0.99853516
+        },
+        {
+          "word": "Bluey",
+          "start": 38.72,
+          "end": 39.28,
+          "speaker": null,
+          "score": 0.85302734
+        },
+        {
+          "word": "is",
+          "start": 39.28,
+          "end": 39.44,
+          "speaker": null,
+          "score": 0.99658203
+        },
+        {
+          "word": "called",
+          "start": 39.44,
+          "end": 39.76,
+          "speaker": null,
+          "score": 0.87141925
+        },
+        {
+          "word": "the",
+          "start": 39.92,
+          "end": 40.160000000000004,
+          "speaker": null,
+          "score": 0.6972656
+        },
+        {
+          "word": "Magic",
+          "start": 40.160000000000004,
+          "end": 40.64,
+          "speaker": null,
+          "score": 0.867513
+        },
+        {
+          "word": "Gallophone.",
+          "start": 40.64,
+          "end": 42.96,
+          "speaker": null,
+          "score": 0.7489258
+        },
+        {
+          "word": "Yeah,",
+          "start": 43.84,
+          "end": 44.64,
+          "speaker": null,
+          "score": 0.8088379
+        },
+        {
+          "word": "yeah.",
+          "start": 45.44,
+          "end": 46.24,
+          "speaker": null,
+          "score": 0.9690755
+        },
+        {
+          "word": "But",
+          "start": 46.24,
+          "end": 46.4,
+          "speaker": null,
+          "score": 0.7006836
+        },
+        {
+          "word": "are",
+          "start": 46.56,
+          "end": 46.800000000000004,
+          "speaker": null,
+          "score": 0.99316406
+        },
+        {
+          "word": "the",
+          "start": 46.800000000000004,
+          "end": 47.120000000000005,
+          "speaker": null,
+          "score": 0.9848633
+        },
+        {
+          "word": "real",
+          "start": 47.12,
+          "end": 47.44,
+          "speaker": null,
+          "score": 1.0
+        },
+        {
+          "word": "bungos?",
+          "start": 47.44,
+          "end": 48.88,
+          "speaker": null,
+          "score": 0.8375244
+        },
+        {
+          "word": "Lloyd,",
+          "start": 50.96,
+          "end": 51.84,
+          "speaker": null,
+          "score": 0.69470215
+        },
+        {
+          "word": "look!",
+          "start": 51.84,
+          "end": 52.64,
+          "speaker": null,
+          "score": 0.7416992
+        },
+        {
+          "word": "Huh?",
+          "start": 52.64,
+          "end": 53.440000000000005,
+          "speaker": null,
+          "score": 0.9941406
+        },
+        {
+          "word": "Oh",
+          "start": 53.44,
+          "end": 53.68,
+          "speaker": null,
+          "score": 0.98535156
+        },
+        {
+          "word": "no!",
+          "start": 53.92,
+          "end": 54.56,
+          "speaker": null,
+          "score": 0.93774414
+        }
+      ]
+    }
+  ]
+}

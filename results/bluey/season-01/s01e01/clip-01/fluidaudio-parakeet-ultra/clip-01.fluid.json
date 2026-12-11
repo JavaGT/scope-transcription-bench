@@ -1,0 +1,588 @@
+{
+  "audioFile" : "work\/bluey\/season-01\/s01e01\/clip-01.wav",
+  "confidence" : 0.8076772,
+  "durationSeconds" : 55,
+  "mode" : "batch",
+  "modelVersion" : "ultra",
+  "processingTimeSeconds" : 2.2855600118637085,
+  "rtfx" : 24.064123,
+  "text" : "Hey, piano! Ladies and gentlemen, I'm terribly sorry. I seem to be having a little bit of trouble with my piano. I want to be the piano. No, it's still my turn. Taking turns can be difficult. Dad, he's had this many turns. You can be the bum bongoes. Bomb dumbbedum bum donbongos. Bomb don-bum dumbbedoum bum bongos. Bomba dumbbedum bambung goes. Bomba dumbbedum bambung goes. Bomba dumbbedum bum bungos. I wouldn't remember. Bomb dumbbedombum This episode of Bluey is called the Magic Gallophone. Yeah, yeah. But are the real bungos? Lloyd, look! Huh? Oh no!",
+  "wordTimings" : [
+    {
+      "confidence" : 0.9436849,
+      "endTime" : 1.28,
+      "startTime" : 0.64,
+      "word" : "Hey,"
+    },
+    {
+      "confidence" : 0.97721356,
+      "endTime" : 2.16,
+      "startTime" : 1.28,
+      "word" : "piano!"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 3.5200000000000005,
+      "startTime" : 2.88,
+      "word" : "Ladies"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 3.68,
+      "startTime" : 3.52,
+      "word" : "and"
+    },
+    {
+      "confidence" : 0.9986328,
+      "endTime" : 4.32,
+      "startTime" : 3.68,
+      "word" : "gentlemen,"
+    },
+    {
+      "confidence" : 0.99886066,
+      "endTime" : 4.640000000000001,
+      "startTime" : 4.32,
+      "word" : "I'm"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 5.2,
+      "startTime" : 4.64,
+      "word" : "terribly"
+    },
+    {
+      "confidence" : 0.9007161,
+      "endTime" : 5.6000000000000005,
+      "startTime" : 5.2,
+      "word" : "sorry."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 5.920000000000001,
+      "startTime" : 5.6000000000000005,
+      "word" : "I"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 6.16,
+      "startTime" : 5.92,
+      "word" : "seem"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 6.24,
+      "startTime" : 6.16,
+      "word" : "to"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 6.4,
+      "startTime" : 6.24,
+      "word" : "be"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 6.640000000000001,
+      "startTime" : 6.4,
+      "word" : "having"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 6.880000000000001,
+      "startTime" : 6.640000000000001,
+      "word" : "a"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.04,
+      "startTime" : 6.88,
+      "word" : "little"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.2,
+      "startTime" : 7.04,
+      "word" : "bit"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.44,
+      "startTime" : 7.2,
+      "word" : "of"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 7.840000000000001,
+      "startTime" : 7.44,
+      "word" : "trouble"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 8.08,
+      "startTime" : 7.84,
+      "word" : "with"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 8.32,
+      "startTime" : 8.08,
+      "word" : "my"
+    },
+    {
+      "confidence" : 0.8860677,
+      "endTime" : 9.040000000000001,
+      "startTime" : 8.32,
+      "word" : "piano."
+    },
+    {
+      "confidence" : 0.99853516,
+      "endTime" : 13.200000000000001,
+      "startTime" : 13.040000000000001,
+      "word" : "I"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.360000000000001,
+      "startTime" : 13.200000000000001,
+      "word" : "want"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.52,
+      "startTime" : 13.36,
+      "word" : "to"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.68,
+      "startTime" : 13.52,
+      "word" : "be"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 13.92,
+      "startTime" : 13.68,
+      "word" : "the"
+    },
+    {
+      "confidence" : 0.98844403,
+      "endTime" : 14.72,
+      "startTime" : 13.92,
+      "word" : "piano."
+    },
+    {
+      "confidence" : 0.8979492,
+      "endTime" : 15.040000000000001,
+      "startTime" : 14.72,
+      "word" : "No,"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 15.360000000000001,
+      "startTime" : 15.040000000000001,
+      "word" : "it's"
+    },
+    {
+      "confidence" : 0.99780273,
+      "endTime" : 15.68,
+      "startTime" : 15.36,
+      "word" : "still"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 16,
+      "startTime" : 15.68,
+      "word" : "my"
+    },
+    {
+      "confidence" : 0.99088544,
+      "endTime" : 16.64,
+      "startTime" : 16,
+      "word" : "turn."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 17.2,
+      "startTime" : 16.64,
+      "word" : "Taking"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 17.68,
+      "startTime" : 17.2,
+      "word" : "turns"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 17.919999999999998,
+      "startTime" : 17.68,
+      "word" : "can"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 18.240000000000002,
+      "startTime" : 17.92,
+      "word" : "be"
+    },
+    {
+      "confidence" : 0.9978841,
+      "endTime" : 19.12,
+      "startTime" : 18.240000000000002,
+      "word" : "difficult."
+    },
+    {
+      "confidence" : 0.6614583,
+      "endTime" : 19.599999999999998,
+      "startTime" : 19.12,
+      "word" : "Dad,"
+    },
+    {
+      "confidence" : 0.9848633,
+      "endTime" : 20.240000000000002,
+      "startTime" : 19.84,
+      "word" : "he's"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 20.560000000000002,
+      "startTime" : 20.240000000000002,
+      "word" : "had"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 20.88,
+      "startTime" : 20.56,
+      "word" : "this"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 21.44,
+      "startTime" : 20.88,
+      "word" : "many"
+    },
+    {
+      "confidence" : 0.9864909,
+      "endTime" : 22.16,
+      "startTime" : 21.44,
+      "word" : "turns."
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 22.4,
+      "startTime" : 22.16,
+      "word" : "You"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 22.560000000000002,
+      "startTime" : 22.400000000000002,
+      "word" : "can"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 22.72,
+      "startTime" : 22.56,
+      "word" : "be"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 22.88,
+      "startTime" : 22.72,
+      "word" : "the"
+    },
+    {
+      "confidence" : 0.6838379,
+      "endTime" : 23.2,
+      "startTime" : 22.88,
+      "word" : "bum"
+    },
+    {
+      "confidence" : 0.55792236,
+      "endTime" : 24.16,
+      "startTime" : 23.28,
+      "word" : "bongoes."
+    },
+    {
+      "confidence" : 0.68326825,
+      "endTime" : 24.4,
+      "startTime" : 24.16,
+      "word" : "Bomb"
+    },
+    {
+      "confidence" : 0.6328125,
+      "endTime" : 25.119999999999997,
+      "startTime" : 24.560000000000002,
+      "word" : "dumbbedum"
+    },
+    {
+      "confidence" : 0.7126465,
+      "endTime" : 25.44,
+      "startTime" : 25.2,
+      "word" : "bum"
+    },
+    {
+      "confidence" : 0.5993164,
+      "endTime" : 26.08,
+      "startTime" : 25.36,
+      "word" : "donbongos."
+    },
+    {
+      "confidence" : 0.61539716,
+      "endTime" : 26.32,
+      "startTime" : 26.080000000000002,
+      "word" : "Bomb"
+    },
+    {
+      "confidence" : 0.6323242,
+      "endTime" : 26.48,
+      "startTime" : 26.400000000000002,
+      "word" : "don-bum"
+    },
+    {
+      "confidence" : 0.5488078,
+      "endTime" : 26.959999999999997,
+      "startTime" : 26.400000000000002,
+      "word" : "dumbbedoum"
+    },
+    {
+      "confidence" : 0.7932129,
+      "endTime" : 27.28,
+      "startTime" : 27.04,
+      "word" : "bum"
+    },
+    {
+      "confidence" : 0.67285156,
+      "endTime" : 27.84,
+      "startTime" : 27.28,
+      "word" : "bongos."
+    },
+    {
+      "confidence" : 0.6697591,
+      "endTime" : 28.08,
+      "startTime" : 27.84,
+      "word" : "Bomba"
+    },
+    {
+      "confidence" : 0.6045898,
+      "endTime" : 28.72,
+      "startTime" : 28.240000000000002,
+      "word" : "dumbbedum"
+    },
+    {
+      "confidence" : 0.6409912,
+      "endTime" : 29.279999999999998,
+      "startTime" : 28.88,
+      "word" : "bambung"
+    },
+    {
+      "confidence" : 0.71500653,
+      "endTime" : 29.68,
+      "startTime" : 29.36,
+      "word" : "goes."
+    },
+    {
+      "confidence" : 0.73323566,
+      "endTime" : 29.919999999999998,
+      "startTime" : 29.68,
+      "word" : "Bomba"
+    },
+    {
+      "confidence" : 0.657666,
+      "endTime" : 30.56,
+      "startTime" : 30.080000000000002,
+      "word" : "dumbbedum"
+    },
+    {
+      "confidence" : 0.65356445,
+      "endTime" : 31.2,
+      "startTime" : 30.72,
+      "word" : "bambung"
+    },
+    {
+      "confidence" : 0.5284017,
+      "endTime" : 31.52,
+      "startTime" : 31.2,
+      "word" : "goes."
+    },
+    {
+      "confidence" : 0.7444661,
+      "endTime" : 31.759999999999998,
+      "startTime" : 31.52,
+      "word" : "Bomba"
+    },
+    {
+      "confidence" : 0.6308594,
+      "endTime" : 32.4,
+      "startTime" : 31.92,
+      "word" : "dumbbedum"
+    },
+    {
+      "confidence" : 0.51049805,
+      "endTime" : 32.72,
+      "startTime" : 32.56,
+      "word" : "bum"
+    },
+    {
+      "confidence" : 0.6291504,
+      "endTime" : 33.44,
+      "startTime" : 32.72,
+      "word" : "bungos."
+    },
+    {
+      "confidence" : 0.74853516,
+      "endTime" : 33.919999999999995,
+      "startTime" : 33.76,
+      "word" : "I"
+    },
+    {
+      "confidence" : 0.8885498,
+      "endTime" : 34.48,
+      "startTime" : 34.08,
+      "word" : "wouldn't"
+    },
+    {
+      "confidence" : 0.64298505,
+      "endTime" : 35.12,
+      "startTime" : 34.480000000000004,
+      "word" : "remember."
+    },
+    {
+      "confidence" : 0.5109863,
+      "endTime" : 35.44,
+      "startTime" : 35.12,
+      "word" : "Bomb"
+    },
+    {
+      "confidence" : 0.52479774,
+      "endTime" : 36.48,
+      "startTime" : 35.52,
+      "word" : "dumbbedombum"
+    },
+    {
+      "confidence" : 0.9868164,
+      "endTime" : 38.160000000000004,
+      "startTime" : 37.92,
+      "word" : "This"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 38.559999999999995,
+      "startTime" : 38.160000000000004,
+      "word" : "episode"
+    },
+    {
+      "confidence" : 0.99853516,
+      "endTime" : 38.72,
+      "startTime" : 38.56,
+      "word" : "of"
+    },
+    {
+      "confidence" : 0.85302734,
+      "endTime" : 39.28,
+      "startTime" : 38.72,
+      "word" : "Bluey"
+    },
+    {
+      "confidence" : 0.99658203,
+      "endTime" : 39.44,
+      "startTime" : 39.28,
+      "word" : "is"
+    },
+    {
+      "confidence" : 0.87141925,
+      "endTime" : 39.76,
+      "startTime" : 39.44,
+      "word" : "called"
+    },
+    {
+      "confidence" : 0.6972656,
+      "endTime" : 40.160000000000004,
+      "startTime" : 39.92,
+      "word" : "the"
+    },
+    {
+      "confidence" : 0.867513,
+      "endTime" : 40.64,
+      "startTime" : 40.160000000000004,
+      "word" : "Magic"
+    },
+    {
+      "confidence" : 0.7489258,
+      "endTime" : 42.96,
+      "startTime" : 40.64,
+      "word" : "Gallophone."
+    },
+    {
+      "confidence" : 0.8088379,
+      "endTime" : 44.64,
+      "startTime" : 43.84,
+      "word" : "Yeah,"
+    },
+    {
+      "confidence" : 0.9690755,
+      "endTime" : 46.24,
+      "startTime" : 45.44,
+      "word" : "yeah."
+    },
+    {
+      "confidence" : 0.7006836,
+      "endTime" : 46.4,
+      "startTime" : 46.24,
+      "word" : "But"
+    },
+    {
+      "confidence" : 0.99316406,
+      "endTime" : 46.800000000000004,
+      "startTime" : 46.56,
+      "word" : "are"
+    },
+    {
+      "confidence" : 0.9848633,
+      "endTime" : 47.120000000000005,
+      "startTime" : 46.800000000000004,
+      "word" : "the"
+    },
+    {
+      "confidence" : 1,
+      "endTime" : 47.44,
+      "startTime" : 47.12,
+      "word" : "real"
+    },
+    {
+      "confidence" : 0.8375244,
+      "endTime" : 48.88,
+      "startTime" : 47.44,
+      "word" : "bungos?"
+    },
+    {
+      "confidence" : 0.69470215,
+      "endTime" : 51.84,
+      "startTime" : 50.96,
+      "word" : "Lloyd,"
+    },
+    {
+      "confidence" : 0.7416992,
+      "endTime" : 52.64,
+      "startTime" : 51.84,
+      "word" : "look!"
+    },
+    {
+      "confidence" : 0.9941406,
+      "endTime" : 53.440000000000005,
+      "startTime" : 52.64,
+      "word" : "Huh?"
+    },
+    {
+      "confidence" : 0.98535156,
+      "endTime" : 53.68,
+      "startTime" : 53.44,
+      "word" : "Oh"
+    },
+    {
+      "confidence" : 0.93774414,
+      "endTime" : 54.56,
+      "startTime" : 53.92,
+      "word" : "no!"
+    }
+  ]
+}
