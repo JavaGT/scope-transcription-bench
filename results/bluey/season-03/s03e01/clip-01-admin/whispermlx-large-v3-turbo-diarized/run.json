@@ -4,7 +4,7 @@
   "audio": "work/bluey/season-03/s03e01/clip-01.wav",
   "audio_sha256": "3ade707d2516ca3301b32a94cc004dc1947181e4391bd0b4f8a2ff1b0cbdff6c",
   "status": "error",
-  "started_at": "2026-12-10T22:49:51.761097+00:00",
+  "started_at": "2026-12-11T04:08:31.873070+00:00",
   "machine": {
     "hostname": "Admins-MacBook-Air-6.local",
     "machine": "arm64",
@@ -14,13 +14,13 @@
     "report": {
       "hostname": "Admins-MacBook-Air-6.local",
       "loadavg_1_5_15": [
-        3.33,
-        2.88,
-        3.9
+        2.47,
+        2.79,
+        2.61
       ],
       "max_load1_before_start": 4.0,
       "pause_if_load1_above": 6.0,
-      "cpu_idle_percent": 82.5,
+      "cpu_idle_percent": 74.9,
       "thermal_ok": true,
       "thermal_detail": [
         "Note: No thermal warning level has been recorded",
@@ -48,31 +48,36 @@
     "False",
     "--diarize"
   ],
-  "finished_at": "2026-12-10T22:50:11.779488+00:00",
-  "elapsed_seconds": 20.0,
+  "finished_at": "2026-12-11T04:08:50.345463+00:00",
+  "elapsed_seconds": 18.45,
   "returncode": 1,
   "guard_after": {
     "loadavg": [
-      3.10302734375,
-      2.857421875,
-      3.86767578125
+      2.91064453125,
+      2.86328125,
+      2.63525390625
     ]
   },
   "time_l": {
-    "peak_rss_bytes": 893403136,
-    "peak_rss_mb": 852.0,
-    "peak_memory_footprint_bytes": 5396373760,
-    "peak_memory_footprint_mb": 5146.4,
-    "time_l_real_seconds": 19.94,
-    "elapsed_real_s": 19.94,
-    "cpu_user_s": 6.15,
-    "cpu_sys_s": 4.87,
-    "cpu_total_s": 11.02,
-    "page_faults": 14810,
-    "instructions_retired": 60107157945,
-    "cycles_elapsed": 32063335561
+    "peak_rss_bytes": 1188331520,
+    "peak_rss_mb": 1133.3,
+    "peak_memory_footprint_bytes": 5538734720,
+    "peak_memory_footprint_mb": 5282.1,
+    "elapsed_real_s": 18.4,
+    "time_l_real_seconds": 18.4,
+    "cpu_user_s": 5.94,
+    "cpu_sys_s": 3.69,
+    "cpu_total_s": 9.63,
+    "page_faults": 15291,
+    "instructions_retired": 57348085095,
+    "cycles_elapsed": 26548042704
+  },
+  "gpu": {
+    "samples_n": 18,
+    "util_mean_pct": 49.2,
+    "util_max_pct": 100,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
   },
   "raw_output": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-large-v3-turbo-diarized/clip-01.json",
-  "log": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-large-v3-turbo-diarized/run.log",
-  "metrics_backfilled": "time-l reparse with fixed parser 2026-12-11"
+  "log": "results/bluey/season-03/s03e01/clip-01-admin/whispermlx-large-v3-turbo-diarized/run.log"
 }
