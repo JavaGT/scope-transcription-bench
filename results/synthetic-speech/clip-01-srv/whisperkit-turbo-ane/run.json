@@ -1,0 +1,84 @@
+{
+  "tool": "whisperkit-turbo-ane",
+  "episode": "synthetic-speech/clip-01-srv",
+  "audio": "work/synthetic-speech/clip-01/audio-16k.wav",
+  "audio_sha256": "4bb16127b13ffca019748913def143236999ba8012f016dcd10f398a0f7aa38e",
+  "status": "done",
+  "started_at": "2026-12-11T03:58:41.112846+00:00",
+  "machine": {
+    "hostname": "servers-Mac-mini.local",
+    "machine": "arm64",
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "servers-Mac-mini.local",
+      "loadavg_1_5_15": [
+        7.34,
+        20.74,
+        21.41
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 41.4,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": "load above soft threshold but CPU mostly idle; proceed at nice level, one job",
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 600,
+  "nice": 10,
+  "command": [
+    "whisperkit-cli",
+    "transcribe",
+    "--audio-path",
+    "work/synthetic-speech/clip-01/audio-16k.wav",
+    "--model",
+    "large-v3-v20240930_626MB",
+    "--word-timestamps",
+    "--report",
+    "--report-path",
+    "/Users/server/Development/scope-transcription-bench/results/synthetic-speech/clip-01-srv/whisperkit-turbo-ane",
+    "--language",
+    "en"
+  ],
+  "finished_at": "2026-12-11T04:00:16.775202+00:00",
+  "elapsed_seconds": 95.63,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      4.63720703125,
+      16.0615234375,
+      19.51171875
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 328220672,
+    "peak_rss_mb": 313.0,
+    "peak_memory_footprint_bytes": 144819016,
+    "peak_memory_footprint_mb": 138.1,
+    "elapsed_real_s": 95.6,
+    "time_l_real_seconds": 95.6,
+    "cpu_user_s": 8.4,
+    "cpu_sys_s": 1.52,
+    "cpu_total_s": 9.92,
+    "page_faults": 26228,
+    "instructions_retired": 38167835200,
+    "cycles_elapsed": 8145963689
+  },
+  "gpu": {
+    "samples_n": 90,
+    "util_mean_pct": 0.1,
+    "util_max_pct": 2,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/synthetic-speech/clip-01-srv/whisperkit-turbo-ane/audio-16k.json",
+  "log": "results/synthetic-speech/clip-01-srv/whisperkit-turbo-ane/run.log",
+  "normalized_output": "results/synthetic-speech/clip-01-srv/whisperkit-turbo-ane/transcript.normalized.json",
+  "segments": 6
+}

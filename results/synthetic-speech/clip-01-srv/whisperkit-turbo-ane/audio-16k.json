@@ -1,0 +1,1239 @@
+{
+  "segments" : [
+    {
+      "text" : "<|startoftranscript|><|en|><|transcribe|><|0.00|> Hello, my name is Maker 1, and I am testing the transcription bench.<|4.38|>",
+      "compressionRatio" : 1.6650717,
+      "start" : 0.02,
+      "end" : 4.34,
+      "id" : 0,
+      "noSpeechProb" : 0,
+      "tokens" : [
+        50258,
+        50259,
+        50360,
+        50365,
+        2425,
+        11,
+        452,
+        1315,
+        307,
+        35096,
+        502,
+        11,
+        293,
+        286,
+        669,
+        4997,
+        264,
+        35288,
+        10638,
+        13,
+        50584
+      ],
+      "tokenLogProbs" : [
+        {
+          "50258" : 0
+        },
+        {
+          "50259" : 0
+        },
+        {
+          "50360" : 0
+        },
+        {
+          "50365" : 0
+        },
+        {
+          "2425" : -0.0064579905
+        },
+        {
+          "11" : -0.042237263
+        },
+        {
+          "452" : -0.0011179138
+        },
+        {
+          "1315" : -6.735552e-05
+        },
+        {
+          "307" : -0.00010431357
+        },
+        {
+          "35096" : -0.059507973
+        },
+        {
+          "502" : -0.4380775
+        },
+        {
+          "11" : -0.019358302
+        },
+        {
+          "293" : -0.02295223
+        },
+        {
+          "286" : -0.0005238832
+        },
+        {
+          "669" : -0.00019283962
+        },
+        {
+          "4997" : -0.0006213926
+        },
+        {
+          "264" : -0.00077718886
+        },
+        {
+          "35288" : -0.010914846
+        },
+        {
+          "10638" : -0.11380445
+        },
+        {
+          "13" : -0.0017810819
+        },
+        {
+          "50584" : -0.18746755
+        }
+      ],
+      "temperature" : 0,
+      "words" : [
+        {
+          "start" : 0.02,
+          "word" : " Hello,",
+          "tokens" : [
+            2425,
+            11
+          ],
+          "end" : 0.2,
+          "probability" : 0.99
+        },
+        {
+          "start" : 0.56,
+          "word" : " my",
+          "tokens" : [
+            452
+          ],
+          "end" : 0.92,
+          "probability" : 1
+        },
+        {
+          "start" : 0.92,
+          "word" : " name",
+          "tokens" : [
+            1315
+          ],
+          "end" : 1,
+          "probability" : 1
+        },
+        {
+          "start" : 1,
+          "word" : " is",
+          "tokens" : [
+            307
+          ],
+          "end" : 1.26,
+          "probability" : 1
+        },
+        {
+          "start" : 1.26,
+          "word" : " Maker",
+          "tokens" : [
+            35096
+          ],
+          "end" : 1.5,
+          "probability" : 0.94
+        },
+        {
+          "start" : 1.5,
+          "word" : " 1,",
+          "tokens" : [
+            502,
+            11
+          ],
+          "end" : 1.74,
+          "probability" : 0.65
+        },
+        {
+          "start" : 2.08,
+          "word" : " and",
+          "tokens" : [
+            293
+          ],
+          "end" : 2.34,
+          "probability" : 0.98
+        },
+        {
+          "start" : 2.34,
+          "word" : " I",
+          "tokens" : [
+            286
+          ],
+          "end" : 2.46,
+          "probability" : 1
+        },
+        {
+          "start" : 2.46,
+          "word" : " am",
+          "tokens" : [
+            669
+          ],
+          "end" : 2.62,
+          "probability" : 1
+        },
+        {
+          "start" : 2.62,
+          "word" : " testing",
+          "tokens" : [
+            4997
+          ],
+          "end" : 2.98,
+          "probability" : 1
+        },
+        {
+          "start" : 2.98,
+          "word" : " the",
+          "tokens" : [
+            264
+          ],
+          "end" : 3.16,
+          "probability" : 1
+        },
+        {
+          "start" : 3.16,
+          "word" : " transcription",
+          "tokens" : [
+            35288
+          ],
+          "end" : 3.8,
+          "probability" : 0.99
+        },
+        {
+          "start" : 3.8,
+          "word" : " bench.",
+          "tokens" : [
+            10638,
+            13
+          ],
+          "end" : 4.34,
+          "probability" : 0.89
+        }
+      ],
+      "seek" : 0,
+      "avgLogprob" : -0.107141964
+    },
+    {
+      "text" : "<|4.90|> Hello, my name is Maker 2, and I will check the words and the timing.<|8.94|>",
+      "compressionRatio" : 1.6650717,
+      "start" : 4.84,
+      "end" : 8.86,
+      "id" : 1,
+      "noSpeechProb" : 0,
+      "tokens" : [
+        50610,
+        2425,
+        11,
+        452,
+        1315,
+        307,
+        35096,
+        568,
+        11,
+        293,
+        286,
+        486,
+        1520,
+        264,
+        2283,
+        293,
+        264,
+        10822,
+        13,
+        50812
+      ],
+      "tokenLogProbs" : [
+        {
+          "50610" : -1.020723
+        },
+        {
+          "2425" : -0.00019689352
+        },
+        {
+          "11" : -0.003204109
+        },
+        {
+          "452" : -5.19766e-05
+        },
+        {
+          "1315" : -2.121948e-05
+        },
+        {
+          "307" : -8.702316e-06
+        },
+        {
+          "35096" : -0.00040831557
+        },
+        {
+          "568" : -0.0012373232
+        },
+        {
+          "11" : -0.00058179133
+        },
+        {
+          "293" : -0.0015745632
+        },
+        {
+          "286" : -6.449431e-05
+        },
+        {
+          "486" : -6.6878645e-05
+        },
+        {
+          "1520" : -8.201935e-05
+        },
+        {
+          "264" : -7.33164e-05
+        },
+        {
+          "2283" : -0.00024733026
+        },
+        {
+          "293" : -0.00014461133
+        },
+        {
+          "264" : -0.00013698086
+        },
+        {
+          "10822" : -0.00026927044
+        },
+        {
+          "13" : -4.708878e-05
+        },
+        {
+          "50812" : -0.79686147
+        }
+      ],
+      "temperature" : 0,
+      "words" : [
+        {
+          "start" : 4.84,
+          "word" : " Hello,",
+          "tokens" : [
+            2425,
+            11
+          ],
+          "end" : 5.18,
+          "probability" : 1
+        },
+        {
+          "start" : 5.48,
+          "word" : " my",
+          "tokens" : [
+            452
+          ],
+          "end" : 5.7,
+          "probability" : 1
+        },
+        {
+          "start" : 5.7,
+          "word" : " name",
+          "tokens" : [
+            1315
+          ],
+          "end" : 6,
+          "probability" : 1
+        },
+        {
+          "start" : 6,
+          "word" : " is",
+          "tokens" : [
+            307
+          ],
+          "end" : 6.12,
+          "probability" : 1
+        },
+        {
+          "start" : 6.12,
+          "word" : " Maker",
+          "tokens" : [
+            35096
+          ],
+          "end" : 6.42,
+          "probability" : 1
+        },
+        {
+          "start" : 6.42,
+          "word" : " 2,",
+          "tokens" : [
+            568,
+            11
+          ],
+          "end" : 6.72,
+          "probability" : 1
+        },
+        {
+          "start" : 7.02,
+          "word" : " and",
+          "tokens" : [
+            293
+          ],
+          "end" : 7.26,
+          "probability" : 1
+        },
+        {
+          "start" : 7.26,
+          "word" : " I",
+          "tokens" : [
+            286
+          ],
+          "end" : 7.4,
+          "probability" : 1
+        },
+        {
+          "start" : 7.4,
+          "word" : " will",
+          "tokens" : [
+            486
+          ],
+          "end" : 7.58,
+          "probability" : 1
+        },
+        {
+          "start" : 7.58,
+          "word" : " check",
+          "tokens" : [
+            1520
+          ],
+          "end" : 7.84,
+          "probability" : 1
+        },
+        {
+          "start" : 7.84,
+          "word" : " the",
+          "tokens" : [
+            264
+          ],
+          "end" : 8,
+          "probability" : 1
+        },
+        {
+          "start" : 8,
+          "word" : " words",
+          "tokens" : [
+            2283
+          ],
+          "end" : 8.28,
+          "probability" : 1
+        },
+        {
+          "start" : 8.28,
+          "word" : " and",
+          "tokens" : [
+            293
+          ],
+          "end" : 8.48,
+          "probability" : 1
+        },
+        {
+          "start" : 8.48,
+          "word" : " the",
+          "tokens" : [
+            264
+          ],
+          "end" : 8.6,
+          "probability" : 1
+        },
+        {
+          "start" : 8.6,
+          "word" : " timing.",
+          "tokens" : [
+            10822,
+            13
+          ],
+          "end" : 8.86,
+          "probability" : 1
+        }
+      ],
+      "seek" : 0,
+      "avgLogprob" : -0.107141964
+    },
+    {
+      "text" : "<|9.54|> The quick brown fox jumps over the lazy dog near the river bank.<|12.98|>",
+      "compressionRatio" : 1.6650717,
+      "start" : 9.5,
+      "end" : 12.8,
+      "id" : 2,
+      "noSpeechProb" : 0,
+      "tokens" : [
+        50842,
+        440,
+        1702,
+        6292,
+        21026,
+        16704,
+        670,
+        264,
+        14847,
+        3000,
+        2651,
+        264,
+        6810,
+        3765,
+        13,
+        51014
+      ],
+      "tokenLogProbs" : [
+        {
+          "50842" : -0.93695796
+        },
+        {
+          "440" : -0.00020690913
+        },
+        {
+          "1702" : -0.0024623168
+        },
+        {
+          "6292" : -0.0014906902
+        },
+        {
+          "21026" : -0.0020674367
+        },
+        {
+          "16704" : -0.00010133303
+        },
+        {
+          "670" : -2.3007658e-05
+        },
+        {
+          "264" : -4.6492703e-05
+        },
+        {
+          "14847" : -0.008511604
+        },
+        {
+          "3000" : -0.000108367116
+        },
+        {
+          "2651" : -0.0001409153
+        },
+        {
+          "264" : -6.950143e-05
+        },
+        {
+          "6810" : -0.0002453032
+        },
+        {
+          "3765" : -0.42526907
+        },
+        {
+          "13" : -3.874377e-05
+        },
+        {
+          "51014" : -0.4752431
+        }
+      ],
+      "temperature" : 0,
+      "words" : [
+        {
+          "tokens" : [
+            440
+          ],
+          "probability" : 1,
+          "word" : " The",
+          "start" : 9.5,
+          "end" : 9.6
+        },
+        {
+          "tokens" : [
+            1702
+          ],
+          "probability" : 1,
+          "word" : " quick",
+          "start" : 9.6,
+          "end" : 9.86
+        },
+        {
+          "tokens" : [
+            6292
+          ],
+          "probability" : 1,
+          "word" : " brown",
+          "start" : 9.86,
+          "end" : 10.2
+        },
+        {
+          "tokens" : [
+            21026
+          ],
+          "probability" : 1,
+          "word" : " fox",
+          "start" : 10.2,
+          "end" : 10.48
+        },
+        {
+          "tokens" : [
+            16704
+          ],
+          "probability" : 1,
+          "word" : " jumps",
+          "start" : 10.48,
+          "end" : 10.82
+        },
+        {
+          "tokens" : [
+            670
+          ],
+          "probability" : 1,
+          "word" : " over",
+          "start" : 10.82,
+          "end" : 11.1
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "probability" : 1,
+          "word" : " the",
+          "start" : 11.1,
+          "end" : 11.28
+        },
+        {
+          "tokens" : [
+            14847
+          ],
+          "probability" : 0.99,
+          "word" : " lazy",
+          "start" : 11.28,
+          "end" : 11.52
+        },
+        {
+          "tokens" : [
+            3000
+          ],
+          "probability" : 1,
+          "word" : " dog",
+          "start" : 11.52,
+          "end" : 11.88
+        },
+        {
+          "tokens" : [
+            2651
+          ],
+          "probability" : 1,
+          "word" : " near",
+          "start" : 11.88,
+          "end" : 12.1
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "probability" : 1,
+          "word" : " the",
+          "start" : 12.1,
+          "end" : 12.28
+        },
+        {
+          "tokens" : [
+            6810
+          ],
+          "probability" : 1,
+          "word" : " river",
+          "start" : 12.28,
+          "end" : 12.48
+        },
+        {
+          "tokens" : [
+            3765,
+            13
+          ],
+          "probability" : 0.65,
+          "word" : " bank.",
+          "start" : 12.48,
+          "end" : 12.8
+        }
+      ],
+      "seek" : 0,
+      "avgLogprob" : -0.107141964
+    },
+    {
+      "text" : "<|13.44|> Please put the blue notebook on the table beside the yellow pencil.<|16.72|>",
+      "compressionRatio" : 1.6650717,
+      "start" : 13.44,
+      "end" : 16.62,
+      "id" : 3,
+      "noSpeechProb" : 0,
+      "tokens" : [
+        51037,
+        2555,
+        829,
+        264,
+        3344,
+        21060,
+        322,
+        264,
+        3199,
+        15726,
+        264,
+        5566,
+        10985,
+        13,
+        51201
+      ],
+      "tokenLogProbs" : [
+        {
+          "51037" : -1.2913371
+        },
+        {
+          "2555" : -0.00010479046
+        },
+        {
+          "829" : -5.555307e-05
+        },
+        {
+          "264" : -2.1815538e-05
+        },
+        {
+          "3344" : -0.00032310936
+        },
+        {
+          "21060" : -0.0004825564
+        },
+        {
+          "322" : -4.0412764e-05
+        },
+        {
+          "264" : -7.271793e-06
+        },
+        {
+          "3199" : -7.9754194e-05
+        },
+        {
+          "15726" : -0.00034111596
+        },
+        {
+          "264" : -2.253081e-05
+        },
+        {
+          "5566" : -0.00048708855
+        },
+        {
+          "10985" : -0.00054463674
+        },
+        {
+          "13" : -1.8000765e-05
+        },
+        {
+          "51201" : -1.0153359
+        }
+      ],
+      "temperature" : 0,
+      "words" : [
+        {
+          "tokens" : [
+            2555
+          ],
+          "end" : 13.72,
+          "probability" : 1,
+          "word" : " Please",
+          "start" : 13.44
+        },
+        {
+          "tokens" : [
+            829
+          ],
+          "end" : 13.92,
+          "probability" : 1,
+          "word" : " put",
+          "start" : 13.72
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "end" : 14.04,
+          "probability" : 1,
+          "word" : " the",
+          "start" : 13.92
+        },
+        {
+          "tokens" : [
+            3344
+          ],
+          "end" : 14.28,
+          "probability" : 1,
+          "word" : " blue",
+          "start" : 14.04
+        },
+        {
+          "tokens" : [
+            21060
+          ],
+          "end" : 14.62,
+          "probability" : 1,
+          "word" : " notebook",
+          "start" : 14.28
+        },
+        {
+          "tokens" : [
+            322
+          ],
+          "end" : 14.88,
+          "probability" : 1,
+          "word" : " on",
+          "start" : 14.62
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "end" : 15.02,
+          "probability" : 1,
+          "word" : " the",
+          "start" : 14.88
+        },
+        {
+          "tokens" : [
+            3199
+          ],
+          "end" : 15.26,
+          "probability" : 1,
+          "word" : " table",
+          "start" : 15.02
+        },
+        {
+          "tokens" : [
+            15726
+          ],
+          "end" : 15.78,
+          "probability" : 1,
+          "word" : " beside",
+          "start" : 15.26
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "end" : 15.9,
+          "probability" : 1,
+          "word" : " the",
+          "start" : 15.78
+        },
+        {
+          "tokens" : [
+            5566
+          ],
+          "end" : 16.18,
+          "probability" : 1,
+          "word" : " yellow",
+          "start" : 15.9
+        },
+        {
+          "tokens" : [
+            10985,
+            13
+          ],
+          "end" : 16.62,
+          "probability" : 1,
+          "word" : " pencil.",
+          "start" : 16.18
+        }
+      ],
+      "seek" : 0,
+      "avgLogprob" : -0.107141964
+    },
+    {
+      "text" : "<|17.32|> Today the weather is sunny, so we can walk to the park after lunch.<|20.96|>",
+      "compressionRatio" : 1.6650717,
+      "start" : 17.3,
+      "end" : 20.92,
+      "id" : 4,
+      "noSpeechProb" : 0,
+      "tokens" : [
+        51231,
+        2692,
+        264,
+        5503,
+        307,
+        20412,
+        11,
+        370,
+        321,
+        393,
+        1792,
+        281,
+        264,
+        3884,
+        934,
+        6349,
+        13,
+        51413
+      ],
+      "tokenLogProbs" : [
+        {
+          "51231" : -1.2332053
+        },
+        {
+          "2692" : -0.00014294215
+        },
+        {
+          "264" : -0.00044552475
+        },
+        {
+          "5503" : -4.5538985e-05
+        },
+        {
+          "307" : -6.5805696e-05
+        },
+        {
+          "20412" : -0.00034815172
+        },
+        {
+          "11" : -0.00051452045
+        },
+        {
+          "370" : -0.0013211749
+        },
+        {
+          "321" : -1.9073668e-05
+        },
+        {
+          "393" : -7.748634e-06
+        },
+        {
+          "1792" : -0.00016189933
+        },
+        {
+          "281" : -4.744642e-05
+        },
+        {
+          "264" : -7.260109e-05
+        },
+        {
+          "3884" : -0.00016666847
+        },
+        {
+          "934" : -0.00035971912
+        },
+        {
+          "6349" : -0.0006453092
+        },
+        {
+          "13" : -1.7523918e-05
+        },
+        {
+          "51413" : -0.16586086
+        }
+      ],
+      "temperature" : 0,
+      "words" : [
+        {
+          "tokens" : [
+            2692
+          ],
+          "end" : 17.48,
+          "probability" : 1,
+          "word" : " Today",
+          "start" : 17.3
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "end" : 17.7,
+          "probability" : 1,
+          "word" : " the",
+          "start" : 17.48
+        },
+        {
+          "tokens" : [
+            5503
+          ],
+          "end" : 17.96,
+          "probability" : 1,
+          "word" : " weather",
+          "start" : 17.7
+        },
+        {
+          "tokens" : [
+            307
+          ],
+          "end" : 18.22,
+          "probability" : 1,
+          "word" : " is",
+          "start" : 17.96
+        },
+        {
+          "tokens" : [
+            20412,
+            11
+          ],
+          "end" : 18.42,
+          "probability" : 1,
+          "word" : " sunny,",
+          "start" : 18.22
+        },
+        {
+          "tokens" : [
+            370
+          ],
+          "end" : 19.02,
+          "probability" : 1,
+          "word" : " so",
+          "start" : 18.68
+        },
+        {
+          "tokens" : [
+            321
+          ],
+          "end" : 19.18,
+          "probability" : 1,
+          "word" : " we",
+          "start" : 19.02
+        },
+        {
+          "tokens" : [
+            393
+          ],
+          "end" : 19.36,
+          "probability" : 1,
+          "word" : " can",
+          "start" : 19.18
+        },
+        {
+          "tokens" : [
+            1792
+          ],
+          "end" : 19.58,
+          "probability" : 1,
+          "word" : " walk",
+          "start" : 19.36
+        },
+        {
+          "tokens" : [
+            281
+          ],
+          "end" : 19.76,
+          "probability" : 1,
+          "word" : " to",
+          "start" : 19.58
+        },
+        {
+          "tokens" : [
+            264
+          ],
+          "end" : 19.84,
+          "probability" : 1,
+          "word" : " the",
+          "start" : 19.76
+        },
+        {
+          "tokens" : [
+            3884
+          ],
+          "end" : 20.08,
+          "probability" : 1,
+          "word" : " park",
+          "start" : 19.84
+        },
+        {
+          "tokens" : [
+            934
+          ],
+          "end" : 20.44,
+          "probability" : 1,
+          "word" : " after",
+          "start" : 20.08
+        },
+        {
+          "tokens" : [
+            6349,
+            13
+          ],
+          "end" : 20.92,
+          "probability" : 1,
+          "word" : " lunch.",
+          "start" : 20.44
+        }
+      ],
+      "seek" : 0,
+      "avgLogprob" : -0.107141964
+    },
+    {
+      "text" : "<|21.24|> Thank you for listening, and goodbye for now.<|23.98|>",
+      "compressionRatio" : 1.6650717,
+      "start" : 21.52,
+      "end" : 23.9,
+      "id" : 5,
+      "noSpeechProb" : 0,
+      "tokens" : [
+        51427,
+        1044,
+        291,
+        337,
+        4764,
+        11,
+        293,
+        12084,
+        337,
+        586,
+        13,
+        51564
+      ],
+      "tokenLogProbs" : [
+        {
+          "51427" : -1.9941878
+        },
+        {
+          "1044" : -0.00061769487
+        },
+        {
+          "291" : -0.000111824564
+        },
+        {
+          "337" : -0.00015367258
+        },
+        {
+          "4764" : -3.6121066e-05
+        },
+        {
+          "11" : -0.0012996293
+        },
+        {
+          "293" : -2.6703237e-05
+        },
+        {
+          "12084" : -0.009328227
+        },
+        {
+          "337" : -8.154248e-05
+        },
+        {
+          "586" : -1.2755475e-05
+        },
+        {
+          "13" : -0.0008308762
+        },
+        {
+          "51564" : -0.7313374
+        }
+      ],
+      "temperature" : 0,
+      "words" : [
+        {
+          "tokens" : [
+            1044
+          ],
+          "end" : 21.78,
+          "probability" : 1,
+          "word" : " Thank",
+          "start" : 21.52
+        },
+        {
+          "tokens" : [
+            291
+          ],
+          "end" : 21.9,
+          "probability" : 1,
+          "word" : " you",
+          "start" : 21.78
+        },
+        {
+          "tokens" : [
+            337
+          ],
+          "end" : 22.08,
+          "probability" : 1,
+          "word" : " for",
+          "start" : 21.9
+        },
+        {
+          "tokens" : [
+            4764,
+            11
+          ],
+          "end" : 22.38,
+          "probability" : 1,
+          "word" : " listening,",
+          "start" : 22.08
+        },
+        {
+          "tokens" : [
+            293
+          ],
+          "end" : 23.02,
+          "probability" : 1,
+          "word" : " and",
+          "start" : 22.92
+        },
+        {
+          "tokens" : [
+            12084
+          ],
+          "end" : 23.28,
+          "probability" : 0.99,
+          "word" : " goodbye",
+          "start" : 23.02
+        },
+        {
+          "tokens" : [
+            337
+          ],
+          "end" : 23.62,
+          "probability" : 1,
+          "word" : " for",
+          "start" : 23.28
+        },
+        {
+          "tokens" : [
+            586,
+            13
+          ],
+          "end" : 23.9,
+          "probability" : 1,
+          "word" : " now.",
+          "start" : 23.62
+        }
+      ],
+      "seek" : 0,
+      "avgLogprob" : -0.107141964
+    }
+  ],
+  "language" : "en",
+  "timings" : {
+    "totalDecodingWindows" : 1,
+    "decodingSampling" : 0.06127357482910156,
+    "decodingInit" : 0.011904001235961914,
+    "decoderSpecializationTime" : 0,
+    "pipelineStart" : 818654412.637873,
+    "decodingNonPrediction" : 0.2443162202835083,
+    "totalTimestampAlignmentRuns" : 1,
+    "encoderSpecializationTime" : 0,
+    "fullPipeline" : 4.067778944969177,
+    "modelLoading" : 86.25282108783722,
+    "decodingLoop" : 4.054939031600952,
+    "inputAudioSeconds" : 24.491,
+    "totalKVUpdateRuns" : 101,
+    "totalDecodingFallbacks" : 0,
+    "encoding" : 0.9858020544052124,
+    "prewarmLoadTime" : 0,
+    "decoderLoadTime" : 81.94985604286194,
+    "logmels" : 0.07485604286193848,
+    "decodingKvCaching" : 0.10667812824249268,
+    "totalLogmelRuns" : 1,
+    "totalDecodingLoops" : 102,
+    "decodingWordTimestamps" : 0.10364401340484619,
+    "encoderLoadTime" : 2.6768949031829834,
+    "decodingWindowing" : 0.10420894622802734,
+    "decodingFiltering" : 0.029785633087158203,
+    "totalEncodingRuns" : 1,
+    "audioProcessing" : 0.00030803680419921875,
+    "audioLoading" : 0.007259011268615723,
+    "totalAudioProcessingRuns" : 1,
+    "firstTokenTime" : 818654413.755368,
+    "tokenizerLoadTime" : 1.4105980396270752,
+    "decodingFallback" : 0,
+    "decodingPredictions" : 2.641564965248108
+  },
+  "seekTime" : null,
+  "text" : "Hello, my name is Maker 1, and I am testing the transcription bench. Hello, my name is Maker 2, and I will check the words and the timing. The quick brown fox jumps over the lazy dog near the river bank. Please put the blue notebook on the table beside the yellow pencil. Today the weather is sunny, so we can walk to the park after lunch. Thank you for listening, and goodbye for now."
+}
