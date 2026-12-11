@@ -108,3 +108,31 @@ counting; WhisperKit/FluidAudio auto modes collapse on the quiet
 bedroom clip. Any production use needs a count sanity guard
 (e.g. reject 1-speaker or >10-speaker results for multi-party audio)
 plus the ear-check labelled references this bench now has for clips.
+
+## Admin-local sweeps + full episodes (2026-12-11, M1/8 GB)
+
+Full-episode speaker counts (auto, no forcing; Senko server counts in
+brackets for scale): FluidAudio offline 3/3/4, FluidAudio streaming
+4/3/4, Senko (Admin, identical counts to Mac mini) 6/4/4,
+sherpa thr0.7 15/29/14, sherpa thr0.8 11/17/11. FluidAudio VBx counts
+are sane at episode scale even though its clip-scale offline mode
+collapsed to 1 on S02/S03 — more audio stabilises its clustering.
+Sherpa threshold tuning (0.5→0.8) shrinks over-splitting roughly
+3× but never reaches sane counts at episode scale; do not use sherpa
+threshold defaults for unknown casts.
+
+Clip-scale sweeps on Admin: sherpa thr0.6–0.7 counts within 1 on
+S01/S02 but S03 collapses to 1–2; WhisperKit cluster-distance
+0.2–0.45 never splits S03 (always 1). No auto method tested gets all
+three clips within ±1 *and* sane full-episode counts except Senko
+(clip errors −1/+1/−2, full counts matching its own cross-machine
+repeats). FluidAudio streaming is the second candidate (clip counts
+3/3/2, full 4/3/4) with much weaker accuracy (.35–.63 clips).
+
+Production guidance from this audit: use Senko automatic counts as
+the baseline, sanity-guard against 1-speaker and >10-speaker outputs
+on multi-party audio, and treat FluidAudio streaming as a cross-check
+second opinion — not a replacement — until it is tuned on labelled
+episodes. Forced-count modes (WhisperKit/FluidAudio `--num-speakers 3`)
+are benchmarks of segmentation quality only, never production settings
+for unknown casts.

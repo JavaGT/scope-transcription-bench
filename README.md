@@ -272,13 +272,13 @@ children’s voices with singing.
 <!-- GENERATED:RESULTS:START (tools/report_readme.py from dataset/runs.json — do not hand-edit) -->
 ### Generated results tables (from `dataset/runs.json`)
 
-_196 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
+_221 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · full per-run metrics: `docs/RUN-METRICS.md`_
 
 **Best ASR per hand-checked clip (dialogue words wrong):**
 
 | Clip | Best | 2nd | 3rd (dialogue WER) |
 |---|---|---|---|
-| bluey/season-01/s01e01/clip-01 | whispermlx-large-v3-turbo 24.4% | apple-speech-analyzer-en 26.8% | whisperkit-turbo-ane 28.1% |
+| bluey/season-01/s01e01/clip-01 | whispermlx-large-v3-turbo 24.4% | whisperkit-turbo-ane 25.6% | apple-speech-analyzer-en 26.8% |
 | bluey/season-02/s02e01/clip-01 | mlx-whisper-large-v3-turbo 19.2% | whispercpp-large-v3-turbo-q5_0-seg 19.2% | whispercpp-large-v3-turbo-q5_0 19.2% |
 | bluey/season-03/s03e01/clip-01 | whispermlx-large-v3-turbo 10.6% | mlx-whisper-large-v3-turbo 11.3% | whispercpp-large-v3-turbo-q5_0-seg 11.3% |
 
@@ -296,8 +296,8 @@ _196 runs · machines: Admins-MacBook-Air-6.local, servers-Mac-mini.local · ful
 
 | Episode | Best dialogue WER | Best all-in WER |
 |---|---|---|
-| bluey/season-01/s01e01/full | 22.7% (whisperkit-turbo-ane) | 27.5% (whisperkit-turbo-ane) |
-| bluey/season-02/s02e01/full | 20.6% (whisperkit-turbo-ane) | 21.7% (whisperkit-turbo-ane) |
+| bluey/season-01/s01e01/full | 16.3% (whispermlx-large-v3-turbo) | 21.5% (whispermlx-large-v3-turbo) |
+| bluey/season-02/s02e01/full | 20.6% (whisperkit-turbo-ane) | 20.6% (fluidaudio-parakeet-ultra) |
 | bluey/season-03/s03e01/full | 14.9% (apple-speech-analyzer-en) | 14.9% (apple-speech-analyzer-en) |
 
 **Synthetic (known script):** best WER 0.0% across all synthetic runs in dataset.
