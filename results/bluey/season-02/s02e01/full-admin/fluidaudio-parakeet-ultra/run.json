@@ -1,0 +1,80 @@
+{
+  "tool": "fluidaudio-parakeet-ultra",
+  "episode": "bluey/season-02/s02e01/full-admin",
+  "audio": "work/bluey-from-server/bluey-s02e01.wav",
+  "audio_sha256": "91e303f5d248d68ed2280718336c0b7a4f4c16ee029d49c6da3a1d7c50ad16e9",
+  "status": "done",
+  "started_at": "2026-12-11T03:53:31.482980+00:00",
+  "machine": {
+    "hostname": "Admins-MacBook-Air-6.local",
+    "machine": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O"
+  },
+  "guard_before": {
+    "report": {
+      "hostname": "Admins-MacBook-Air-6.local",
+      "loadavg_1_5_15": [
+        3.76,
+        2.6,
+        2.12
+      ],
+      "max_load1_before_start": 4.0,
+      "pause_if_load1_above": 6.0,
+      "cpu_idle_percent": 65.8,
+      "thermal_ok": true,
+      "thermal_detail": [
+        "Note: No thermal warning level has been recorded",
+        "Note: No performance warning level has been recorded",
+        "Note: No CPU power status has been recorded"
+      ],
+      "load_note": null,
+      "decision": "GO"
+    }
+  },
+  "timeout_seconds": 900,
+  "nice": 10,
+  "command": [
+    "/Users/admin/Development/FluidAudio/.build/release/fluidaudiocli",
+    "transcribe",
+    "work/bluey-from-server/bluey-s02e01.wav",
+    "--model-version",
+    "ultra",
+    "--word-timestamps",
+    "--output-json",
+    "/Users/admin/Development/scope-transcription-bench/results/bluey/season-02/s02e01/full-admin/fluidaudio-parakeet-ultra/bluey-s02e01.fluid.json"
+  ],
+  "finished_at": "2026-12-11T03:53:38.755746+00:00",
+  "elapsed_seconds": 7.26,
+  "returncode": 0,
+  "guard_after": {
+    "loadavg": [
+      4.06884765625,
+      2.71240234375,
+      2.16259765625
+    ]
+  },
+  "time_l": {
+    "peak_rss_bytes": 167280640,
+    "peak_rss_mb": 159.5,
+    "peak_memory_footprint_bytes": 106579776,
+    "peak_memory_footprint_mb": 101.6,
+    "elapsed_real_s": 7.17,
+    "time_l_real_seconds": 7.17,
+    "cpu_user_s": 16.16,
+    "cpu_sys_s": 1.77,
+    "cpu_total_s": 17.93,
+    "page_faults": 71,
+    "instructions_retired": 38473879232,
+    "cycles_elapsed": 40786909979
+  },
+  "gpu": {
+    "samples_n": 8,
+    "util_mean_pct": 0.0,
+    "util_max_pct": 0,
+    "note": "system-wide IOAccelerator Device Utilization % sampled ~1/s during run (one heavy job at a time, so attributable to this run); ANE not measurable unprivileged"
+  },
+  "raw_output": "results/bluey/season-02/s02e01/full-admin/fluidaudio-parakeet-ultra/bluey-s02e01.fluid.json",
+  "log": "results/bluey/season-02/s02e01/full-admin/fluidaudio-parakeet-ultra/run.log",
+  "normalized_output": "results/bluey/season-02/s02e01/full-admin/fluidaudio-parakeet-ultra/transcript.normalized.json",
+  "segments": 1
+}
